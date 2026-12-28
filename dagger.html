@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOB Squire Planner — มีดคู่ Dagger 500 Div | Duelist Knight · PoE2 1.0</title>
+<meta name="description" content="แผนจัดของ Duelist Knight สาย Summon Squire (BOB) มีดคู่ Dual Dagger Assassin งบ 500 div — ราคาทุกชิ้น, trade link Instant Buyout, PoB, tree, gems, leveling roadmap">
+<link rel="canonical" href="https://balagux.github.io/bob-squire-planner/dagger.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BOB Squire Planner — มีดคู่ Dagger 500 Div | Duelist Knight · PoE2 1.0">
+<meta property="og:description" content="แผนจัดของ Duelist Knight สาย Summon Squire (BOB) มีดคู่ Dual Dagger Assassin งบ 500 div — ราคาทุกชิ้น, trade link Instant Buyout, PoB, tree, gems, leveling roadmap">
+<meta property="og:url" content="https://balagux.github.io/bob-squire-planner/dagger.html">
+<meta property="og:image" content="https://balagux.github.io/bob-squire-planner/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2317120c'/%3E%3Ctext y='72' x='50' font-size='64' text-anchor='middle' fill='%23f0c36a'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="build-dg">
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html" style="text-decoration:none"><span class="sigil">✦</span> BOB Planner</a>
+    <nav class="nav">
+      <a class="build-tab " href="index.html">WA · 300 div</a>
+      <a class="build-tab dagger active" href="dagger.html">มีดคู่ · 500 div</a>
+      <a class="navlink" href="#planner">แผนงบ</a>
+      <a class="navlink" href="#gems">Gems</a>
+      <a class="navlink" href="#tree">Tree</a>
+      <a class="navlink" href="#pob">PoB</a>
+      <a class="navlink" href="#leveling">Leveling</a>
+      <a class="navlink" href="#notes">หมายเหตุ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <span class="kicker">PoE2 1.0 · Conquerors of Wraeclast · 28 ธ.ค. 2026</span>
+    <h1>Duelist <span class="accent">Knight</span> — Squire “BOB”<br><span style="font-size:.62em;color:#d8c9aa">มีดคู่ Dual Dagger Assassin · งบ 500 Divine</span></h1>
+    <p class="lede">สายมีดคู่ (Shroud + Blade of Night + Viper’s Bite/Strike) — เคลียร์เร็ว/ลื่นกว่า, บอสแรงขึ้นตามคุณภาพมีด, ceiling สูง; งบ 500 จัดเต็มได้ทั้งมีดคู่พรีเมียม + core + rare/jewel + เงินสำรอง</p>
+    <div class="pillrow"><span class="pill gold">งบ 500 div</span><span class="pill">0-button · Life-based</span><span class="pill">Life ~4,000 · Armour ~14k · Block ~75%</span><span class="pill">Dual rare daggers (crit/AS/elemental)</span><span class="pill">Core unique ~28.5 div</span></div>
+    <div class="stats">
+      <div class="stat"><div class="k">งบทั้งหมด</div><div class="v" id="statBudget">500 <small>div</small></div></div>
+      <div class="stat"><div class="k">แกน unique (Core)</div><div class="v">28.5 <small>div</small></div></div>
+      <div class="stat"><div class="k">แผนที่เลือกอยู่</div><div class="v" id="statTotal">— <small>div</small></div></div>
+      <div class="stat" id="statRemainBox"><div class="k">คงเหลือ / สำรอง</div><div class="v" id="statRemain">— <small>div</small></div></div>
+    </div>
+    <div class="compare-strip"><a href="index.html"><b>กระบอง Whirling Assault · 300 div →</b> บอสชัวร์/ถึก/คุมจอ งบน้อยกว่า · ES/Armour/CI</a><a href="#leveling"><b>Leveling Roadmap ตัวใหม่ →</b> Bob เข้าทีมเมื่อไหร่ · Lv45–46, 54, 56, 65</a></div>
+  </div>
+</section>
+
+<section id="planner">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <h2>แผนงบแบบโต้ตอบ</h2>
+      <p>ติ๊ก/เอาติ๊กออกได้ทุกชิ้น ราคาและยอดรวมอัปเดตทันที — ตัวเลขสีทองคือราคาอ้างอิง poe2mt วันที่ 28 ธ.ค. 2026 ส่วนช่อง rare/gem/jewel ที่เขียน “~” คือ<b>งบประมาณที่ตั้งไว้</b> · ปุ่ม <b>Trade ↗</b> ทุกปุ่มเป็นลิงก์ poe2 trade ที่ตั้ง <b>Instant Buyout</b> แล้ว</p>
+    </div>
+    <div class="panel planner">
+      <div class="planner-top">
+        <div class="budget-box">
+          <label for="budget">งบของคุณ (div)</label>
+          <input id="budget" type="number" min="0" step="1" value="500" inputmode="decimal">
+        </div>
+        <div class="presets"><button class="btn preset" data-preset="core" type="button">Core only (28.5)</button><button class="btn preset" data-preset="value" type="button">คุ้มสุด ~300 div</button><button class="btn preset active" data-preset="recommended" type="button">แนะนำในงบ 500 (~425)</button><button class="btn preset" data-preset="max" type="button">MAX (~475)</button></div>
+      </div>
+      <div class="alloc-grid">
+        <div class="alloc">
+          <h3>การจัดสรรงบ</h3>
+          <div class="bar" id="budgetBar">
+            <span class="seg-core" id="segCore"></span>
+            <span class="seg-upgrade" id="segUpgrade"></span>
+            <span class="seg-rare" id="segRare"></span>
+            <span class="seg-option" id="segOption"></span>
+            <span class="seg-reserve" id="segReserve"></span>
+          </div>
+          <div class="legend">
+            <span><i class="dot" style="background:#e0b45c"></i>แกนหลัก <b id="legCore">0</b></span>
+            <span><i class="dot" style="background:#dd8543"></i>อัปเกรดหลัก <b id="legUpgrade">0</b></span>
+            <span><i class="dot" style="background:#4fb3a5"></i>Rare / Gem / Jewel <b id="legRare">0</b></span>
+            <span><i class="dot" style="background:#9c80d8"></i>ออปชัน / หรู <b id="legOption">0</b></span>
+            <span><i class="dot" style="background:#5b5140"></i>สำรอง <b id="legReserve">0</b></span>
+          </div>
+          <div class="status ok" id="statusBox">—</div>
+        </div>
+        <div class="alloc">
+          <h3>สัดส่วนเทียบงบ</h3>
+          <div class="donut-wrap">
+            <div class="donut" id="donut"><div class="center"><div><b id="donutPct">0%</b><span>ของงบ</span></div></div></div>
+            <div class="dlist" id="dlist"></div>
+          </div>
+        </div>
+      </div>
+      <div class="tbl-controls">
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="all" type="button">ทั้งหมด</button>
+          <button class="filter" data-filter="core" type="button">แกนหลัก</button>
+          <button class="filter" data-filter="upgrade" type="button">อัปเกรดหลัก</button>
+          <button class="filter" data-filter="rare" type="button">Rare / Gem / Jewel</button>
+          <button class="filter" data-filter="option" type="button">ออปชัน / หรู</button>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn ghost" id="copyBtn" type="button">คัดลอกลิสต์</button>
+          <button class="btn ghost" onclick="window.print()" type="button">พิมพ์ / PDF</button>
+        </div>
+      </div>
+      <div class="tbl-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th class="chk"></th>
+              <th>ไอเทม / รายละเอียด</th>
+              <th>สล็อต · ใคร</th>
+              <th style="text-align:right">ราคา (div)</th>
+              <th>Trade · Instant Buyout</th>
+              <th>หมวด</th>
+            </tr>
+          </thead>
+          <tbody id="itemBody"></tbody>
+          <tfoot>
+            <tr>
+              <td colspan="3">รวมรายการที่เลือก <span class="muted small" id="selCount"></span></td>
+              <td class="num" id="grandTotal">0 <small>div</small></td>
+              <td colspan="2"></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+      <div class="foot-note">* ราคา unique: poe2mt.com (28 ธ.ค. 2026, SC Conquerors, 1 div ≈ 22.8 chaos ≈ 380 ex) · ช่อง rare/gem/jewel เป็นงบประมาณที่ตั้งไว้ ให้ปรับตามราคาจริงใน trade · ปุ่ม Trade ทุกปุ่มสถานะ Instant Buyout (securable) กรองราคาสูงสุดไว้ให้แล้ว</div>
+    </div>
+  </div>
+</section>
+
+
+<section id="overview">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <h2>ทำไมสายมีดถึงแรงและเร็ว — กลไก 4 ขั้น</h2>
+      <p>โครงเดียวกับ WA แต่เปลี่ยนอาวุธของ Bob เป็นมีดคู่ + สกิล Assassin — เน้นความเร็ว/ความถี่ในการตีและ crit</p>
+    </div>
+    <div class="flow">
+      <div class="step"><div class="n">STEP 01</div><h4>Strength → Bob</h4>
+        <p><b style="color:#f0c36a">Sturdy Ally</b> โอน Strength ทั้งหมดให้ Summon Squire — ทั้ง Life ของคุณและดาเมจของ Bob มาจาก Strength ก้อนเดียว</p></div>
+      <div class="step"><div class="n">STEP 02</div><h4>Irongrasp + Crown of Eyes</h4>
+        <p><b style="color:#f0c36a">Irongrasp</b> (Iron Will) เปลี่ยน Strength เป็น Spell Damage → <b style="color:#f0c36a">Crown of Eyes</b> เปลี่ยนเป็น Attack Damage ให้กับมีดของ Bob</p></div>
+      <div class="step"><div class="n">STEP 03</div><h4>Hallowed Monarch + Holyflame Link</h4>
+        <p>คุณสวม <b style="color:#f0c36a">The Hallowed Monarch</b> → Holyflame Link เพิ่ม flat fire 2% ของ max life + Bob รับ rare mod 60 วิเมื่อคุณฆ่า rare (Headhunter effect)</p></div>
+      <div class="step"><div class="n">STEP 04</div><h4>Shroud + Blade of Night + Viper</h4>
+        <p>Bob ใส่มีดคู่ elemental crit/AS: <b style="color:#f0c36a">Shroud</b> (stealth → เปิด Ambush) + <b style="color:#f0c36a">Blade of Night</b> + <b style="color:#f0c36a">Viper’s Bite / Viper Strike</b> + Ancestral Call II — Fallen Formation + 3 banner + Inspiring Leader + Aegis/block กันให้คุณรอด</p></div>
+    </div>
+    <div class="goals">
+      <span class="goal"><b>Life</b> ~4,000 (life-based ไม่ใช้ CI)</span>
+      <span class="goal"><b>ES</b> ~600 (จาก Aegis/rare)</span>
+      <span class="goal"><b>Armour</b> ~14,000+ (Iron Reflexes)</span>
+      <span class="goal"><b>Block</b> ~75% (Magma Barrier + shield)</span>
+      <span class="goal"><b>Res</b> 76/76/76/75</span>
+      <span class="goal"><b>EHP</b> ~80k</span>
+      <span class="goal"><b>MS</b> 127–199% · <b>Rarity</b> 167%+</span>
+      <span class="goal"><b>Strength</b> 629–945 (ตามตัวอ้างอิง ladder)</span>
+      <span class="goal"><b>ปุ่มที่ต้องกด</b> 0-button (เดินอย่างเดียว)</span>
+    </div>
+  </div>
+</section>
+
+<section id="player">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">03</span><h2>ของของผู้เล่น (คุณ)</h2><p>ผู้เล่นถือ Holyflame Link, สร้าง Strength, เปิด banners และถือ shield/block — defensive core เดียวกับ WA แต่ตัวอ้างอิงเป็น life/armour/block</p></div>
+    <div class="cards">
+<article class="card core">
+  <div class="ctop"><span class="slot">หมวก · ผู้เล่น</span><span class="price">~1.4 div</span></div>
+  <h3>The Hallowed Monarch <small>Lavish Crown · ราคา 1.2–1.4 div</small></h3>
+  <p class="why"><b>หัวใจของบิลด์:</b> ให้สกิล Holyflame Link + เมื่อฆ่า rare linked minion (Bob) รับ mod ของ rare นั้น 60 วิ</p>
+  <p class="note">Anoint (Gigantic Following) <b>ก่อน</b> corrupt เป็น 2 sockets — corrupt แล้ว anoint ไม่ได้ · req Lv54</p>
+</article>
+<article class="card core">
+  <div class="ctop"><span class="slot">เสื้อ · ผู้เล่น</span><span class="price">~26 div</span></div>
+  <h3>The Fallen Formation <small>Lamellar Mail · ราคา 26 div</small></h3>
+  <p class="why"><b>เปิดระบบ 3 banner:</b> War / Defiance / Dread ผ่าน Enduring Legacy — ใส่เพื่อเอา Spirit + ทำให้ banner อยู่ถาวร</p>
+  <p class="note">ราคาพุ่ง +426% ใน 7 วันเพราะบิลด์เมต้า — ใช้ buy order / รอจังหวะย่อ · แพงสุดของ Core</p>
+</article>
+<article class="card core">
+  <div class="ctop"><span class="slot">โล่ · ผู้เล่น</span><span class="price">~0.06–0.1 div</span></div>
+  <h3>Aegis Aurora <small>Deified Crest Shield</small></h3>
+  <p class="why"><b>เครื่องยนต์การอยู่รอด:</b> ทุกครั้งที่ block ฟื้น ES 2% ของ armour ใน 4 วิ — ยิ่ง armour สูงยิ่งไม่ตาย</p>
+  <p class="note">ถูกมาก · ใส่ soul core/รูน 50% reduced critical damage bonus · ใช้คู่ block + Resonating Shield</p>
+</article>
+<article class="card ">
+  <div class="ctop"><span class="slot">อาวุธ · ผู้เล่น</span><span class="price">~4 div</span></div>
+  <h3>Rare Sceptre <small>130+ Spirit</small></h3>
+  <p class="why">ซัพพอร์ต Spirit ให้พอจ่าย aura/banner ทั้งหมด: <b>minion ally damage, ally attack speed, aura magnitude, Strength</b></p>
+  <p class="note">เป้า 130+ Spirit · มีช่อง rune ใส่ Warlord Leader synergy · ลิงก์ Trade กรอง Spirit ≥130</p>
+</article>
+<article class="card ">
+  <div class="ctop"><span class="slot">ถุงมือ · ผู้เล่น</span><span class="price">~3 div</span></div>
+  <h3>Rare Gloves <small>pure armour base</small></h3>
+  <p class="why">Armour / ES / Life / Res / Str / Rarity — <b>Leather Bound Gauntlets</b> + Iron Reflexes ทำให้ armour นับสองรอบ</p>
+  <p class="note">ไม่ต้องมี unique · เน้น armour เป็นหลัก</p>
+</article>
+<article class="card ">
+  <div class="ctop"><span class="slot">รองเท้า · ผู้เล่น</span><span class="price">~4 div</span></div>
+  <h3>Rare Boots <small>30%+ Movement Speed</small></h3>
+  <p class="why">Movement Speed + <b>chill immunity</b> + ES/Life/Res — กันโดน slow ใน Expedition</p>
+  <p class="note">Iron Slippers (2 armour ต่อ 1 ES) เป็น base ที่ดีมาก</p>
+</article>
+<article class="card ">
+  <div class="ctop"><span class="slot">แหวน ×2 · ผู้เล่น</span><span class="price">~8 div (คู่)</span></div>
+  <h3>Rare Rings ×2 <small>Strength / Rarity / minion stats</small></h3>
+  <p class="why">Strength, rarity, all attributes, <b>minion attack speed / minion crit / crit damage</b></p>
+  <p class="note">Evasion เป็น prefix ที่ดีเพราะ Iron Reflexes เปลี่ยนเป็น armour</p>
+</article>
+<article class="card ">
+  <div class="ctop"><span class="slot">amulet · ผู้เล่น</span><span class="price">~1 div</span></div>
+  <h3>Astramentis <small>Stellar Amulet · ทางเลือก: rare</small></h3>
+  <p class="why">+all attributes ก้อนใหญ่ในราคา ~1 div — ถูกกว่า Aldur’s Legacy (~193 div) มหาศาล และช่วยแก้ Dex ให้ Duality</p>
+  <p class="note">Anoint Warlord Leader (presence area) หรือ Gigantic Following · rare amulet: flat ES + all attr + Str + rarity</p>
+</article>
+<article class="card ">
+  <div class="ctop"><span class="slot">เข็มขัด · ผู้เล่น</span><span class="price">~2 div</span></div>
+  <h3>Rare Belt <small>Str / Life / triple res</small></h3>
+  <p class="why">สายคาดเอว triple-res + Str/Life — <b>ไม่ต้องใช้ Mageblood</b> (465 div) ในงบนี้</p>
+  <p class="note">ทางเลือก: Darkness Enthroned + รูนดี ๆ · res หลักมาจาก banners + Inspiring Leader อยู่แล้ว</p>
+</article>
+<article class="card ">
+  <div class="ctop"><span class="slot">flask &amp; charm</span><span class="price">~2 div</span></div>
+  <h3>Flasks &amp; Charms <small>Rite of Passage + Spirit of the Ox</small></h3>
+  <p class="why">Life flask กู้ชีพ + <b>Rite of Passage + Spirit of the Ox</b> (60% armour, 8% reduced damage taken) + charm กัน ailment</p>
+  <p class="note">Lavianga’s Spirits (auto mana flask) ใส่ถ้าต้องการ · charm ทำงานอัตโนมัติ</p>
+</article>
+<article class="card ">
+  <div class="ctop"><span class="slot">jewels · ผู้เล่น</span><span class="price">~12 div (6 ดวง)</span></div>
+  <h3>Rare Jewels ×6 <small>~2 div ต่อดวง</small></h3>
+  <p class="why">Minion attack/cast speed / crit chance / crit damage / minion damage + Strength</p>
+  <p class="note">ออปชัน: Against the Darkness (~3.7 div), Megalomaniac (~1 div) — ใส่เพิ่มในพรีเซ็ต “แนะนำ/MAX”</p>
+</article>
+<article class="card lux">
+  <div class="ctop"><span class="slot">ของหรู (ไม่จำเป็น)</span><span class="price">~4–5 div</span></div>
+  <h3>Against the Darkness + Megalomaniac <small>Time-Lost Diamond / Diamond</small></h3>
+  <p class="why">จิวเวล unique เสริม damage/defense — ใส่ตอนที่ core + rare ครบแล้วเท่านั้น</p>
+  <p class="note">ถ้างบตึง ข้ามได้ · อย่าไปสู้ราคา corrupt roll แพง ๆ</p>
+</article>
+</div>
+  </div>
+</section>
+<section id="squire">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">04</span><h2>ของ Bob (Summon Squire)</h2><p>Bob คือดาเมจทั้งหมด: มีดคู่ elemental crit/AS + Crown of Eyes + Irongrasp + Master’s Reach + Kaom’s Roots — งบส่วนใหญ่ ($160+) อยู่ที่มีดทั้งสองเล่ม</p></div>
+    <div class="cards">
+<article class="card core">
+  <div class="ctop"><span class="slot">อาวุธ · Bob (×2)</span><span class="price">~160 div (80×2)</span></div>
+  <h3>Rare Dagger ×2 <small>elemental DPS · crit · attack speed · +Melee skills</small></h3>
+  <p class="why"><b>หัวใจดาเมจสายมีด:</b> dual wield daggers ธาตุแรง ๆ ให้ Bob — Blade of Night + Shroud + Viper’s Bite/Strike รัวเป็นAdministrazioa; crit/atk speed ยิ่งสูงยิ่งแรง</p>
+  <p class="note">เป้า 400+ total DPS/เล่ม + crit + attack speed; เริ่มที่ 300+ edps ในลิงก์ Trade · อัปเกรด 400+ edps (+60 div ในพรีเซ็ตแนะนำ)</p>
+</article>
+<article class="card core">
+  <div class="ctop"><span class="slot">หมวก · Bob</span><span class="price">~0.2 div</span></div>
+  <h3>Crown of Eyes <small>Vermeil Circlet</small></h3>
+  <p class="why">เปลี่ยน <b>Spell Damage → Attack Damage</b> — ทำให้ Iron Will ของ Irongrasp กลายเป็นดาเมจโจมตีของมีด Bob</p>
+  <p class="note">req Lv45 · ราคาถูกมาก (~0.2 div) · ขาดไม่ได้</p>
+</article>
+<article class="card core">
+  <div class="ctop"><span class="slot">เกราะ · Bob</span><span class="price">~0.4 div</span></div>
+  <h3>Irongrasp <small>Knight Armour</small></h3>
+  <p class="why"><b>+100 Strength + Iron Will</b> (2 Str = 1 Spell Damage) — แปลง Strength ก้อนใหญ่เป็นดาเมจมีด</p>
+  <p class="note">req Lv45 · ยัด Strength Runes ให้เต็มช่อง</p>
+</article>
+<article class="card lux">
+  <div class="ctop"><span class="slot">ถุงมือ · Bob</span><span class="price">~38.3 div</span></div>
+  <h3>The Master’s Reach <small>Tethering Bands</small></h3>
+  <p class="why">กิน soul จาก rare/unique → skill speed + Boar Idol rune ให้ Rage ทุก MELEE hit — ช่วยให้ Bob ปั้นดาเมจไวขึ้นมาก</p>
+  <p class="note">req Lv65 (55 Str / 55 Int) · ทางเลือกประหยัด: rare gloves (Big Tomato ระบุว่าใช้ rare แทนได้)</p>
+</article>
+<article class="card ">
+  <div class="ctop"><span class="slot">รองเท้า · Bob</span><span class="price">~0.01 div</span></div>
+  <h3>Kaom’s Roots <small>Monument Greaves · หรือ rare chill immunity</small></h3>
+  <p class="why">กัน slow/Chill — สำคัญใน Expedition และแมพที่ทำให้ Bob ช้า; ตัวอ้างอิงใช้ rare boots (Fate Stride) ที่มี chill immunity</p>
+  <p class="note">แทบฟรี (~0.01 div) · ใช้ rare boots ที่มี chill immunity ก็ได้</p>
+</article>
+<article class="card ">
+  <div class="ctop"><span class="slot">รูน · Bob</span><span class="price">~2 div</span></div>
+  <h3>Strength Runes <small>ยัดในช่องของเกราะ/ไอเทม Bob</small></h3>
+  <p class="why">Strength = ดาเมจผ่าน Sturdy Ally + Irongrasp — ใส่ให้เต็มทุกช่อง</p>
+  <p class="note">ของถูกและคุ้มมาก</p>
+</article>
+<article class="card ">
+  <div class="ctop"><span class="slot">สกิล · Bob</span><span class="price">~20 div (gem pool 21/20)</span></div>
+  <h3>Shroud + Blade of Night + Viper’s Bite + Viper Strike <small>Support: Ancestral Call II (+ Feeding Frenzy II / Vorana’s Siege ถ้ามีช่อง)</small></h3>
+  <p class="why"><b>Shroud</b> ให้ stealth → เปิด <b>Ambush</b>; <b>Blade of Night</b> = ดาเมจหลักตอน dual wield; <b>Viper’s Bite / Viper Strike</b> เพิ่มการรัว/พิษ — 4 สกิลมีดทำให้ AI Bob พุ่งเข้าฝูงไว</p>
+  <p class="note">อัป 21/20 (corrupt) เป็นตัวคูณใหญ่ — อยู่ในงบ gems 20 div · PoB อ้างอิงใช้ 4 สกิลนี้ + Ancestral Call II</p>
+</article>
+<article class="card ">
+  <div class="ctop"><span class="slot">สกิล · ผู้เล่น</span><span class="price">รวมใน gem pool</span></div>
+  <h3>Summon Squire + Holyflame Link <small>Enduring Legacy · War / Defiance / Dread Banner · Karui Standard</small></h3>
+  <p class="why">เปิด Holyflame Link ค้างไว้ตลอดเพื่อให้ Bob ได้ HH buff + flat fire; Enduring Legacy ทำให้ 3 banner อยู่ถาวร; Karui Standard (Bannerlord of the Karui) ช่วยซัพพอร์ตเพิ่ม</p>
+  <p class="note">Resonating Shield, Shield Wall, Magma Barrier, Blasphemy + Enfeeble, Elemental Weakness, Whispers of the Damned, Time of Need — ดูตารางเต็มด้านล่าง</p>
+</article>
+<article class="card ">
+  <div class="ctop"><span class="slot">พาสซีฟ / Keystone</span><span class="price">—</span></div>
+  <h3>Sturdy Ally · Iron Reflexes · Bannerlord of the Karui <small>Life-based · Block 75% · Armour 14k+</small></h3>
+  <p class="why">สายมีดอ้างอิงเป็น life/armour/block (ไม่ใช้ CI) — Sturdy Ally โอน Str ให้ Bob; Iron Reflexes เปลี่ยน evasion เป็น armour; banner aura effect + companion damage เป็นหัวใจ</p>
+  <p class="note">ดูโหนดเต็ม ๆ ในหัวข้อ Passive Tree ด้านล่าง</p>
+</article>
+</div>
+  </div>
+</section>
+
+<section id="gems">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">05</span>
+      <h2>ชุดสกิล &amp; ซัพพอร์ตแบบละเอียด (จาก PoB ConquerorsWalrusTwo)</h2>
+      <p>ทุกกลุ่มตรงกับ PoB สายมีดคู่ — ป้ายกำกับว่าเป็นของผู้เล่นหรือ Bob · ชิปที่มีปุ่ม trade = ลิงก์ poe2 trade (Instant Buyout)</p>
+    </div>
+    <div class="skill-block"><h4>Squire (Bob) — 4 สกิลมีดรัว ๆ <span class="tag">Summon Squire</span></h4>
+      <div class="core-gem">Summon Squire 20 · Shroud 19/20 · Blade of Night 20/20 · Viper’s Bite 20/20 · Viper Strike 20/20</div>
+      <div class="sups"><span class="chip">Ancestral Call II<a class="mini-link" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOuwrDMAxFfyVoDqVdvZVO-YYSiuqoweAXtlwSjP-9SrskQzVdcS6HWyEzcsmgKoTIJnhQkEmXhE9L0PovF3yvwGskoegn6OFlLFPawNjGHiQ7YVevKXNC293Q2m4Y9s2f4bH7d1Ej0xzSehgykzvlEmNILBFakz1in_5JYjKaDobJvI0nWeFwAXU5t-0-Y6hBgfUAAAA" target="_blank" rel="noopener">trade ↗</a></span></div>
+      <p class="muted small" style="margin:8px 0 0">4 สกิลมีดทำให้ AI ของ Bob พุ่งเข้าฝูงต่อเนื่อง · Blade of Night = ดาเมจหลักตอน dual wield · PoB ใช้ Ancestral Call II เป็นซัพพอร์ตหลัก (Big Tomato ระบุ Feeding Frenzy II / Vorana’s Siege เป็นตัวเลือกเพิ่มถ้ามีช่อง) · <a class="mini-link" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOTQrCQAxGr1KyLqLbLj2AF5AicZqOgfljmhZLmbub6ma6MKsvvOTjbTAJyjxBt0FMwjFABxOZOePTEZT2yxXfN5A1kVIMA7QwshPKO-hL34Jmr-zqcKAmjs2N7Uvqs9_7o9qraFDIxrweLCz5ExrhhTRBKeoiWev_dKTMhg4FAy8cSCU8vqG7nMs-Hz3WeTHxAAAA" target="_blank" rel="noopener">Blade of Night trade ↗</a><a class="mini-link" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOuw7CMAxF_8VzhGDNbzCiCpnElEjNQ4lTUUX5d1xYmgFPxzry9W1QGLkW0A1iYhcDaChkasbHQtDV14u-NeAtkVgMFhQ83cKUdzH1SYGwF3d95VgH_Tu7H_YDGmSaY96G7zP5Exp2KwlB79KBM9p_GSk7Q0OAdasLJCU8vkFfzn2fD1lRzO7pAAAA" target="_blank" rel="noopener">Shroud trade ↗</a><a class="mini-link" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOuw7CMAxFfwV5YYkQrBn5CBZUIZOYylLzUOJWVFX-nQSWdMDTtY59dTbIgjJn0BuEKBw8aMhk5oTPiaCoL6_4voGskSpFb0HBiyeh1MBQBgU1u8puHCkd8-HKQv3R7_nR7V00KDSGtO4cRnInNMIL1QSlVBNJaP91xMSGdgWWF_ZNwuEb9OVc2nwATTcilO8AAAA" target="_blank" rel="noopener">Viper’s Bite trade ↗</a><a class="mini-link" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOywrCQAxFf0WyLqLb_obgRorEmViCnQdpWizD_LszupkuzOqGk1xOgllRlxn6BCEqBw89zGQWwcdEkLsvL_iWQLdIhaK30MGTJyWpYMhDByW7wq4cSQ4XFX5Re_R7vjd7Ew0qjUG2ncNI7ohGeaWSIOdiooL2X0cUNrQrsLyyrxIO39CfT7nOBwq3-zLvAAAA" target="_blank" rel="noopener">Viper Strike trade ↗</a></p>
+    </div>
+    <div class="cols" style="margin-top:4px">
+      <div>
+        <div class="skill-block"><h4>Enduring Legacy <span class="tag">Body Armour · The Fallen Formation</span></h4>
+          <div class="core-gem">Enduring Legacy 18 · War Banner 18/20 · Defiance Banner 19/20 · Dread Banner 19/20</div>
+          <div class="sups"><span class="chip">Expanse</span></div></div>
+        <div class="skill-block"><h4>Holyflame Link <span class="tag">Helmet · The Hallowed Monarch</span></h4>
+          <div class="core-gem">Holyflame Link 18</div>
+          <div class="sups"><span class="chip">Rapid Casting II</span><span class="chip">Efficiency II</span><span class="chip">Lifetap</span><span class="chip">Fire Mastery</span></div>
+          <p class="muted small" style="margin:8px 0 0"><b>เปิดค้างไว้กับ Bob ตลอดเวลา</b> — ทั้ง flat fire และ rare mod buffs มาจาก link นี้</p></div>
+        <div class="skill-block"><h4>Karui Standard <span class="tag">Ascendancy · Bannerlord of the Karui</span></h4>
+          <div class="core-gem">Karui Standard 20</div>
+          <div class="sups"><span class="chip">Magnified Area II<a class="mini-link" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOMQrDMAxFrxI0h9Ku2Tpm6AlKKKqtBEFiG1kpDcF3r9IuyVBNX7zP46-QFXXO0KwQk3IM0EAmNws-R4JSf7nh-wq6JDKKwUMNPY9KsoGudDVYnozdcAjcM_nqKoRV2-6bP8Nj9--iQ6UhynIYMtB0ynNKUdQilGJ7VND_kyRhRweD5xcHshUTvqG5nMt2Hx4dBHT1AAAA" target="_blank" rel="noopener">trade ↗</a></span><span class="chip">Culling Strike II</span><span class="chip">Wind Blades</span></div></div>
+        <div class="skill-block"><h4>Blasphemy <span class="tag">Curse aura</span></h4>
+          <div class="core-gem">Blasphemy 17/20 · Enfeeble 19/20</div>
+          <div class="sups"><span class="chip">Magnified Area II<a class="mini-link" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOMQrDMAxFrxI0h9Ku2Tpm6AlKKKqtBEFiG1kpDcF3r9IuyVBNX7zP46-QFXXO0KwQk3IM0EAmNws-R4JSf7nh-wq6JDKKwUMNPY9KsoGudDVYnozdcAjcM_nqKoRV2-6bP8Nj9--iQ6UhynIYMtB0ynNKUdQilGJ7VND_kyRhRweD5xcHshUTvqG5nMt2Hx4dBHT1AAAA" target="_blank" rel="noopener">trade ↗</a></span><span class="chip">Ritualistic Curse</span><span class="chip">Hex Bloom</span></div></div>
+        <div class="skill-block"><h4>Elemental Weakness <span class="tag">Self-cast curse</span></h4>
+          <div class="core-gem">Elemental Weakness 17/20</div>
+          <div class="sups"><span class="chip">Atziri’s Allure</span><span class="chip">Cursed Ground</span><span class="chip">Ritualistic Curse</span><span class="chip">Cold Mastery</span></div></div>
+        <div class="skill-block"><h4>Resonating Shield <span class="tag">Player · ปุ่มฉุกเฉิน</span></h4>
+          <div class="core-gem">Resonating Shield 19/20</div>
+          <div class="sups"><span class="chip">Uruk’s Smelting</span><span class="chip">Styrn’s Mountain</span><span class="chip">Styrn’s Ferocity</span><span class="chip">Efficiency II</span><span class="chip">Steadfast II</span></div>
+          <p class="muted small" style="margin:8px 0 0">block ทุก hit + ฟื้น ES จาก Aegis + สร้าง endurance charge</p></div>
+        <div class="skill-block"><h4>Engage <span class="tag">Player · Parry</span></h4>
+          <div class="core-gem">Engage 19/20</div>
+          <div class="sups"><span class="chip">Ancestral Call II<a class="mini-link" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOuwrDMAxFfyVoDqVdvZVO-YYSiuqoweAXtlwSjP-9SrskQzVdcS6HWyEzcsmgKoTIJnhQkEmXhE9L0PovF3yvwGskoegn6OFlLFPawNjGHiQ7YVevKXNC293Q2m4Y9s2f4bH7d1Ej0xzSehgykzvlEmNILBFakz1in_5JYjKaDobJvI0nWeFwAXU5t-0-Y6hBgfUAAAA" target="_blank" rel="noopener">trade ↗</a></span><span class="chip">Rage III</span><span class="chip">Rapid Attacks II</span><span class="chip">Efficiency II</span></div></div>
+      </div>
+      <div>
+        <div class="skill-block"><h4>Shield Wall <span class="tag">Player · ป้องกัน</span></h4>
+          <div class="core-gem">Shield Wall 19/20</div>
+          <div class="sups"><span class="chip">Skittering Stone II</span><span class="chip">Close Combat II</span><span class="chip">Rapid Attacks II</span><span class="chip">Fire Attunement</span></div></div>
+        <div class="skill-block"><h4>Whispers of the Damned <span class="tag">Player</span></h4>
+          <div class="core-gem">Whispers of the Damned 19/20</div>
+          <div class="sups"><span class="chip">Cooldown Recovery II</span><span class="chip">Magnified Area II<a class="mini-link" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOMQrDMAxFrxI0h9Ku2Tpm6AlKKKqtBEFiG1kpDcF3r9IuyVBNX7zP46-QFXXO0KwQk3IM0EAmNws-R4JSf7nh-wq6JDKKwUMNPY9KsoGudDVYnozdcAjcM_nqKoRV2-6bP8Nj9--iQ6UhynIYMtB0ynNKUdQilGJ7VND_kyRhRweD5xcHshUTvqG5nMt2Hx4dBHT1AAAA" target="_blank" rel="noopener">trade ↗</a></span><span class="chip">Raging Cry</span><span class="chip">Mobility</span></div></div>
+        <div class="skill-block"><h4>Time of Need <span class="tag">Player · Utility</span></h4>
+          <div class="core-gem">Time of Need 19/20</div>
+          <div class="sups"><span class="chip">Cooldown Recovery II</span><span class="chip">Vitality II</span><span class="chip">Clarity II</span></div></div>
+        <div class="skill-block"><h4>Magma Barrier <span class="tag">Player</span></h4>
+          <div class="core-gem">Magma Barrier 19/20</div>
+          <div class="sups"><span class="chip">Magnified Area II<a class="mini-link" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOMQrDMAxFrxI0h9Ku2Tpm6AlKKKqtBEFiG1kpDcF3r9IuyVBNX7zP46-QFXXO0KwQk3IM0EAmNws-R4JSf7nh-wq6JDKKwUMNPY9KsoGudDVYnozdcAjcM_nqKoRV2-6bP8Nj9--iQ6UhynIYMtB0ynNKUdQilGJ7VND_kyRhRweD5xcHshUTvqG5nMt2Hx4dBHT1AAAA" target="_blank" rel="noopener">trade ↗</a></span></div></div>
+        <div class="skill-block"><h4>Malice <span class="tag">Weapon 1 · Aura</span></h4>
+          <div class="core-gem">Malice 19</div>
+          <div class="sups"><span class="chip">ไม่มีซัพพอร์ต</span></div></div>
+        <div class="skill-block"><h4>Utilities / Weapon swap <span class="tag">Player</span></h4>
+          <div class="core-gem">Raise Shield 20 (Weapon 2) · Parry 20 · Sword Slash 20 (Weapon 1 swap)</div>
+          <div class="sups"><span class="chip">Mobility</span><span class="chip">Blinding Potency</span></div></div>
+        <div class="box" style="margin-top:10px"><h3>วิธีเล่นสายมีด</h3>
+          <ol>
+            <li>เปิด <b>Holyflame Link</b> กับ Bob ทุกต้นแมพ (หลุดเมื่อไหร่กดใหม่)</li>
+            <li>เดินผ่าน rare → ให้ Bob ฆ่าเพื่อรับ mod คล้าย Headhunter → ดาเมจพุ่ง</li>
+            <li>Bob จะใช้ <b>Shroud</b> (stealth → เปิด Ambush) + <b>Blade of Night</b> + <b>Viper’s Bite / Viper Strike</b> รัวใส่ศัตรูเอง</li>
+            <li>ผู้เล่นคอยกด <b>Resonating Shield / Shield Wall</b> เมื่อโดนรุม + <b>Engage</b> เพื่อ Parry; ลง curse ด้วย Blasphemy Enfeeble + Elemental Weakness</li>
+            <li>3 banner ทำงานอัตโนมัติจาก Enduring Legacy; Karui Standard ช่วยเสริม</li>
+          </ol></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="tree">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">06</span>
+      <h2>Passive Tree — โหนดที่อัป (จาก PoB)</h2>
+      <p>อ้างอิงจาก PoB ของ ConquerorsWalrusTwo (Lv98 Knight) — สาย Strength stack + Banner/Companion + life/armour/block (ไม่ใช้ CI) · โหนดเต็มดูได้จากปุ่มผังทางการหรือกางรายละเอียดด้านล่าง</p>
+    </div>
+    <div class="panel" style="padding:16px">
+      <div class="btn-row" style="margin-bottom:12px">
+        <a class="btn gold" href="https://www.pathofexile.com/passive-skill-tree/AAAABgMCogFsAsgKFgsfDXYOkxI1FEcU1BnfHDIeJB6vIS0iVyW2KEsuCi8iL1QwrjJdMxM4Ejk-PCM_FkBkQVVBzUPqRDxE90UmRu1J60r-T75QZlExUWpR2FLVU4tVAlgeWFhZJFmPXt9gRmDSYVpjimdvacpq7Ww5be5uD27-bztvTHI-cwd3CnfBeCp4vnmZfFJ9woDQgTiDMYTfhZmFmocKh46H_YhMiOONXZL9lj-aR5wyoeKjKqQ0pPKlKKg4qPaskK6MrpuwjLDYsN6zY7SFtTK67buau_S8sbzXvl6-hb_jwIXAnMOkxX7HaMdsyWnLJsuZzF_Mus20zkfQndHX01PU1dYb1sjYIdlJ2XDZ-tp93tfhZ-JN4ujlvuj_6r_rK-_h8CDwd_GM8gvykPQi9or2nPbY9w77K_tE-9f9AP6P_tv_nwAA" target="_blank" rel="noopener">เปิดผังพาสซีฟทางการ (pathofexile.com) ↗</a>
+        <a class="btn" href="#pob">ดู PoB Code</a>
+        <span class="chip">โหนดที่เลือกใน PoB: 164 nodes</span>
+        <span class="chip">Jewel sockets: 4</span>
+      </div>
+      <div class="tree-cols">
+        <div class="tree-col"><h4>Keystones</h4><span class="chip gold">Iron Reflexes</span></div>
+        <div class="tree-col"><h4>Ascendancy (Knight)</h4><span class="chip violet">Esteemed Mentor</span><span class="chip violet">Lead the Crusade</span><span class="chip violet">Bannerlord</span><span class="chip violet">Banner Area</span><span class="chip violet">Banner Duration</span><span class="chip violet">Righteous Bastion</span><span class="chip violet">Block</span><span class="chip violet">Companion Damage</span></div>
+        <div class="tree-col"><h4>Anoints / Jewel allocates</h4><span class="chip green">Anoint: Gigantic Following</span></div>
+      </div>
+      <div class="tree-col" style="margin-top:10px"><h4>Notables (21)</h4><span class="chip ">Beef</span><span class="chip ">Bolstering Presence</span><span class="chip ">Bond of the Ape</span><span class="chip ">Bond of the Mamba</span><span class="chip ">Bond of the Wolf</span><span class="chip ">Crystallised Immunities</span><span class="chip ">Easy Going</span><span class="chip ">Enveloping Presence</span><span class="chip ">Gem Enthusiast</span><span class="chip ">Inspiring Ally</span><span class="chip ">Inspiring Leader</span><span class="chip ">Lifelong Friend</span><span class="chip ">Long Distance Relationship</span><span class="chip ">Off-Balancing Retort</span><span class="chip ">Polymathy</span><span class="chip ">Reprisal</span><span class="chip ">Steadfast Resolve</span><span class="chip ">Sturdy Ally</span><span class="chip ">Tempered Defences</span><span class="chip ">The Howling Primate</span><span class="chip ">Unspoken Bond</span></div>
+      <p class="src-line" style="margin-top:10px">แนวทาง: Strength + Companion Damage/AoE + Banner aura effect/aura magnitude + Presence area (Bolstering Presence / Enveloping Presence / Inspiring Ally / Inspiring Leader) + Sturdy Ally + Bond of the Ape/Wolf/Mamba; ฝั่งป้องกัน: Iron Reflexes + armour/block + life (ไม่ใช้ CI) · 4 jewel sockets (Against the Darkness + Split Personality + sapphire อีก 2) · สายนี้เน้น aura/banner effect มากกว่า WA</p>
+      <details class="fullnodes">
+        <summary>ดูรายละเอียดโหนดทั้งหมดจาก PoB XML (keystones · ascendancy · notables · small passives)</summary>
+        <div class="fn-body">Keystones (tree): Iron Reflexes · Ascendancy: Banner Area, Banner Duration, Bannerlord, Block, Companion Damage, Esteemed Mentor, Knight, Lead the Crusade, Righteous Bastion · Notables (21): Beef, Bolstering Presence, Bond of the Ape, Bond of the Mamba, Bond of the Wolf, Crystallised Immunities, Easy Going, Enveloping Presence, Gem Enthusiast, Inspiring Ally, Inspiring Leader, Lifelong Friend, Long Distance Relationship, Off-Balancing Retort, Polymathy, Reprisal, Steadfast Resolve, Sturdy Ally, Tempered Defences, The Howling Primate, Unspoken Bond · Jewel sockets (4): 20785, 28475, 45196, 63132 · Attribute nodes: 49 · Small passives: 64 (Strength ×9, All Attributes ×6, Aura Effect ×4, Attack Damage and Companion Damage as Chaos ×4, Companion Damage ×4, Armour ×3, Banner Aura Effect ×2, Aura Magnitude ×2, Area Damage and Companion Area of Effect ×2, Parried Duration ×2, Parried Debuff Magnitude ×2, Damage and Companion Damage ×2, Parry Debuff Magnitude ×2, Block and Stun Threshold ×2, Parry Area, Banner Area, Parried Debuff Magnitude and Duration, Attack Speed and Companion Attack Speed, Parry Area and Debuff Magnitude, Intelligence, Companion Attack Speed, Companion Reservation, Reduced Attribute Requirements, Banner Glory Gained, Spell and Attack Damage, DUELIST, Stun Threshold during Parry, Presence Area, Presence Area and Companion Area, Block and Movement Penalty with Raised Shield, Defences and Companion Life, Ailment Threshold and Companion Resistance)</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+
+<section id="pob">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">07</span>
+      <h2>PoB Code — ConquerorsWalrusTwo (Lv98 Knight) — Dual Dagger Squire</h2>
+      <p>โค้ด PoB อ้างอิงสายมีดคู่จาก ladder — tree + gems ครบ; ในไฟล์มี Mageblood กับของแรง ๆ — เอามาปรับตามงบ 500 ตาม planner นี้</p>
+    </div>
+    <div class="panel" style="padding:16px">
+      <div class="pob-box">
+        <p class="src-line"><b>ที่มา:</b> ConquerorsWalrusTwo (QuietSeal-4977) · poe.ninja snapshot 28 ธ.ค. 2026 · <b>Tree URL ทางการ:</b> <a href="https://www.pathofexile.com/passive-skill-tree/AAAABgMCogFsAsgKFgsfDXYOkxI1FEcU1BnfHDIeJB6vIS0iVyW2KEsuCi8iL1QwrjJdMxM4Ejk-PCM_FkBkQVVBzUPqRDxE90UmRu1J60r-T75QZlExUWpR2FLVU4tVAlgeWFhZJFmPXt9gRmDSYVpjimdvacpq7Ww5be5uD27-bztvTHI-cwd3CnfBeCp4vnmZfFJ9woDQgTiDMYTfhZmFmocKh46H_YhMiOONXZL9lj-aR5wyoeKjKqQ0pPKlKKg4qPaskK6MrpuwjLDYsN6zY7SFtTK67buau_S8sbzXvl6-hb_jwIXAnMOkxX7HaMdsyWnLJsuZzF_Mus20zkfQndHX01PU1dYb1sjYIdlJ2XDZ-tp93tfhZ-JN4ujlvuj_6r_rK-_h8CDwd_GM8gvykPQi9or2nPbY9w77K_tE-9f9AP6P_tv_nwAA" target="_blank" rel="noopener">pathofexile.com/passive-skill-tree ↗</a> · <a href="https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/QuietSeal-4977/ConquerorsWalrusTwo" target="_blank" rel="noopener">poe.ninja profile ↗</a></p>
+        <textarea class="pob-code" id="pobCode" readonly spellcheck="false">eNrtfWtz3Day6OfVr2D51rnlLY9sAgRfPs6e0tNWbNmKJNtJvrhAEtQw4pAKyZGspPTfbzfA5ww5w7G92cm5dioUh-hugI1Gv_Dgi__5PIu1W5HlUZr88Ig81R9pIvHTIEqufnj0_vJ413n0P__aeXHGi-m7cH8exVhC_7Xzjxfyh8ZzXyTBQczz_C2fiR8evU6iq2nxSPOnPON-IbI34lbEe_MiPU0DKA95nAsobjAO5yKOckCJEfKHR67zSJvxKLlI_WtRvMzS-Q20zHykFTy7EsWHqrH6J_JIu43EnSJ8eX509Aga9o8XZzG_F9lFwQsth8sPj_bgBfmVOOQzuAIOj-eAwKjLnhJqOMxyTIM-erYSeX-e5cWXUbi4ESKokchT6gxBnmXiKAyFX0S34iCLioMpT_ymPmDCAOLGwKfzuIhu4khkNcJg-18t09b1IeDLtODx4dlFDWsy13rKbMekhmtTshovLWq8wRo-RsV0PwaWfkEtJ1dJVIg2IjWeWhYlpmtR29DdVZUuI5sm1Z8SpluOYbouW4V8lkZ5mnwFY76g0QfzOIbh2sYc5Oq5yEV2y4uo28hB-IN05kXJQieMY8deJvi7UAn6OQ-ieX4qikzkzbh6OiiLpzzhB2letERxJeyZyEBBFR0UfQ3ChfBT0GmdWgz9qWmNqKgffbDGN1EoxkNu9DIlwqat-bL3OLoYC7fRO0jwzdrxZe3_yLMNIDd6hxJhk9acg5EZB3mRzuORkEWj6V1mDquB39uQhA3qpUPxuWVr7BUE25DO4Gg9SVrDjbEV9LqQKxp4m6I6W8-byyzy5oUYAYi6-OjVWaOpDGpbT01qUpvQ4aacTe_zyOfxKf8czeYzMKiX_Fo0LXOY6Q4PSvCnElDjQ8jEsJkxhH0cZWKwVsdkw-o9DobwXGoOvik4Cmk-iKjbg6_5Lgxf8STY8_05-I33LdGig418i6y5msMAG2vfRLAJzsVNBK5SDWcwZzXk-yQra6lxdu2xKKVSaTDpU50Q5jIQLsc2rFVKu5FHnbAVbqj_HKFPEr9lPlfR7XmhVTUgyjnoOfSYvViMxhlmwgpHU1V2JZKyxkZkHPfpyureCOFPX0KEcc7HDPoaZW-WzpNC6oANsA5BnjtqiKxyI2oo2yErOxKBx3UkQvZ05IoKuhgb9Aki9vcJs566q7A27JMaZaM-qbHG98lRIrKr-4tpJOKGdabtjIGvmHDAb8agym5t47e719DH1djH-1GoG3bAEupGHbGEPb5DPo7S3Ai1ITPO25G9sRJsUzbf8nyUH6IkQEGP7PxbHoiF4HxY_AVEzRthnGXpb5iNiDdDg_eI480xvrC2QxHGiJai6IKfNBpjbAV7Gch2y3s2LHtlDyr4dgc65jrPUGWWzkUw9zvjwB7WTFWiaD9O_euFdxn2VGo0yfLNcPeKgvvXh2lwtVnHboTRbeDF_OYGDBGOiLEE0OUFby9qRUX2eth3MJbbilpf5RkvkCd0PfBo-rW_v1AJs0ZijH8T9NUXajHICOjRNdR9eQqqcgZOhEyFnqbtbKilWyvSobmAPu9NEg0OqeN5HI9KYUnAbmJtWBOmd_DOU8xA55tBQzDUcHewKZlI_rhfpD8OfFQFR0kAJhZ4ObqORYy-avbnYZir28toBuYlzw95wbWgDL0_8CziSUHQni8-pPJhLnjmT9-AUP3wqP3rmMexB8oGniL9F8_kdAPeHfDYz2WVJ8nNvNASOYkwi3L_kwfNwckAIFRkcgbj6Pj46ODy5MNR2eA2Sn4dxfGnZD7zMAmu_rbS5hfKpmh-Gsf8JhdBPXcRwe0FIl8INCNQ29zLFfQPjz5E4k4WHoqCR3E-ihpEytXUQpuWpNOUjaEEjo-fRdi_bUJHsxuUSBFg_45rkkzFLzVGtQT9HuzvcZxSsx9tUsqOHPC8kM7mGCoHMhBvE8En417lZHbD4wXWls9Gd_Xl_Y1QzFtmSgFlORj-KIz88Qxuzap0eFMlQMbQkNMgXXz1aAyympHoYpfPRnFVzoYscFU9GyVfwuf3XWz1aDTyocDx3kOiLBhDqI56umTqx2kC3TSK0lEs9qIYbdyCiLxNEzlqQB_VAGMInoJGU_ZzgeC7YiqyqmQMJRhuKsGZLw3D6vkoXslEU4dN-GTUu8jMRhtVPhmnPqKloV8-G9Utnfi9oxPbJSNV6wKJ83kS-fLxGPzK0-pQkM9GdmMZhnS6UD0bxYkqCu0woXw4atBJ3b93m0bBstpaLPxqgjIy-QbtwtDjG5CpY8xRtI5jnl8vjLby2SB6kc1XYL-HsDgq7r-OCI7Xr6OAw_brKKA3ORuFfb7kD52v9IIazNrHXaz4SuRfjF_7w19MQXntX4wug4rRpgMkFkOnPttRF30drYtintR5uxEvtaZVI3THeFrK0G70omr8lxNWy6pNFXw9IXADXo11XAcp1XH1K8FjXFuSxl9HcHHGbkQXDNLCxOj8hidBRe3dJuHCMPfSIgeiMg48xARs_lWtBPM_u2_RefGsCixfHKRJGF1pXC3Dkj8uRIHhqqyvfiIrUA-ryNKDnhA8qVqgAs3DKMfpsKNXZ-hSvktapm0lHnqxqLILfjMCGpcXRPhu-0Kg1wrdAEMgvt8EFWOqL8GTzJSRB-ZfN0U8mEIQVQUtm-BBazF3-lHw60Tk-cYEVLiyULECFH0VXGDYmje5Aqr3oc7qpXVvBc-8e6xKRuR1imEM1jnPxLvsfRL9PhebUlCWswI29BGMmediKUU0CqubuSpRzmLui2kaByIrIWUfL_KPDMNf-GnmTzdBmMKg2gDel6N4P83zYyjaz1KpISpEiw5jBmKWJsdpNluqTR9GkvJUefAVgqNbxhoUmXWtckN1jzrWGLQq4KjQ1jUPk9WLVbmWOQLrrM07YwTCYtPMtW1rLXCtkUbgLLFuTEWrxvzaTi5ncsAYnfOkXbW9FhNY0n1Dug6lDurq5hF7HVtwzmPzbkasjbq5PQ0zupvlYvHWAKHr4Kupj81fqEbd6K2WZmdGv1p3pm-TlpYZ1EaOVlQFqikvRKZihVFy1JiNg3kGyrzopkwauR9F45Bn1x-nUX7TyamPQ43Aq8UG7M1mKUpPMEqR9xB4CRceiC-hAQIY8QIUzYUvc8abvcIF9zPMAkc8hth3JkbJVQsdIqpEBLUHtlnTZer__n3-5QQijJ3kJIF_fYDLOS5EHI7jQR5dRfG7UMod4F_1eisH87xIZ6dpADwSmXSDNegp8I1rn72IiljIfAuHdinf-h8S-VkPtvTHn9UOuXLj5S-8PZndpFmhic_454xnxX0daYDj8hLGFgSvIjgpxOxSfC7KJshgAJ_lZQSA96X_r-XT9A5T_JWoQXBZtfxO8Js0aQcKiNiOEcCli4r759r53vnRzgHPMoxaYNBF6c4Fv7mZgrjuKIdPOzl8rjmGGVBhcIMYjuNQQl0rsIRhuqHOPCMIPd31hOe5juUQV9ct0_JDx5EllNq-uXOQ8RDe77mGDdw5y0QYfX6u_emrxw9_ZmifnutP3YcS8kdxJ-ILiDqizyrCbJAqWPNBAp1GSVTmtcWOwmgB2R2oyqI2W05qjLdpInYkm6Tif67Zxo68Oxe_P9f0HejBGEZTkeOPP0Gs8uczSfNTIKuelH_Uw4c_b2RzH1qtVU3ItQACZe2xs0voP_9LixI_ExwGila-wVrSE798iYc_c9n2h_bLVpVM-a3QHhNrl7JOLRUHyuq0_TSZ52Wl8-RWRDAAPs3SYMKrjHxTTSAgZJVy-vCnL0dAVTV5eEx2u69zUYBMXhXTnZoTPZ39mOm7lt7BU72tpaGmekbkcsjBWJM-TCnEmqQBfuTT2mJ1IGgLwu4HMWoQ0lvOWiSq9YLPUEC6A4r2DKiX8f3NVLuIYcRmveOJBx51AupTGCee4buebXHX0wmzPJc7LqemGxihYbtcJ74VBkz3ieBG6JhWSD3ujh5PIBHjB5Q9akTRLx5RlvNNR5T9Vwwp-vcaUsCTbzCm7PWDin79oKpq6RtVRndUvX978tP7o50LEJhCOxNZniYc5yB2zufefXtgUVfYXAiih54dmsxkDvcdqnPmMt1xPc90bdugvvCIG7q-ZTBwZ8FCcaobBrc9vSOvDuvI65tohikarUifa6QrvQc80fZicAOgJ7Uznucw8jU5IZ9rYZbONPBmtEsBKDz7v2Cb8__OcWlLhmsEtZs0SoqdgzTL5jdAf5S66-MZ6-XZ3hWPwA-XLUCPGAPJHUyB7r5J4fFhxMFPDzrKydZBxXgi9B3L9z3hGoFvBIFuhG5g6iH1QTMZgWC2AVop4MwzQ9sXoUcs6hAS0i4PaYeHavnUc-1ixuN4FUffpgU6Y4vMjBJNkdDAeUq1K-BLoT1xgIKmZmLLcdcMtU0IGb2j7SvNz4oeM3t77BSUiBenKXSKmmnT9kUMAoKzVWBUUmQQbXeYRU3oHt3zBHeJzw2dEI_zkIJ4e5blu27gwq-QeL7FbZNS7pg0YIy63PM542HX7WkradNs9wotmYv7qWcPr3iuUa3Vqh2q_xfqGDnVplVrkjUwf2AWAu0kwZQChAI7tbYi1gOMGg1fuBoVb8QV9yNRaVtq7ppdXSaULoOgTgvm2DQccksU7rX7dC5p7JS_oWH7POfAyObBT_PIv86jGM10CyzKZ3Po9-bJSwgvvpEYDOpL5MZaldlPxFwLYa2FsMdJrNXn7aQxlL68BxdnbyaK6T2olXNQbB0R1Q1ici80XW4STgNqhKbjCdPzTY-YqKa5DTLJbQ6KmRNBhE905uvUYhY12GAAUUuSbj6cVDKCExVWDSPdkM6PJZemsvGVJYehH12LxqXBtzEX0UgvkkoMIgJbRqhUigUGo-AxMApaBPY_BQL1o5_m0rQ919iCNdIHByZpBmaaf8pkOgibMZEPJs2Dxrl48tjeJQaMLNCcMkOrnddQJTVAS-cZUImBn8vuF7AcNAwQcvRd1_0nEpqpqTsNO2BJES-4VtgEGN3UlpiNa9Py1QbdMrLgk1F317D6fbJX4DCoPvkqN3DRC6TWrqGP8QIrroV4AsU8a_l5qC3hzcvpTq3s9t5Wdr3IGU_4bC7vBzzkYa9yOQ4l0Admj9esRSHqUKVV4ZWRkVUyZ5UuJGs1oRKcr3QfyX9aE9q9tvsNv40AmVfGSDkl-c5Lnl2B8ZuDn4jrVpSNbCtI26Wh65nUI2CYOfXNwA59w6QE7sAhoxbxHCf0wGjrliUsnzDXIcwmpuWZgvhO14a7O7UWoe00BnP7oq4QG_NwOY3y0nb7PEnSQvOEhik8DYZvacXBbyryKpzw08ait-jUkmY8PLb1XQeHSYabSYCS2plV-Qbg667wetsiYwz3g9Pv9YoreJu9eZZmfOdQYJoOh6gA06SyyTtqAgxZou-oNHNZAurUMNtdExgeDR3uBl5g-k7om5blhNxjYKdMV2dc98MgcFzCdccy_UB4XNdDS7gsII5Dbb-rxUmra_QddbAMOsTaBQQziXiuvfusnQRpvPCr6UOr4ymznT9FAmo-KYDxgPFg6O2xrBKbfqkAu5CgoQK0qIihILQwzarhD25POdeLQ18GKuhSgcZCsUjiuX9d9bvSQg8t8p0Ez4IDdzlNM9Q-KjZ_iY53rrxy8Cd4lIuqh0ri5cKZCZcdNhGyrz7lEqapyoG6qK6DVu7WprpZ40mgdXq5spjg2bUNpojl3hAe9z6cIHjbnD4xOzocpxOX7eioOsIoE-3fcTW5098QBFetqQF7zDywBaxspeGhoRB0aUcVkVZLq3SFh-IyqVne5XU5art81MTvIM5Im0rnv-S3BGRaLk-ayLW7qUik-Eh5HBvrut_AH3bcb2AGnGH14_Y4xErpg7qZ51OILN4Bu7ULX9yAj1OWgY6xWFvHCMvm1Al1j5nCYr5ne4Gr27odUi4CBoZBGLYVUB_iO2IIQWzXtYXp6xYLdKYP-8dtT6B23JjxoBZ2QPAF43uv2kth96YE36Tg1dS-tWp_uQ_bWUKY6E-tLvEAdEwzzWs1TvFC7oo8HOVyhxUoba4sDOnz1CtP0WkKW75VRavdhOUUpdVVydaASi5VMOpfFG3MoJzi1E3WdsQ7eUxzSMeqlmDW4R6HR7WbTJPbd-XcDyYf0lAVn7b8aBnpqnE0RJyajYWVKDVVnNVB4ouYTG8w6rbgWUhS7av08AIKdkuVPJE-MNba6FmIwJOomIO8Lah0ySqNuAABXBIdk9HjcPf05RDvlCdumLuGu4kn3k6VWmTX6jq_nSxSZdj6_OpmNFHHtAcbqZxsV9-FcHY4N92YhG5csqDwudysVLdnZZ2ESaXMNI4jUFP7nDQcid2qBwM0HGxPHhtk1zD6QjQO8tCgLA3mJXGRZqhrm1sy81WePFmrwAcS2k47KpH92Avmrm0L0deDLIVIfeYECPUkWKbpPAbJnGc7pyDLKBHaS-DhLTCudmOJ27Ents-tUGfCpYYe6pQ7jDI_pLawAou4hs8NdFptndiW6-qc6a5BDWZQ4jJm2WwTewIRZbml9oMA8w7ttnoma223m6BxG5ilMa8_ZQ5bMDwDu9PVPntrONdiLxsR9qC4tqdimsu0dokUcbbCtCiT2F15Yy1mvFeaE7CdMnw6T705ZsrgYduesLY9MYZU_hOqLydcRoFi-LkI-oSYPSN8wfN-6MtlNP1lODamdAh1diEskhpDcXlJxY33cvt920FTIftGqazS3607atkrz3ElU69qN7qGrZRtTS59GpcaM23HZTZyA8KfihsbJ8ccTDGt75eGX8sanCE76K5h_7PtnMsZjyqgB_pNRFBahpU-t-rqtY63_U3yL5KRa3Q3Wau02QqF27cgBtiQKOfpVAQQM8Hdzss45TNtbzaPRdHWtMxxBQmIKXRmc0N3HRISTnzbt03DgMZ7xMdJRt0n4LEHnhFwxkIRMsvxA25RsS6zjTnWIcVZR3l2K_vdXjPnrHe3S1e-krFlnxvdjGZ75mq3e9k5lwn3Jtu9F_AbXMi0nO2m-mIKq5Xy0AeUYjXnmmsvI8yvRb52nMKzO5x-2CWa4pRWLdTC-De9g1H8hJQz4ctFgyOz53VXuEcDMfSSqnCkyrLorq13tERfsmKN1gFJIabzFVpHR61Ddin9Z5UraPp9GHdJsHBmQR9YuNCzKKKVzu76lKuy2MC1ZQ8TLI812sH81rN35lcnrJ0RKlP18Tq9-dUKc9XSDEJ7M66XEB2_KgcRjKoET8-Q6fB8ChFZepe0Mq7WUsaVkc5yQ990bO4Jyw5Nz-G6GxLihjZ3TCJ832IeMRjXQ1OAIeIGo6HhApDPue8x4vBgw4xra6I3E_czfi3KgiPwGP6Yg1qp0_noiB-kmUyPHqTJLY8Fnjrut104y1yZoCVqlrwMTgvcDqapfWoCzzDv9eWemHrfkBxw-MhyAkG2rj8yd7RXaXwf4hphgE-uN8u7MucBIjsdQruN8q4tPdIoU4Jqa1j3_AfzqHXj1mRRzU7yXXqf5TKTnXeJ9jqSZ2BrXMMdVVq5Pn4Cv6GaIJ1J9uPokRN0mly4IydcKiOVywS9pVd51VWJ1M3SpMz52hh7bYC9SqUYgyoFD9-BAYJ7nKRHBiplJuKYY5IsimudYprmTrkBBXNytBsLE9t3qef7gW-zkIUh801mM5_aYWjYOncEAwXCqLB1GyJjjJypafm2zXSP2dZYbbIywlMl-EYYuRd3aRxWSgWLUCN8BPGQZ-OUwOfc86JicfqnGyC6f02ASGhbrlU3YZPV2vQwnS8nJ5diygWKZlsLRnmpCOViOTlD6okQ9eyqhpPOaINuAU1d1At2tMMsvUGd6oHuiWEsVfNZQ-Qc2aKO6kQVLzK1RG1RjzXLNJcSWwcp1A8mr1kEhYcLDalfudkR9YKyQ0P6V0l3a3oVM1bWg8wtLszgt5WvQtt5YukrFsk1fpXSdLQbeEpKh-IzaKtmiQJYjOITeqKgWa9EMlnwTmuvFPOscmVuT266ndtednEn6BqWTuG6ZHArkS6rqaelHtNd9s8mtT4bSq2PqV4fU72U3nXVS6BW9SsU-SZ-24jspBKbdSnKQVKdhfX9IG2vmA74tGSdY0zMRdPSazjYiu0sxzCmwGbu7AVTuRVLO8Aj4mqTQdmSG2o5XS80cMDbptQSPPBN3QkZuN86N12dWnBv6L7NBZgMy3YIDFdd910m_MCiOrF56G6SQ6WEdKP85am1p4b8NwFjjZlqspAfLVOaSSf-h5_dxXA1Md0dRcAcTCBg3rdMIUg6aLMAWX0FoPp2DFnOy65OvZoj0wubOfjDBvloBu-KsnGWpYU6j6Fla51xk3tPDDra1nZBe5OxlK0ynBWllsaB0FFqmNnIaUOeJOhLthc-P1Wz910NDZakoSIdX9mpaA3l54_yb54s6erf_shjMe2hhsXDY8PdZXSTGGRNhLNYj-7ifw-PLWfXdjepZyBt068GcG2cTKODVTcGUzhfxbBSfTx5zMA2ra9iXZZZ9qyzy4zNcsxL-SNL71nmjVtW5HhGNs-vZCJeOp1fNx-oZGZtyKK6fK3VVb223vQqxo-cHVxleFeFUv17CiDoANbN8-udC4hUizkHn_TiLs06Gz8Cy_ddlxIjCCFaci1LwP-cMN2wHcO2fGoamIVhhinA-MGzwNYZ46Zp6KETLi500xut3F65TPSFlcuVa3WGZhu6OeZ5oQJdnuDktTwjBeTmidwP1fXXbspJwYVp8-pxNWG-FwS55qIYEkurJhKXpsEBclLOClVtqqP-1mBXE-nt2aAeP9rq-NGN63yUXGG8Uw2M6p3BW8H1tXfTKBboXL4Lw13Q2MEOns-kBamGyzEzMYNgQi5DqfDU8ZINXrl6BO7wAyY7uLlCUvDlskueY0CTz2cYbGxAZlXu9Oszp2sXeVkrpN3qlfbjNMtlOAmm7ipubUuQu1U6Pl4YekwYIPmey13OdEZC06a643sg-tQKPMKNkFAmXN80A99zKA0DypjOPce03MFlt-1dNGxB5OWi2npJHAa-5RJ8Jb4qCObYc50NNy2pXF6zXR5-1kaY9EQzckPAg6lSkJ1KsSlgKW5Rw8q2lQu-O3lJaeNk7FKGrEpNf13_rtJm9pdrMxKYIQspt0NihA4zuUlMz3GFRQPXYT4Pfct3TM92KBccut3hjgh88N09C_wccCq_RJutVWK0zt1tuQaz_3_RYN9i9mf9XtcVMu4M6TDtfZHeRHznokgTsay7iAi4j_uodM8HE8wNN9ANyzUcW8cpE-66NrO4ERBCwag7xDIp8QLhUsd1LRDzUQLurFJdHojyTGjlWSEd3VO5jw_y4EPAiYopRGd620ccr0NW6gi3fwdAxq85vFCVZX0ZhcXOXlJEAQR6y8w0OXHx-1aMU9AIAWcC3CDfdEVAQxGYwiWuA-OY6Drnrg02wyeGBVYiBNMQhLrdYSa1-plJ2QhuqnOvF9g5kFwjZr0qeyHrVW0ClxnNasNJnXGu0pLlfgzZhHk-VCdajvaakqrKhUxXlQet4siRVa7eE2muHVorFnfQhdV0p3svTw529ueeJ-dh3sdFNKszhmrrS7nOdz8TmIhvCYjBKcOVcp7t4pZFyhn3BScBD13mWcQzTG5ZlNPADzyuB4HrMc8IDebqjuMawbodjA-yejwZJsKcjNxYU_HM6FsHLeHLs-5QjszuUQusXwItfXgD0GKg-FAuQZI9umo7b5vG8hrSx9TepW5rE1DZaJlbAAn4Ju5lb--TfsWQBLfwZJ7vyFmCxZ2qwrDCELQoM33LBgVr2RbhJh7A4fs64b4HatZ1LMpAJwSEh4ELXgQ1LWILV4SmNbxnc9ENLOPsLL1pxQ34z354bC0a7YE5l4aEbY0Fb4z9E0K6xv0_NtG6S8maqdWRe0YUA_-C9RxDotccxrp4gNTysUz_eIEb57UI0E5UTgFvz7z352_wEyTqOKuPEkur0wIdFEyTr8ABr7g5sLWDqK_Bg7cwehGdVYi0v5H2SpwvbCRd0UjMlvRgvhIxRIL9GEYvxn4a3Gvtk-0X0Vgv2ssYlGXej6EPVJQWAwikF0GtROzFsHoRUNENSBElwxh0g56RCP090i-neLBFB1wdc1afmlyxoP-N1NkTZAwBdwUBOoaAs4KAMYKAvgKffSW--ZX41gh82k9AOU1jusBegb-JjO0tdfl6-E3ovxFXG9FH-E3on2UpnkiZVo7xQRolG1XYS6BpgcyWnwSA0ocsT-6COMx2YEAmaSBU39qOuRkBh9ltAvLnJgSYSVyrIaB-bkLAMohBGwLqZ0kAp_YkI3G6661EwmXIj7QcHr5tWQK19Ob_kA0QWwbhm2Bv0mhlVb6oWjAuXTzltVQHVUonEe_eQnAsv2iGT6sfL-SBldrFNL3bA98Z3LHLNI3z-gRLCAkgxK9_BiIvIrV-HoZfrD4H8KJcqauUQ_nJsqL8GJv0j16KmfSVf3iU4GKv6gPl7fIypAGIKFYHYKolM1DUtEaeizm_wYM24Tl-LAvK9t68gRL1KN-_Pzy7qPRT5-ExzpjhpxJnXgQhOH6OT53rX7a3c8y-fLh4aCi44PEcZDIpP_1XtjXmHr7ZI23Go2Sv4YFkwMIzefh_-UU6_F5d2U6Bn6mr3lEURvMD-rnlgWkqaq_9zjLfV55f-gLeVfOVL12yG9SMXznXNVGZb5ONUC8IsufxuG5N-yHtPqxZcaW02KkoeMALroTsGdT_TL4m3KhpUvUNAi1WrUFDgwMdP1-Kn1lpDgR4pP1e9T_AyE_mIf0WEfXhQPw0oPys30JpOWD6WCD7qMWE8ve_jwX5s0ZET1NPHvNVs4C0OdCU9r-9IlNB9XCgKioht5UL-3GUBJd3aT8XZCl6l2egkxJ_DTcktGKFpNjihiwqwbCsVKJKJP9z47q-Nxq9pEbxZSbEc8MijrtFIzivh_ABaJh5xmO1qOQ1z-bRwFCWZdoFhPOB_HpZbwf2kOsR6b5Kt3Vw4xYUPH1GLYgaFPAaTm3DPzlZM94rcITul_QOyJLEbwWjWnyCLsWcrDpEbZBLJZSmwNZyqUO0n0sdkO3kUlucPoL22o95gGea9zEIy7UKYBVrGkI946sp7BqNbVeTJtV1ayvV5B7uEsJPit1f_D6PMgEe5g1P5OcyepXlxXw2A29OAQ_1ZJdSn_OzUNewUJMOa9Rr_TWcuZhm6TxopNntsKEsrN-fdj0_LO11-iTaNr6uHFbvwreYBB_oewmCqfsSqP_l24R6WNCpZxsZ8SG6EVm-L7_b28sGCVAlORRcPycaSj18aFWztVxQxmcVG7QKZAUH2lZumQUlge00_ns4w1OAQwe6Px40_jWUhmBrjX-HaL_x74D8FUGBLO63dyqlsXnATxobiKx97j7vHj820drnj21jFkAdDDVgAarC3p5WhX0xr8La1n6UBSN74i8YhyuyMeTfnIzZRo9Sjq72xF93gBHjed_G1InW2Zm6lV5otdNQZU3PRS6yW_XN3Lq_nXaHL-xMHOjzQao9EjDcgmdbNx4-8kwlGAa4A-VaBdBvl2sKq5nSVLR9TDgUYYQZ_0VOdJR0BbSGHV1aq3myUO8WMiYTPFjNFYRYx5KGyhp-tKrbTifu6DNEmbnoNx114SqPrQTqUxuqZPuzEdJ2lMtMFswGfd53RAqajeaMlG10z-rTQfB0igFV2D1BZKCXO4R6Orlb0ZYm4PYynycCP-WTDgYq5_wmCiBIyeWp2eviFAldAveHKW2I7U9RniQ5BCBSjw1y6CjEL1PiRM5a9jSg_cxpyrefNdUX1Ht5UheuntlK0-CUX0V-b86nKtzyuT48hfaU4-E3A5Oe8pjaGmIVQ1qkejjSKv23247_lTEhSNOM78tNNtlghA4gWg3T7-e06fTG661qvs_kbTSTt31u0NZJcb2ivPqSetNzdscs1SvPG8B-eV6i2Oe0LtW6pdnX4o8oi_AzAPNswH1XIFUyvoJcmX1tE-1hTqd8C81VZ2o6y0XwMsMtFEPT0gihVSCrp6QbYr0rG5ri7ebKeVTga4JT6stGD7jCDZRWgq30hReI9nBoEWTLXR38JMxKV0d-M2aUq9Mi1Sc5TemWhcl_AzfnXOAXZWV8VWa3e12dBmw5C94xD4v0-uR4scotFeD32fw6v5iJGJvaL8IIUp-QWkOuEuUO0R7mdMq3Ww9eFPdZkp9iZTAk-hkkYSoONaCrOLRItj2L0in6O3DnWGTyuxAjuNOArudOA7vEnapoy63D91zJsOAIHoRgzwb5UkOsZUsN2c-Vuvh7aPVlC5rym6mY3Q_EVK3ywYVMCqB_FVOJ_Gz73vwoCYUAnAFnoSkeCCHL8t5Z0hL1eyrkb72o-XuMNEqcXonPmLqe9bMHSrWyeBVbKiJ9E0tl0RbERU0s9PfQ7uq0p0ENpwqH9BuW9mo3ifZ9KeL4pYhbN2TPoQcvp5kYUml4RNjJ-pnPSj5KUp05z6t6O4Ys3FpTKE_sGTMhrPZh5uMmhEvgFRPCJcT3CeHxQc53f369xv84jfB4gfxdeDnFj_YmYigbVkFWZ2ZVwANr4Zbp9i2F66l9a8X6SiRzeNHh3WpLn4FYu2GtxKgQBvasLUBtvwr4HjCMDBj4VZRcHQzNFahi7WDdTEFNpi82qMq2PCj4j-yK_24g1k6VXEYz3FcmBs0CAsjda2LYGDREerqmVcN31f-3V_0fokK-9CCrKoC1HKoA-zlTlW4_Rw5ieTjjsOyo8vUSo-AGBEUVbp8L_LfZCPURAvHBbckIoCmIob3JFY3BfVASfUtnX66jAo8ExYMR0mT4PIYGTlOHVK-diukSbsmuhFRfPmzTlWCd0kbqFh82YtfmdZfU30E9pDnu2fd4sUJFAIymgEboiZrgkK6oAf4OocT3hMuI5dUnSTjPOzv7ltZXw_vME7lEcU32MghEgBjqcwN9i_m6EFuy1How1967jVqdQvs3OjxN9UPZTvn1C3kZOlAEy_A7mPl0aDO1iIVo6PR081CN3_v539rPPAM_f0XXSoCBTm2Q-_qzobzUheVtdUCkOr0Rb_GgneoUR1k9KY9IhB8al8fcgO-Z5yfqxG1eH3xzkoAZTrja9jgXOD0J5X4Fa1T3LTADe18uaVR5o1yeApoGeKKjYbGJTeiEmg5cHGZPDMasiWEbZMIsi0xM4sLFMOjEsqgxsSlxJrZNrIntmObEYa4xcWwAcS2TTYhuEHNCiO1YE0J1C6-E4JVZFK4OQBNDtwGGGQjPJJZpuPDEIqYOV-bAE8um-MRhcLUNpGYzy4GrZeITWwdqDjFtuLrQKoLflZhQnREGV_kqeBgrXB2G964JV2gQPCGGY8PVhvZQapqARS1oIaUO1eHqUihlFGGYBYygDN-FMpcijxhStpjtTqit470NjIKrjZQdgnU5xMZ72RI8zxWvLjx3KVJzGXJYZzaDq2XiPbbE0F2iTwz8xAhcHQodQIkLMNS14d7QHSg1THgjg-kEr1Qn8gq4zLShlNny3iEGXqFGw9QZ3OORd9CdFlJ2mAVPXMPBKwOeG64LbwdthZYzZOsESBrwhAJX8Ar1Mmgogyu8_YQBEDyHrsB7y3Un8shZuFKbyqsDV-wR6G-CV-w7YKEJ946ONB2UB-YYwDG4MnxuGwyvwEnmEsR1KbwpSJbuTEwduhCu2FOmjq01ic4cvEKfmsREEcXzquAKsgZXg7hwZcBPk1oWXh3dBglmUKNp2FjKdBevDGoxsUFwdbEWE_gNVwtkD64WPoFGw9U1jAlwGfrOBCbhvXzi6A60xIGOn5guiMXE0kHU4ApMnFgEqsErcAZE28R7B3hrAcOgFIQS7kGwnIkFHc8m8uxdvLp4RWmxGIV2WsB6KAXBIXC1YRRYJowPuFLgHowfw31Ufg2JZ_d7XdUh9XsBuuaDyHIZE5BP5dc8Xrw_f6P09LQobvLnz57d3d09veHFNA3F5ygWT_109uwGCIGO2pWqcBcpPduDf_tXpwfp1XG-l1-9Pr7Kw8Off3l3_fmEHB_578l-Er46PBE_7lu3Jxd69OH-I319lM8PIid6Q366y377MTj9fMqOfrvePTs4_XR8vX_904cP-3-8P_v9_PDzkau_n53PyY-Wnu1e2uZPv8ZHn99_vDmnx28-vGfFh734Snw8nv764_Hs7OfCvTqfHV788uHmt2gW3HL_5nf7453pCXN-SO1d74_i9vLVya5_FxgHSbgvDm7YbTL7NTz-0b1LD3-6uowOT3-5DKe_zo5nqf96yqxXn36Znkbv3r39-dc3bvzbLj837-5T8fq317__pN-cvY5fv75iv5_x_Pq1dZrdzO9-e3P4S_7W-uMX--K4uHxt2d6czz9dOLn3x8-3sbU79T79dnfy815yCiz62X7FT4P8_mPy5sd8_usfx59O5znV_7gOf0qCVz_r5Ow9CX7xSP7bLydB_CP9-fDX3eLGNQpo4u6Pb9n8t_h2_tsnK_uUvd79NHUODu-CTy9Pnavb--uznyI3zWhy5v3i3tn260_F0a4buntn1tmn4vZTcre3p8xT1fMvPlafUiCVPUBbIFV-pb4bla0UXKmepIop1YRSEEoptAazGkLlMECRrcxjXSutai2thNL9UqN3dHmplaUOlnq01IhKC0o919FeUleVOgDHdPdI7Lz0TtSv5mz6_pO8l-BY_4HdS3C0_1zuJThj4PjtZ-3Wvnh3K7IsCkTV-A_K_6gel19_KhtFWu-CZrquehgLVJzbarE0hyPQKMiB3qBJazYGjVhmG02ey7oejTkOKrsKTWr8EWjAVNrGAqswAsuwwWK0-gZV-BhGgl9D2mig7UfVRkhLsqSir9H2qk_N1IiB-PxWDR2MB4r6Pi-y8n7BoZOOWulu9bhYyrlSbpUafsplGnCWSgep5Rr1uUOgM0onRzkzbdel5ZCUDkPHMZD6o8fQS-PeY8rbRrxtsqWxlga6Y2rRmNbjrDO0YNiBBy6ddXTRK1f9QyTuwMjiURMXRSY5jeejF7w4jKAPM_mRtioY-SNNqzPYDfXrZxlO4N0v5deYXjw7A0v7LtyfRzGeyEz_tfP_AHv-lxo=</textarea>
+        <div class="btn-row">
+          <button class="btn gold" id="copyPobBtn" type="button">คัดลอกโค้ด PoB</button>
+          <a class="btn violet" href="pob/pob/dagger-walrus.txt" download>ดาวน์โหลดไฟล์ .txt</a>
+          <a class="btn" href="pob2://poeninja/profile/code/QuietSeal-4977/conquerorsofwraeclast/ConquerorsWalrusTwo">เปิดใน PoB2 (pob2://) ↗</a>
+        </div>
+        <p class="src-line" style="margin:2px 0 0"><b>หมายเหตุ:</b> PoB มี <b>Mageblood</b> (465 div) ติดอยู่ในตัวอ้างอิง — แผน 500 div นี้เปลี่ยนเป็น rare belt (~2 div) เพื่อเอางบไปลงมีดคู่ · ของของ Squire (Tempest Scratch / Havoc Spiker / Crown of Eyes / Irongrasp / Master’s Reach / Fate Stride) ไม่อยู่ในไฟล์ PoB — ดูรายการใน planner</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="leveling">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">08</span>
+      <h2>Leveling Roadmap — ตัวใหม่ Duelist → Knight (BOB) ใช้กระบอง/มีดก็ได้</h2>
+      <p>แผนสำหรับ “วิ่งแอคตัวใหม่” จนเข้าบิลด์ BOB ได้ครบ — อ้างอิง Ruetoo (Leveling 1-40 / 41-55 / 56 Swap to Squire), Jorgen (Charged Slash + Bloodied Blade), BigWingz (งบ life version) และคอมมูนิตี้ Reddit</p>
+    </div>
+    <div class="panel" style="padding:16px">
+      <div class="lv-budget">
+        <span class="chip gold">งบ leveling ~3–6 div</span>
+        <span class="chip">Crown of Eyes 0.2</span>
+        <span class="chip">Irongrasp 0.4</span>
+        <span class="chip">Brutus ×2 0.6</span>
+        <span class="chip">Hallowed Monarch 1.4</span>
+        <span class="chip">Leer Cast + ของถูก ๆ</span>
+      </div>
+      <div class="level-wrap">
+
+        <div class="lv-card">
+          <div class="lv-when">Lv 1–12<small>Act 1</small></div>
+          <div>
+            <h4>เริ่มด้วยคอมโบ Duelist: Bloodied Blade + Charged Slash</h4>
+            <ul>
+              <li><b>Charged Slash</b> — Elemental Armament II · Ancestral Call II · Magnified Area II · Elemental Penetration</li>
+              <li><b>Bloodied Blade</b> — ใช้สร้าง Ready Stance แล้วตามด้วย Charged Slash · ซัพพอร์ต Rage III · Rapid Attacks II · Cold Exposure · Ancestral Advantage</li>
+              <li>เจอบอส: กด <b>Engage</b> ก่อนเพื่อ proc Parried แล้วค่อยคอมโบ (Engage + Rapid Attacks II / Ancestral Call II / Lunar Bombardment)</li>
+              <li><b>Herald of Ice</b> (Spirit 30) + Magnified Area II / Elemental Armament II / Elemental Focus · เก็บ <b>Freezing Mark</b> ไว้ใช้</li>
+              <li>ไม่ต้องรีบมี Bob — โฟกัสดาเมจตัวเอง + Life/Res/Strength</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="lv-card milestone">
+          <div class="lv-when">Lv ~22–29<small>Act 2 · Trial of the Sekhemas</small></div>
+          <div>
+            <h4>จุดที่ 1: ปลดล็อก Bob — Summon Squire</h4>
+            <ul>
+              <li>ทำ <b>Trial of the Sekhemas</b> (area level 22 — แนะนำเลเวล 27–29) → ที่ Altar of Ascendancy เลือก <b>Knight</b> → เอา <b>Esteemed Mentor</b> = ได้สกิล <b>Summon Squire</b></li>
+              <li>จากนี้ Bob จะเดินตามคุณทั้งแคมเปญ — ใส่ <b>Leer Cast</b> (หมวกเพิ่มดาเมจ) + <b>รองเท้า</b>ให้เขา + อาวุธ 2 มือ flat phys DPS สูงสุดที่มี</li>
+              <li>สกิลหลักยังเป็น Charged Slash + Bloodied Blade เหมือนเดิม (Ruetoo ใช้คอมโบนี้ยาวถึง Act 3+)</li>
+              <li>เก็บแต้ม Ascendancy เพิ่มตามคอนเทนต์ที่ทำได้ (Trial of Chaos / Sekhemas)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="lv-card">
+          <div class="lv-when">Lv ~30–44<small>Act 3–4</small></div>
+          <div>
+            <h4>Bob เป็นเพื่อนร่วมทีม — ยังไม่ทิ้งดาเมจตัวเอง</h4>
+            <ul>
+              <li>เดินตามแผนผังเลเวลอัปของ Ruetoo (1–40): ชาร์จสแลช/บลัดดี้เบลดต่อ; เก็บโหนด Strength, Companion, AoE, Sturdy Ally เมื่อทางผ่าน</li>
+              <li>อัปอาวุธทุก 3–5 เลเวล; เก็บ Life/Res 75% ให้ครบ; อย่าเพิ่งไปลง CI</li>
+              <li><b>ซื้อของ BOB ล่วงหน้าได้เลย</b> (ถูกและไม่กินงบ): Crown of Eyes 0.2 · Irongrasp 0.4 · Brutus’ Lead Sprinkler ×2 0.6 · The Hallowed Monarch 1.4 (ใส่ได้ Lv54) · Leer Cast</li>
+              <li>ถ้ามี Spirit เหลือ: War Banner / Herald of Ice — ยังไม่ต้องรีบ</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="lv-card milestone">
+          <div class="lv-when">Lv 45–46<small>จุดเปลี่ยนหลัก — BOB Online</small></div>
+          <div>
+            <h4>Bob ใส่ชุด BOB ได้แล้ว: Irongrasp + Crown of Eyes + Brutus’ Lead Sprinkler</h4>
+            <ul>
+              <li>ของ 3 ชิ้นนี้ <b>req Lv45</b> ทั้งหมด — Bob จะเริ่มใส่ได้ตอนเลเวล ~45–46 (คอมมูนิตี้บอก “เริ่มรู้สึกดีตอน 46”)</li>
+              <li>ใส่ <b>Irongrasp (เกราะ)</b> + <b>Crown of Eyes (หมวก)</b> + <b>Brutus’ Lead Sprinkler</b> 1–2 เล่ม (ถ้า 2 เล่ม = dual wield) → เปิดสูตรStrength → Iron Will → Attack Damage</li>
+              <li>สกิลให้ Bob: <b>Sunder</b> + Brutus (งบประหยัด) — เริ่มปล่อยให้ Bob ทำดาเมจหลักได้; คุณคอยซัพพอร์ต/Parry</li>
+              <li>เงื่อนไขจาก Jorgen: อย่าเพิ่งสลับเป็น Bob 100% ก่อนมี Brutus หรือไม้ตีสองมือ DPS สูง ๆ — ถ้ามีแล้วสลับได้เลย</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="lv-card milestone">
+          <div class="lv-when">Lv 54<small>The Hallowed Monarch</small></div>
+          <div>
+            <h4>ใส่หมวก Hallowed Monarch (req Lv54) — Holyflame Link + rare mods</h4>
+            <ul>
+              <li>สวม <b>The Hallowed Monarch</b> → เปิด <b>Holyflame Link</b> ค้างไว้กับ Bob ตลอด (+flat fire 2% ของ max life + rare mod เหมือน Headhunter)</li>
+              <li>เริ่มเก็บ Spirit ให้พอลง <b>War Banner / Defiance Banner / Dread Banner</b> (ค่อยใส่ <b>Enduring Legacy</b> เมื่อมี Fallen Formation)</li>
+              <li>Cap elemental res ให้ครบ — ยังใช้ life-based ปกติ</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="lv-card milestone">
+          <div class="lv-when">Lv 56<small>Swap to Squire (Ruetoo)</small></div>
+          <div>
+            <h4>สลับเป็นโหมด BOB เต็มตัว — 0-button</h4>
+            <ul>
+              <li>Ruetoo แนะนำจุดสลับเต็มตัวที่ <b>Lv56</b>: ให้ Bob เป็นคนตีทั้งหมด; คุณเดิน/คอยคุม link</li>
+              <li>ถ้าเป็นมีด: เริ่มใส่ Blade of Night / Shroud / Viper’s Bite / Viper Strike ให้ Bob ได้เมื่อมีมีด elemental DPS ดี ๆ (dagger base ระดับสูงมักต้องเลเวล ~60+ ตรวจ req ในเกม)</li>
+              <li>ใส่สกิล/ซัพพอร์ตให้ Bob: Ancestral Call II · Feeding Frenzy II · Elemental Armament II · Magnified Area II (Vorana’s Siege ถ้างบถึง)</li>
+              <li>ถ้ายังไม่มีอาวุธดี → ใช้ Brutus + Sunder ต่อไปก่อน ไม่ต้องฝืน</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="lv-card milestone">
+          <div class="lv-when">Lv 65<small>Duality + The Master’s Reach</small></div>
+          <div>
+            <h4>อุปกรณ์ตัวท็อปของแคมเปญ: Duality (Lv65, 127 Dex, 50 Int) + Master’s Reach (Lv65, 55 Str, 55 Int)</h4>
+            <ul>
+              <li><b>Duality</b> + <b>The Master’s Reach</b> ต้องเลเวล 65 ทั้งคู่ — ระหว่างนี้อย่าลืมแพตช์ Dex ให้ถึง 127 (Astramentis ~1 div / attribute nodes / Jewels)</li>
+              <li>ได้ Duality + สกิล Whirling Assault / Tempest Bell ครบ → เข้าสู่บิลด์ <b>WA กระบอง</b> ตามหน้า WA (หรือใส่มีดคู่ถ้าเลือกสายมีด)</li>
+              <li>ใส่ <b>The Fallen Formation</b> + <b>Aegis Aurora</b> + banners (ถ้ายังไม่ถึงงบก็ใช้ rare chest ไปก่อน)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="lv-card">
+          <div class="lv-when">Lv ~65–80<small>Early Maps — Life-based</small></div>
+          <div>
+            <h4>ลงแมพแบบ life + armour/block ก่อน</h4>
+            <ul>
+              <li>เป้า: Life ~3,000–4,000 · Res cap · Armour/Block พอใช้ · เก็บcurrencyต่อ</li>
+              <li>ค่อยเก็บ <b>Heroic Tragedy (Vorana)</b> + <b>Chaos Inoculation</b> ไว้รอ — <b>อย่าเพิ่งรีบไป CI</b></li>
+              <li>BigWingz: “Reroll to CI when you can have at least 4,000+ ES” — พอ ES ถึง 4k+ ค่อยสลับเป็น CI/ES</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="lv-card">
+          <div class="lv-when">Lv ~80–90+<small>Endgame Immortal CI/ES</small></div>
+          <div>
+            <h4>สลับเป็นบิลด์เต็มตามแผนงบ (300/500 div)</h4>
+            <ul>
+              <li>สลับ CI + Heroic Tragedy (Vorana) + ES gear → ES ~6,000 · Armour ~32k (ในแมพ ~80k) · Block ~51%</li>
+              <li>จากนั้นทำตามหน้าแผนงบของแต่ละสายได้เลย (WA 300 div หรือ Dagger 500 div)</li>
+              <li>ติ๊กเช็กลิสต์ในหน้า “ลำดับซื้อ” ของ build ที่เลือกได้</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+      <div class="note-box"><b>สรุปสั้น:</b> Bob เข้าทีมจริงตอน <b>Act 2 (~Lv25–29)</b> หลังเลือก Knight + Esteemed Mentor · เริ่มแบกได้ตอน <b>Lv45–46</b> (Irongrasp + Crown of Eyes + Brutus) · ใส่หมวก <b>Lv54</b> · สลับเต็มตัว <b>Lv56</b> · Duality/Master’s Reach <b>Lv65</b> · CI/ES ตอน ES ≥ 4,000 (~Lv80+). ระหว่างนี้ใช้ Charged Slash + Bloodied Blade ไปจนถึงราว Lv45 ได้เลย</div>
+    </div>
+  </div>
+</section>
+
+
+<section id="order">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">09</span>
+      <h2>ลำดับการซื้อ &amp; Checklist</h2>
+      <p>ทำตามลำดับนี้ — อย่าซื้อของหรูก่อนแกนหลักครบ (ติ๊กเช็คลิสต์ได้ในหน้าเว็บ)</p>
+    </div>
+    <div class="panel" style="padding:16px"><div class="checklist">
+      <div class="phase"><div class="ph-top"><h4>Phase 0 — เตรียมตัว (Dagger 500 div)</h4><span class="cost">gold + เวลา</span></div><ul><li><input type="checkbox" class="pick"><span>ตัวใหม่ Duelist → Knight ตาม Leveling Roadmap (Bob ออนไลน์จริง Lv45–46, สลับเต็มตัว 56+, Duality/Master’s Reach Lv65)</span></li><li><input type="checkbox" class="pick"><span>งบ 500 div = งบจากตัวเดิม/ขายของ + เติมได้; เป้าหมายใช้จ่ายจริง ~405–425 div เหลือสำรอง ~75–95 div</span></li><li><input type="checkbox" class="pick"><span>ถ้ามี Mageblood อยู่แล้วและอยากเก็บไว้ใช้เอง — งบจะตึงขึ้น ~465 div; แผนนี้ใช้ rare belt แทนเพื่อให้มีดคู่ได้งบเต็ม</span></li></ul></div><div class="phase"><div class="ph-top"><h4>Phase 1 — Core unique (เปิดบิลด์)</h4><span class="cost">~28.5 div</span></div><ul><li><input type="checkbox" class="pick"><span>The Fallen Formation ~26 div — ใช้ buy order ถ้าราคาเว่อร์</span></li><li><input type="checkbox" class="pick"><span>The Hallowed Monarch ~1.4 · Aegis Aurora ~0.1 · Crown of Eyes ~0.2 · Irongrasp ~0.4 · Heroic Tragedy (Vorana) ~0.4</span></li><li><input type="checkbox" class="pick"><span>Heroic Tragedy: ถ้าเล่น life-based ตาม PoB อ้างอิงจะยังไม่ใช้ CI — ซื้อเก็บไว้ก่อนได้ (ราคา ~0.4 div)</span></li></ul></div><div class="phase"><div class="ph-top"><h4>Phase 2 — แกนดาเมจ (Master’s Reach + มีดคู่)</h4><span class="cost">~199.3 div</span></div><ul><li><input type="checkbox" class="pick"><span>Rare Dagger #1 ~80 div — ลิงก์กรอง Dagger rare, Elemental DPS ≥300, APS ≥1.6, ราคา ≤80 div</span></li><li><input type="checkbox" class="pick"><span>Rare Dagger #2 ~80 div — ใช้ลิงก์เดียวกัน; เป้ารวม 400+ total DPS/เล่ม + crit/AS/+Melee skills</span></li><li><input type="checkbox" class="pick"><span>The Master’s Reach ~38.3 div — req Lv65, 55 Str, 55 Int</span></li><li><input type="checkbox" class="pick"><span>Astramentis ~1 div — +all attributes</span></li></ul></div><div class="phase"><div class="ph-top"><h4>Phase 3 — Rare / Jewel / Gem 21/20</h4><span class="cost">~57.1 div</span></div><ul><li><input type="checkbox" class="pick"><span>Rare: sceptre (4) · gloves (3) · boots (4) · rings ×2 (8) · belt (2) · jewels ×6 (12) · charms/flasks (2)</span></li><li><input type="checkbox" class="pick"><span>Kaom’s Roots ~0.1 · Strength runes ~2</span></li><li><input type="checkbox" class="pick"><span>Skill Gems & Quality ~20 div — เป้า 21/20: Blade of Night, Shroud, Viper’s Bite, Viper Strike, Ancestral Call II (corrupt/uncut)</span></li></ul></div><div class="phase"><div class="ph-top"><h4>Phase 4 — Anoint / Corrupt / ออปชัน</h4><span class="cost">~14.7 div</span></div><ul><li><input type="checkbox" class="pick"><span>Anoint (Gigantic Following / Warlord Leader) ~5 div + Corrupt The Hallowed Monarch 2 sockets ~5 div (anoint ก่อน corrupt)</span></li><li><input type="checkbox" class="pick"><span>Against the Darkness ~3.7 div · Megalomaniac ~1 div</span></li></ul></div><div class="phase"><div class="ph-top"><h4>Phase 5 — อัปเกรดพรีเมียม (งบ 500)</h4><span class="cost">+60 / +30 / +15 / +20 / +50 div</span></div><ul><li><input type="checkbox" class="pick"><span>อัปมีดคู่พรีเมียม (+60) — Elemental DPS ≥400, APS ≥1.7 ราคา ≤110 div/เล่ม</span></li><li><input type="checkbox" class="pick"><span>อัป rare/jewel พรีเมียม (+30) → corrupt/roll เพิ่ม (+15) → เงินสำรอง (+20)</span></li><li><input type="checkbox" class="pick"><span>ถ้าใช้เต็มงบ: อัปมีด/rare ระดับท็อปสุด (+50) → รวมใช้จ่าย ~474.6 div เหลือสำรอง ~25 div</span></li></ul></div>
+    </div></div>
+  </div>
+</section>
+
+
+<section id="notes">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">10</span>
+      <h2>ราคาอ้างอิง, ทางเลือกประหยัด &amp; ข้อควรระวัง</h2>
+      <p>ราคา ณ 28 ธ.ค. 2026 (SC Conquerors of Wraeclast, 1.0) — ตลาดผันผวนเร็วมาก ควรเช็ค trade/poe.ninja ก่อนซื้อทุกครั้ง · ปุ่ม Trade ทุกปุ่มตั้ง Instant Buyout (securable) และกรองราคาสูงสุดไว้ให้แล้ว</p>
+    </div>
+    <div class="cols">
+      <div class="box">
+        <h3>สแนปช็อตราคา (poe2mt · 28 ธ.ค. 2026)</h3>
+        <div class="pricelist" style="grid-template-columns:1fr 1fr">
+          <div><span>The Fallen Formation</span><b>26 div</b></div>
+          <div><span>The Master’s Reach</span><b>38.3 div</b></div>
+          <div><span>The Hallowed Monarch</span><b>1.4 div</b></div>
+          <div><span>Crown of Eyes</span><b>0.2 div</b></div>
+          <div><span>Irongrasp</span><b>0.4 div</b></div>
+          <div><span>Aegis Aurora</span><b>0.06–0.1 div</b></div>
+          <div><span>Heroic Tragedy</span><b>0.4 div</b></div>
+          <div><span>Astramentis</span><b>1 div</b></div>
+          <div><span>Against the Darkness</span><b>3.7 div</b></div>
+          <div><span>Megalomaniac</span><b>1 div</b></div>
+          <div><span>Kaom’s Roots</span><b>~0.01 div</b></div>
+          <div><span>Brutus’ Lead Sprinkler</span><b>0.3 div</b></div>
+          <div><span>Duality (runeforged)</span><b>~10–20 div</b></div>
+          <div><span>Headhunter</span><b>297 div</b></div>
+          <div><span>Mageblood</span><b>465 div</b></div>
+          <div><span>Aldur’s Legacy</span><b>~193 div</b></div>
+        </div>
+        <div class="refs">
+          <span>• 1 div ≈ 22.8 chaos ≈ 380 exalted (poe2mt, 28 ธ.ค. 2026)</span>
+          <span>• แหล่งอ้างอิง: poe2mt.com · poe.ninja (Knight ladder 19,014 ตัว) · Mobalytics (BigWingz, Ruetoo, Jorgen, Big Tomato) · Reddit r/pathofexile2builds</span>
+          <span>• ราคา rare/jewel/gem เป็น allowance ไม่ใช่ราคาตายตัว — ปุ่ม Trade กรองตามเงื่อนไขที่แนะนำไว้</span>
+        </div>
+      </div>
+      <div class="box avoid">
+        <h3>ของที่ “ไม่ควรซื้อ” ในงบนี้</h3>
+        <ul><li><b>Mageblood (~465 div)</b> — PoB อ้างอิงมีติดอยู่ แต่ในงบ 500 ไม่คุ้ม; ใช้ rare belt Str/Life/triple res (~2 div) แทน</li><li><b>Headhunter (~297 div)</b> — บิลด์ได้ HH effect ให้ Bob ฟรีจาก The Hallowed Monarch + Holyflame Link</li><li><b>มีดราคาแพงโดยไม่ดู stat</b> — ต้องเป็น elemental DPS สูง + crit + attack speed + +Melee skills (ไม่ใช่แค่ชื่อ rarity)</li><li><b>Aldur’s Legacy (~193 div)</b> — Astramentis 1 div แทนได้</li><li><b>ซื้อมีดก่อน core ครบ</b> — core 28.5 div ทำให้บิลด์ออนไลน์ก่อน ค่อยขยับมีด</li></ul>
+      </div>
+    </div>
+    <div class="cols" style="margin-top:14px">
+      <div class="box">
+        <h3>ทางเลือกประหยัด</h3>
+        <ul>['<b>ข้าม The Master’s Reach</b> (~38 div) → rare gloves (Big Tomato ระบุว่าใช้ rare แทนได้)', '<b>มีดเริ่มต้น ~13 div</b> ที่ elemental DPS ดี + Betrayal of Aldur rune — มีคนใน Reddit ใช้แล้วแรงก่อนขยับตัวท็อป', '<b>เริ่มที่ Brutus + Sunder Lv45–56</b> แล้วค่อยเปลี่ยนเป็นมีดเมื่อมีของ', '<b>ไม่ต้องมี Against the Darkness / Megalomaniac</b> — ของแต่ง; เก็บเงินไปลงมีดก่อน', '<b>life-based (ไม่ CI)</b> — ตาม PoB อ้างอิง; ประหยัดและไม่ต้องรีบหา ES gear']</ul>
+      </div>
+      <div class="box">
+        <h3>ข้อควรระวังของบิลด์</h3>
+        <ul><li><b>Bob AI + บิลด์พึ่งมีด 2 เล่ม</b> — ถ้ามีดเล่มใดเล่มหนึ่งห่วย ดาเมจรวมจะร่วงทันที</li><li><b>Shroud/Ambush ต้องมี Holyflame Link ติด</b> ตลอด ไม่งั้นเสียทั้ง flat fire และ rare mods</li><li><b>ดาเมจขึ้นกับคุณภาพมีด</b> — ตรวจ elemental DPS, crit, attack speed, +Melee skills ก่อนซื้อ</li><li><b>Bob ตาย = ดาเมจหายเกือบหมด</b> — ระวัง AoE หนัก ๆ</li><li>ตัวเลข rare/gem/jewel เป็น <b>งบประมาณ</b> — ราคามีด rare ผันผวนตาม roll/league</li><li>ตัวอ้างอิงเป็น life/armour/block — ถ้าอยากไป CI/ES ต้องเปลี่ยน gear/tree เพิ่มเอง</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>BOB Squire Planner — Duelist Knight · PoE2 1.0 Conquerors of Wraeclast</span>
+    <span><a href="https://github.com/balagux/bob-squire-planner" target="_blank" rel="noopener">GitHub</a> · <a href="https://balagux.github.io/bob-squire-planner/" target="_blank" rel="noopener">Live site</a> · ราคาอ้างอิง 28 ธ.ค. 2026 · ไม่ affiliated กับ Grinding Gear Games</span>
+  </div>
+</footer>
+<div class="toast" id="toast">คัดลอกแล้ว ✓</div>
+
+<script>window.BUILD_DATA = {"items": [{"id": "c1", "name": "The Fallen Formation", "slot": "เสื้อ · ผู้เล่น", "price": 26, "cat": "core", "note": "เปิดระบบ 3 banner + Enduring Legacy — ราคากำลังพุ่ง +426% ใน 7 วัน ใช้ buy order / รอจังหวะย่อ", "links": [{"label": "Trade", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAClWOOwrDMBBEr2KmVmFIpwP4BOmMCRtrQwT6IckhQejullwpWw3zhscWpEz5SJAFPmTtHSQS70ekp2FUcfGG14L8C9woOQWBlzaZYwdb3QQc2c7ub54WMobdtPho6RIO4yaJpPgxFEMMUe_894nSH-24GSx9IW9z7XcCRcJ2BbQAAAA", "alt": false}]}, {"id": "c2", "name": "The Hallowed Monarch", "slot": "หมวก · ผู้เล่น", "price": 1.4, "cat": "core", "note": "Holyflame Link + Bob รับ rare mod 60 วิ — anoint ก่อน corrupt (Gigantic Following)", "links": [{"label": "Trade", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAClXOMQ7DIAwF0KtEf2bLxgm6dOsWRZULroJEAAFpGyHuXuhEPVl-X18uSJnykSALfMjGO0gkVkekh2VU8fPGS0E-AzclpyHwNDZz7LDWVcDR3u228XQha_2b9XT1jqLaxnAriaT5PhyGNUSj-O8TbV7GcWvY6QM51z5f9w5RjrMAAAA", "alt": false}]}, {"id": "c3", "name": "Aegis Aurora", "slot": "โล่ · ผู้เล่น", "price": 0.1, "cat": "core", "note": "block ฟื้น ES 2% ของ armour ใน 4 วิ — เครื่องยนต์อยู่รอด ถูกมาก", "links": [{"label": "Trade", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAClXOQQoDIQwF0KuUv3bTrbs5RxlKOqYlMKMStbSIdx_tymYV8pLwK1KmXBJsRYhZgodF4q0oPXZGMz_vfKvI38hdyTsYPGXPrAPWthp4OoYt_JJ0WYoGpXmpHys5vk-DqY0qG_8lcPIWz_3DQR_Yaxt1AqpjJ7mrAAAA", "alt": false}]}, {"id": "c4", "name": "Crown of Eyes", "slot": "หมวก · Bob", "price": 0.2, "cat": "core", "note": "Spell Damage → Attack Damage — req Lv45 (Bob ใส่ได้ตอนเลเวล ~45–46)", "links": [{"label": "Trade", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAClXOwQrDIAwG4Fcp_9nLrl7HnmKUkdUUhFYlptuK-O7TnVxOIV8S_oKspEeGLYhJfQywyLwcQs-NUc3PG98L9EzclIKDweo3Zekw19kg0N7tKvEdprhOt5PzuNWuhRw_hsHQJvEL_0Vw_uUDtw87fWAvtdcXbgfCYqwAAAA", "alt": false}]}, {"id": "c5", "name": "Irongrasp", "slot": "เกราะ · Bob", "price": 0.4, "cat": "core", "note": "Iron Will: 2 Str = 1 Spell Damage (+100 Str) — req Lv45 · ใส่ Strength runes ให้เต็ม", "links": [{"label": "Trade", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAClXNQQ4CIQwF0Lv8NRu33MAzmImpQzUkM4WUjtEQ7i7MCrtq-tr-imJkR4GvSNliEngUXg-lx8Zo7vTOtwr7Zu5KEuDwjJuxDlja4iC0D7tqkpdSyfNGv1QKfJ8GU5s1rvwXH-I7CvcPO33gL23UD1c4MpmoAAAA", "alt": false}]}, {"id": "c6", "name": "Heroic Tragedy (Vorana)", "slot": "Jewel · ผู้เล่น", "price": 0.4, "cat": "core", "note": "Strength → Energy Shield + เปิดทาง Chaos Inoculation — เลือก seed/Vorana ให้ถูก", "links": [{"label": "Trade", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAClXOQQ4CIQwF0KuYv2blkhN4AHdmYipU02QGSGGME8LdBVfYVdPXNr8iFyp7hq2IqUgMsMjsdqXHymjm551vFeVI3JWCh8FT1sI6YGmLQaBt2IU1ijtdlV7sj3mtnyt5vk-DqU0qjv8yeHlL4P5how_suY36ArJbDMutAAAA", "alt": false}]}, {"id": "u1", "name": "The Master’s Reach", "slot": "ถุงมือ · Bob", "price": 38.3, "cat": "upgrade", "note": "req Lv65 · กิน soul จาก rare/unique → skill speed + Boar Idol Rage — ตัวเร่งดาเมจของสายมีด", "links": [{"label": "Trade", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAClXOMQrDMAwF0KuEv3Tx2C6-Q5fSrYSi2goxJI6xnNJifPfamVxNQu_zUYYkSrtAZ2whuc1DQ9jskV4Lo6jDKz8y0jdwVfIWCpNbEscGYxkVPK3N7jMPV5IqJxluTGbuo7UikuVnd-jWEJ3hvz-sezvPtWGlD_T5Utr8AATCLOCyAAAA", "alt": false}]}, {"id": "u2a", "name": "Rare Dagger #1 (elemental crit/AS)", "slot": "อาวุธ · Bob", "price": 80, "cat": "upgrade", "note": "งบ ~80 div — ลิงก์กรอง Dagger rare, Elemental DPS ≥300, APS ≥1.6, ราคา ≤80 div", "links": [{"label": "Trade", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOTQqDQAyF75K1iKVQilcpUlInlYDOTGNsKzJ3b7SbcWE2-fnyXrLAqKjTCPUCISoHDzWM1E6Cj54gFRs3fFtA50hG0Tso4Mm9kqygSU3W_tfuWZ-VLSp1QebdtQ9hDL502HUk60VBYd3v2MieSQZV0B3ZR-GWdjrHb_Zk7w74hfpabRb0mjgO5PXAhlzc8sBmca4qk2A2OZWXtMYPxLGoGzsBAAA", "alt": false}]}, {"id": "u2b", "name": "Rare Dagger #2 (elemental crit/AS)", "slot": "อาวุธ · Bob", "price": 80, "cat": "upgrade", "note": "อีกเล่มสำหรับ dual wield — ใช้ลิงก์เดียวกัน · เป้าหมาย 400+ total DPS/เล่ม + crit/AS/+Melee skills", "links": [{"label": "Trade", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOTQqDQAyF75K1iKVQilcpUlInlYDOTGNsKzJ3b7SbcWE2-fnyXrLAqKjTCPUCISoHDzWM1E6Cj54gFRs3fFtA50hG0Tso4Mm9kqygSU3W_tfuWZ-VLSp1QebdtQ9hDL502HUk60VBYd3v2MieSQZV0B3ZR-GWdjrHb_Zk7w74hfpabRb0mjgO5PXAhlzc8sBmca4qk2A2OZWXtMYPxLGoGzsBAAA", "alt": true}]}, {"id": "u3", "name": "Astramentis", "slot": "amulet · ผู้เล่น", "price": 1, "cat": "upgrade", "note": "+all attributes ก้อนใหญ่ในราคา ~1 div", "links": [{"label": "Trade", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAClXOMQrDMAwF0Lv82Vs3bz1HCUWNVRAkjpGU0mJ899qdXE0fPUmowpz8NMSKo7gcGRHG66n02Bgt_LzzrcI_hbtSTgh4yuasA5a2BGTah13NtafsYvNM31VKfJ8aUywqK_89kOQlmfuFnd6IlzbqCyBDhhKqAAAA", "alt": false}]}, {"id": "u4", "name": "Anoint: Gigantic Following / Warlord Leader", "slot": "หมวก / amulet", "price": 5, "cat": "upgrade", "note": "ค่า oils โดยประมาณ — anoint หมวกก่อน corrupt เสมอ", "links": []}, {"id": "u5", "name": "Corrupt The Hallowed Monarch (2 sockets) + เตรียมของ", "slot": "หมวก · ผู้เล่น", "price": 5, "cat": "upgrade", "note": "Anoint ก่อน corrupt — corrupt แล้ว anoint ไม่ได้", "links": []}, {"id": "r1", "name": "Rare Sceptre (130+ Spirit)", "slot": "อาวุธ · ผู้เล่น", "price": 4, "cat": "rare", "note": "minion ally dmg / ally attack speed / aura magnitude / Strength — ลิงก์กรอง Spirit ≥130 · งบประมาณ", "links": [{"label": "Trade", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOQQ6CQAxF79I1MRpdcRVDTB2qaQIztVNUQubuFtzAgq5--9r_O0E2tCFDPUES4xShhkxhULx3BKVauOPrBDYKOcXYQgUP7ox0Bk1pVu1_7bbqVzKg0TPpuEn7EEqKhxxITJdIRWXbLvnIUXFoiu2evygH2ty1_OZI_m-PX6gviwO9Bpaeou24ZGHPn1XP7nE6H8tcP1hSP5UrAQAA", "alt": false}]}, {"id": "r2", "name": "Rare Gloves (pure armour)", "slot": "ถุงมือ · ผู้เล่น", "price": 3, "cat": "rare", "note": "armour / ES / Life / Res / Str / rarity — ลิงก์กรอง Life ≥60 + ES ≥50 · งบประมาณ", "links": [{"label": "Trade", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWQQW6EMAxF75I1QqNCWw1XqUbIQzzUUiCR46BBKHevU7oAtc0msb__s-PNRAFJ0XSb8UHIz6YzEYfEcHdocvWtq_yxGVkDqgqzNZV5kBPkXSCraXwGRwNJXQx983K9Nu37pW20dgGXsHSYSPFvF6VaiqWBGh_gIubqhxIiJuvr_erFC7geZ-Rx7eMnobO_cK9_4W75dhhxH70_xIfnAIKj5_W0AeDJJ65H5xeMZQsMTHKu0ZQuKKsoDPY_fGAa8OSztNCM-o8JnqZrczlfLbQhd4cBAAA", "alt": false}]}, {"id": "r3", "name": "Rare Boots (30%+ MS, chill immunity)", "slot": "รองเท้า · ผู้เล่น", "price": 4, "cat": "rare", "note": "ES / Life / Res — ลิงก์กรอง MS ≥25% + Life ≥50 · งบประมาณ", "links": [{"label": "Trade", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWQQYrDMAxF76J1KCGuCe1VhlLUWB0EThxkJbQE371Ku0mYjle2vvT0vxfIijplOC-QRuU0wBkydZPgLRKU6q2b_LOAPkcyFYcAFdw5KslH4GBleoyRO9bDOnBtGl9751rfWu-McaJ1Q8-Gb7xRA-d1gQ3eMWYq1VeKa04nd2zro_tD8fUXyqVcNs4-jq-b9-baodJvkucuOEqfJjncUrLIxhcU1n2LlexbiokqGP6jj8Id7eYCzzyQxejxYe7Lel4-PleTfQEAAA", "alt": false}]}, {"id": "r4", "name": "Rare Rings ×2", "slot": "แหวน · ผู้เล่น", "price": 8, "cat": "rare", "note": "Str / rarity / all attr / minion AS / minion crit — ลิงก์กรอง Str ≥15 + Rarity ≥15 (ซื้อ 2 วง)", "links": [{"label": "Trade", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACo1Q0QrCMAz8lzwP2bTq3K-ISGyjBOo22kwco_9uqi8bKJin5i53yXWCKChDhGaCrhfuWmggkh0CXjxBKt680scJZOxJWWwdFHBlLxQ-BDuF6dl7tiyrLDibsi5NVe-M0dkH-oHyhjurfbVVV8cxL1DhFX2kVHx12RyqvakPlVn_53JKp9lln4vPs372tCh068K4CI7WUoyKrgK3t5w-YGBZDimkH5OUlIDul38f2NJC5_jBLWmQOz6hMSnXC4NhDXV_AQAA", "alt": false}]}, {"id": "r5", "name": "Rare Belt (Str / Life / triple res)", "slot": "เข็มขัด · ผู้เล่น", "price": 2, "cat": "rare", "note": "ไม่ต้องใช้ Mageblood — ลิงก์กรอง Life ≥70 + Str ≥15 · งบประมาณ", "links": [{"label": "Trade", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWQ3Q6CMAyF36XXxKDMP17FGFO2appMIFsxErJ3t9MbiLqr7Zz2a88miIIyRKgn6HrhroUaItkhYOMJUvH21T5NIGNP6mLroIAre6HwMdipTM_es2VZ5YZLtTkeK7MvTaW1D_QD5Ql3Vvy-VKrjmAdo4xV9pFT8pJjyUJr1YWfMF2W9_UE5p_Nss8_Gl9l7drUodOvCuAiO1lKMqq4a8pLTBwwsyyKV9GOSmhLQ_eP3gS0t-hw_uCUNcscn1FXK5wUohu6KfwEAAA", "alt": false}]}, {"id": "r6", "name": "Rare Jewels ×6", "slot": "jewel · ผู้เล่น", "price": 12, "cat": "rare", "note": "minion AS / crit / crit dmg / minion dmg / Str — ลิงก์กรอง Minion AS ≥2% ราคา ≤2 div/ดวง", "links": [{"label": "Trade", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWPSw6DMAxE7-I1qugHteUqFUJuYipX4aPEUBDi7nXKBhbNyvHzjMczBEHpA-QztJ1w20AOgUzv8ekIluTHFT9mkKkjpdhYSKBiJ-RXwFbbNHaODcshCspzej9m11uWXnR2QNdT3FCz2p_U1HKI_qqr0AVaiqXYWK6rys1_UxoUerV-2iV-04dcTOvRs-yZtvSQRaF4tP9sO8-GdjrLAzek8WscY-r4vspsUW4vAQAA", "alt": false}]}, {"id": "r7", "name": "Charms & Flasks", "slot": "charm / flask", "price": 2, "cat": "rare", "note": "Rite of Passage + Spirit of the Ox · life flask · charm กัน ailment — งบประมาณ", "links": [{"label": "Rite", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAClXOwQrDIAwG4Fcp_9nLrj7F2HWUkdV0BFoVTceG-O7VnVxOIV8S_oKspEeGLQhRJXhYZF6ORM-NUc3PG98L9Bu5KXkHg1U25dRhrrOBp73bTZSnsE5XyplePO61-0SOH8NgaGOShf9COHmL7x92-sBeaq8TAWt4sq4AAAA", "alt": false}, {"label": "Lavianga's", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAClXOMQrDMAwF0KuUv3Tx0tVn6NYxhKDGahEkjrGV0GJ899idXE1CT_ooIynpnmAztqCyeVgknvdIz4VRzM8rDxn6DVyVvIPBSxbl2GAso4GntdmdDiH_pmu6PIJEqZfdao2I5HjqBl0bosz894eTQzzXhJU-sLfS6gSCJz7usQAAAA", "alt": true}]}, {"id": "r8", "name": "Kaom’s Roots (Squire boots)", "slot": "รองเท้า · Bob", "price": 0.1, "cat": "rare", "note": "กัน slow — จำเป็นใน Expedition (ราคาจริง ~0.01 div)", "links": [{"label": "Trade", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAClXOsQoDIQwG4Fcp_9LFpauv0K1rOUp6piCcRjRXWsR3P-1kM4V8-UMqipLuBbZCknqJsCi87pmeG6OZn3e-V-g3cVeKDgYvvynnAUtbDCKFYVeScC6nm0jPTEs9nMnxYxpMbcp-5b8PnH_7yP1CoA_spY06AGURBairAAAA", "alt": false}]}, {"id": "r9", "name": "Strength Runes", "slot": "รูน · Bob", "price": 2, "cat": "rare", "note": "Strength ทุกแต้ม = ดาเมจผ่าน Sturdy Ally + Irongrasp — ใส่ให้เต็มช่อง", "links": [{"label": "Runes", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWNQQoDIQxF75K1FGbrVcpQUk2LMFWJsVTEuzcz3TiLZpXPS_7rUASlFrAdUpaQIlgo5CrjfSMY5uCKrx2kZVKK0YOBR9iEeAfrWKf4O7tNeVodCj0Tt5NNXUzRtQvXqMahTmH0_zoyB0enAh_eQT8NvPADdhn7fAGsvXBS2AAAAA", "alt": false}]}, {"id": "r10", "name": "Skill Gems & Quality", "slot": "gem · ทั้งคู่", "price": 20, "cat": "rare", "note": "งบ 21/20 สำหรับ Blade of Night, Shroud, Viper’s Bite, Viper Strike, Ancestral Call II ฯลฯ — งบประมาณ", "links": []}, {"id": "o1", "name": "Against the Darkness", "slot": "jewel · ผู้เล่น", "price": 3.7, "cat": "option", "note": "Time-Lost Diamond — เสริมดาเมจ/ดีเฟนส์ (ออปชัน)", "links": [{"label": "Trade", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAClXOwQrCMAwG4FcZOffqpTfBtxhD4hpdcMtKk4lS-u62nmpOId_PTzKooR0KPsMejXcBD0rzkfC2EhT388pjBvtEqooSwMGdV6PUYCqTA8Gt2fmBLGqDLTRcMD2FVPtwLUkY6NodujUmnunvk8AvFqoNG77Bn0qbL7BBXnmzAAAA", "alt": false}]}, {"id": "o2", "name": "Megalomaniac", "slot": "jewel · ผู้เล่น", "price": 1, "cat": "option", "note": "Diamond — notables เพิ่ม (ออปชัน)", "links": [{"label": "Trade", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAClXOTQoDIQwF4Lu8tasuvcOcoAwlo2kJ-Ic6pUW8e3VWNquQLwmvoVSqZ4FuiKlKDNAobM5Mh2N0dfnge0P9Jh5KwULhKa5ynrD3XSGQn7bxi1z0FITMujSOM1l-LIOlTVkM_yWw8pbA44OnD_Stz_oBPAMpjasAAAA", "alt": false}]}, {"id": "o3", "name": "อัปมีดคู่พรีเมียม (+60)", "slot": "อาวุธ · Bob", "price": 60, "cat": "option", "note": "เปลี่ยนเป็นมีด Elemental DPS ≥400, APS ≥1.7 ราคา ≤110 div/เล่ม — งบ +60 รวม (จาก 160 → 220)", "links": [{"label": "Dagger 400+", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOTQqDQAyF75K1iEKh4FWKlNRJJaAz0xjbiszdG-1mXJhNfr68l6wwKeo8QbNCiMrBQwMTdbPgYyBIxc4N31bQJZJR9A4KePKgJBtoU5u1_7V71mdlh0p9kOVw7UMYgy8d9j3JdlFQWI87NrJnkkEVdGf2Ubijg87xmz3ZuyN-oanraveg18xxJK8nPuTinkc2j0tVmQSzSV1e0xY_k6R3azwBAAA", "alt": true}]}, {"id": "o4", "name": "อัปเกรด rare / jewel พรีเมียม (+30)", "slot": "ทั้งคู่", "price": 30, "cat": "option", "note": "jewel minion AS สูงขึ้น / rare roll ดีขึ้น", "links": [{"label": "Jewels", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWPSw6DMAxE7-I1qugHteUqFUIuMZWr8FFiKAjl7nXKBhbNyvHzjMcLeEEZPOQLdL1w10IOnqrB4dMShOTHFT8WkLknpdgaSKBmK-RWwEbbNPWWK5ZDFJTn9H7MrrcsvejsiHaguKFhtT-pqWEf_VVXo_UUilBsLNdV5ea_KSsUenVu3iV-04dsTOvQseyZtvSQoFAcmn-2veOKdjrDI7ek8RucIM9CfF9yXFRzLwEAAA", "alt": true}]}, {"id": "o5", "name": "เพิ่ม corrupt / roll ดีสุด (+15)", "slot": "ทั้งคู่", "price": 15, "cat": "option", "note": "ค่า corrupt/reroll เพิ่มเติม (เช่น corrupt Blade of Night / Shroud เป็น 21/20)", "links": []}, {"id": "o6", "name": "เงินสำรองสำหรับ corrupt / reroll (+20)", "slot": "สำรอง", "price": 20, "cat": "option", "note": "เผื่อของพัง/ราคาผันผวน", "links": []}, {"id": "o7", "name": "อัปมีด/rare ระดับท็อปสุด (+50)", "slot": "อาวุธ · Bob", "price": 50, "cat": "option", "note": "ขยับไปมีดระดับ 160 div/เล่ม (Elemental DPS ≥400, APS ≥1.7) — สำหรับคนอยากใช้เต็ม 500", "links": [{"label": "Dagger 160", "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOTQqDQAyF75K1FIXSglcpUlInlYDOTGNsKzJ3b7SbcWE2-fnyXrLAqKjTCPUCISoHDzWM1E6Cj54gFRs3fFtA50hG0Tso4Mm9kqygSU3W_tfuWZ-VLSp1QebdtQ9hDP7ksOtI1ouCwrrfsZE9kwyqoDuyj8It7XSO3-zJ3h3wC3V1KTcPek0cB_J64EMubnlg8ziXpUkwm1Sna1rjB6vMjfY8AQAA", "alt": true}]}], "presets": {"core": ["c1", "c2", "c3", "c4", "c5", "c6"], "value": ["c1", "c2", "c3", "c4", "c5", "c6", "u1", "u2a", "u2b", "u3", "u4", "u5", "r1", "r2", "r3", "r4", "r5", "r6", "r7", "r8", "r9", "r10", "o1", "o2"], "recommended": ["c1", "c2", "c3", "c4", "c5", "c6", "u1", "u2a", "u2b", "u3", "u4", "u5", "r1", "r2", "r3", "r4", "r5", "r6", "r7", "r8", "r9", "r10", "o1", "o2", "o3", "o4", "o5", "o6"], "max": ["c1", "c2", "c3", "c4", "c5", "c6", "u1", "u2a", "u2b", "u3", "u4", "u5", "r1", "r2", "r3", "r4", "r5", "r6", "r7", "r8", "r9", "r10", "o1", "o2", "o3", "o4", "o5", "o6", "o7"]}, "defaultPreset": "recommended", "copyTitle": "BOB Squire Dagger — งบ 500 div (28 ธ.ค. 2026)"};</script>
+<script src="app.js"></script>
+</body>
+</html>

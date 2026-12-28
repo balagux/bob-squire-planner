@@ -1,52 +1,49 @@
-# BOB Squire Planner — งบ 300 Div
+# BOB Squire Planner — Duelist Knight (PoE2 1.0)
 
-เว็บ planner แบบ interactive สำหรับบิลด์ **Duelist Knight · Summon Squire “BOB”** (สาย Whirling Assault + Tempest Bell แบบ 0-button) ใน **Path of Exile 2 · 1.0 Conquerors of Wraeclast** จัดงบ **300 Divine Orbs**
+เว็บ planner สำหรับบิลด์ **Duelist Knight · Summon Squire “BOB”** ใน **Path of Exile 2 · 1.0 Conquerors of Wraeclast** — มี **2 ชุด** ให้เลือก:
 
-> **Live site:** https://balagux.github.io/bob-squire-planner/
+- **WA 300 div (กระบอง):** https://balagux.github.io/bob-squire-planner/ — Whirling Assault + Tempest Bell · Immortal ES/Armour/CI · งบ 300 div
+- **Dagger 500 div (มีดคู่):** https://balagux.github.io/bob-squire-planner/dagger.html — Shroud + Blade of Night + Viper · life/armour/block · งบ 500 div
 
 ![Preview](preview.png)
 
 ## ฟีเจอร์
 
-- **แผนงบแบบโต้ตอบ** — ติ๊ก/เอาติ๊กไอเทมแต่ละชิ้นได้ ยอดรวม งบที่เหลือ และกราฟอัปเดตทันที
-- **Preset 4 แบบ**
-  - ขั้นต่ำ (Core + Brutus) ~29 div
-  - ประหยัดสุดคุ้ม ~148 div
-  - **แนะนำในงบ 300 ~218 div** (เหลือเงินสำรอง ~82 div)
-  - MAX ~278 div
-- **ราคาทุกชิ้น** — unique ใช้ราคาอ้างอิงจาก poe2mt วันที่ 28 ธ.ค. 2026, ช่อง rare/gem/jewel เป็นงบประมาณที่ตั้งไว้
-- **การ์ดไอเทมผู้เล่น + Bob (Squire)** อธิบายว่าทำไมต้องใช้และทางเลือกประหยัด
-- **ชุดสกิล / กลไกบิลด์ / stat เป้าหมาย / ลำดับการซื้อ 6 เฟส** พร้อมเช็กลิสต์
-- **สแนปช็อตราคา + ของที่ไม่ควรซื้อ** (Mageblood, Aldur's Legacy, Headhunter ฯลฯ)
-- ปุ่ม **คัดลอกลิสต์** และ **พิมพ์ / บันทึก PDF**
-- Responsive รองรับมือถือ · ไฟล์เดียวจบ ไม่มี dependency ภายนอก (ยกเว้น Google Fonts)
+- **แผนงบโต้ตอบได้ทั้ง 2 สาย** — ติ๊ก/เอาติ๊กไอเทม, ปรับงบ, preset 4 แบบ, กราฟแท่ง/โดนัท, คัดลอกลิสต์, พิมพ์/PDF
+  - WA: Core ~29 / ประหยัดสุดคุ้ม ~148 / **แนะนำในงบ 300 ~218** / MAX ~278 div
+  - Dagger: Core 28.5 / คุ้มสุด ~300 / **แนะนำในงบ 500 ~425** / MAX ~475 div
+- **ลิงก์ poe2 trade ทุกชิ้นแบบ Instant Buyout** (`status.option = "securable"`) พร้อมกรองราคา/สเตตัสสูงสุดให้แล้ว (unique / rare / gem / rune / charm)
+- **PoB Code + ไฟล์ดาวน์โหลด** จากตัวท็อป ladder (`pob/wa-bigwingz.txt`, `pob/dagger-walrus.txt`)
+- **Passive Tree** — keystones / ascendancy / anoints / notables ครบ พร้อมลิงก์ผังทางการ `pathofexile.com/passive-skill-tree/...`
+- **ชุดสกิล & ซัพพอร์ตแบบละเอียด** ของทั้งผู้เล่นและ Bob (ตรงจาก PoB XML)
+- **Leveling Roadmap ตัวใหม่** — จุดเข้า BOB: Act 2 (Esteemed Mentor → Summon Squire), Lv45–46 (Irongrasp + Crown of Eyes + Brutus), Lv54 (Hallowed Monarch), Lv56 (swap to Squire), Lv65 (Duality / Master’s Reach), CI ตอน ES ≥ 4k
+- **ลำดับการซื้อ + เช็กลิสต์**, สแนปช็อตราคา, ของที่ไม่ควรซื้อ, ข้อควรระวัง
 
-## สรุปตัวเลขในแผนแนะนำ
+## ราคา / แหล่งข้อมูล
 
-| กลุ่ม | รวม |
-|---|---:|
-| Core unique (Fallen Formation, Hallowed Monarch, Aegis Aurora, Crown of Eyes, Irongrasp, Heroic Tragedy) | 28.5 div |
-| อัปเกรดหลัก (Master's Reach, Duality, Astramentis, anoint, corrupt หมวก) | 69.3 div |
-| Rare / Gem / Jewel (งบประมาณ) | 45.1 div |
-| ออปชัน (Against the Darkness, Megalomaniac, อัปเกรดกระบอง/rare/corrupt) | 74.7 div |
-| **รวมใช้จ่าย** | **217.6 div** |
-| **เงินสำรอง** | **82.4 div** |
-
-## หมายเหตุ
-
-- ราคาเป็น snap shot วันที่ **28 ธ.ค. 2026** (SC Conquerors of Wraeclast, 1 div ≈ 22.8 chaos ≈ 380 ex) — ตลาดผันผวนเร็วมาก ควรเช็ค trade / poe.ninja ก่อนซื้อทุกครั้ง
-- แหล่งอ้างอิง: [poe2mt.com](https://poe2mt.com) · [poe.ninja](https://poe.ninja/poe2/builds/conquerorsofwraeclast) · Mobalytics (BigWingz — The Immortal Squire Knight; Ruetoo — Whirling Assault Squire) · Reddit r/pathofexile2builds
+- ราคา unique: [poe2mt.com](https://poe2mt.com) snapshot **28 ธ.ค. 2026** (SC Conquerors, 1 div ≈ 22.8 chaos ≈ 380 ex)
+- แหล่งอ้างอิง: [poe.ninja](https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Knight) · Mobalytics (BigWingz — The Immortal Squire Knight; Ruetoo — Whirling Assault Squire; Jorgen — Strength Stacking Squire; Big Tomato — BOB Dual Dagger) · Reddit r/pathofexile2builds
+- ราคา rare/jewel/gem เป็น allowance ไม่ใช่ราคาตายตัว — ปุ่ม Trade กรองเงื่อนไขที่แนะนำไว้ให้แล้ว (Spirit ≥130, Dagger edps ≥300 / aps ≥1.6 ฯลฯ) และตั้ง Instant Buyout ไว้ให้
 - โปรเจกต์แฟนเมด ไม่ได้ affiliated กับ Grinding Gear Games
+
+## โครงสร้างไฟล์
+
+```
+index.html          # WA 300 div
+dagger.html         # Dagger 500 div
+style.css           # shared styles
+app.js              # interactive planner (reads window.BUILD_DATA)
+pob/wa-bigwingz.txt # PoB code (BigWingz_Squire Lv97)
+pob/dagger-walrus.txt # PoB code (ConquerorsWalrusTwo Lv98)
+preview.png         # OG / README preview
+```
 
 ## รันในเครื่อง
 
-เปิด `index.html` ตรง ๆ หรือ
-
 ```bash
 python -m http.server 8765
-# http://127.0.0.1:8765/
+# http://127.0.0.1:8765/index.html
+# http://127.0.0.1:8765/dagger.html
 ```
 
-## Deploy
-
-โฮสต์บน GitHub Pages จาก branch `main` (root) อัตโนมัติเมื่อ push
+Deploy: GitHub Pages จาก branch `main` (root) อัตโนมัติเมื่อ push
