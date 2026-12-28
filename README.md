@@ -13,6 +13,7 @@
   - WA: Core ~29 / ประหยัดสุดคุ้ม ~148 / **แนะนำในงบ 300 ~218** / MAX ~278 div
   - Dagger: Core 28.5 / คุ้มสุด ~300 / **แนะนำในงบ 500 ~425** / MAX ~475 div
 - **ลิงก์ poe2 trade ทุกชิ้นแบบ Instant Buyout** (`status.option = "securable"`) พร้อมกรองราคา/สเตตัสสูงสุดให้แล้ว (unique / rare / gem / rune / charm)
+- **รูปไอเทม/เจมจริงจาก CDN ของ GGG** (`web.poecdn.com`) — แสดงในตารางแผนงบ, การ์ด gear และชิปสกิล/ซัพพอร์ต
 - **PoB Code + ไฟล์ดาวน์โหลด** จากตัวท็อป ladder (`pob/wa-bigwingz.txt`, `pob/dagger-walrus.txt`)
 - **Passive Tree** — keystones / ascendancy / anoints / notables ครบ พร้อมลิงก์ผังทางการ `pathofexile.com/passive-skill-tree/...`
 - **ชุดสกิล & ซัพพอร์ตแบบละเอียด** ของทั้งผู้เล่นและ Bob (ตรงจาก PoB XML)

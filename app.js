@@ -31,9 +31,12 @@
     } else {
       links = '<span class="muted small">—</span>';
     }
+    var ico = it.icon
+      ? '<span class="item-ico"><img src="' + esc(it.icon) + '" alt="" loading="lazy"></span>'
+      : '<span class="item-ico ph">✦</span>';
     html += '<tr data-id="' + it.id + '" data-cat="' + it.cat + '" class="off">' +
       '<td class="chk"><input class="pick" type="checkbox" id="chk-' + it.id + '" data-id="' + it.id + '"></td>' +
-      '<td class="item-cell"><label for="chk-' + it.id + '"><span class="iname">' + esc(it.name) + '</span><span class="inote">' + esc(it.note || "") + '</span></label></td>' +
+      '<td class="item-cell"><label for="chk-' + it.id + '"><span class="irow">' + ico + '<span class="itxt"><span class="iname">' + esc(it.name) + '</span><span class="inote">' + esc(it.note || "") + '</span></span></span></label></td>' +
       '<td class="slot-cell">' + esc(it.slot || "") + '</td>' +
       '<td class="num">' + fmt(it.price) + ' <small>div</small></td>' +
       '<td class="links-cell">' + links + '</td>' +

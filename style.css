@@ -323,3 +323,23 @@ details.fullnodes .fn-body{padding:2px 0 12px;font-size:12.5px;color:var(--muted
 .note-box b{color:var(--gold2)}
 @media (max-width:900px){.tree-cols{grid-template-columns:1fr}.lv-card{grid-template-columns:1fr;gap:6px}}
 @media print{.build-tab,.trade-link,.mini-link{display:none!important}}
+
+
+/* ===== item / gem icons ===== */
+.irow{display:flex;gap:10px;align-items:flex-start}
+.itxt{min-width:0}
+.item-ico{flex:0 0 auto;width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:radial-gradient(circle at 50% 38%, rgba(214,168,75,.16), rgba(0,0,0,.4) 75%);display:grid;place-items:center;overflow:hidden}
+.item-ico img{max-width:88%;max-height:88%;object-fit:contain;filter:drop-shadow(0 3px 5px rgba(0,0,0,.65))}
+.item-ico.ph{color:var(--gold);font-size:17px}
+.chead{display:flex;gap:11px;align-items:center}
+.chead h3{flex:1;min-width:0}
+.cico{flex:0 0 auto;width:56px;height:56px;border-radius:12px;border:1px solid var(--line);background:radial-gradient(circle at 50% 38%, rgba(214,168,75,.18), rgba(0,0,0,.42) 75%);display:grid;place-items:center;overflow:hidden}
+.cico img{max-width:88%;max-height:88%;object-fit:contain;filter:drop-shadow(0 4px 7px rgba(0,0,0,.7))}
+.cico.ph{color:var(--gold2);font-size:22px}
+.card.core .cico{border-color:rgba(214,168,75,.42)}
+.card.lux .cico{border-color:rgba(156,128,216,.45)}
+.gem-ico{width:21px;height:21px;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 2px 3px rgba(0,0,0,.55))}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:3px 9px 3px 6px}
+.chip .mini-link{margin-left:4px}
+.core-chips{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 9px}
+.core-chip{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:600;color:#f5e7c4;background:rgba(214,168,75,.08);border:1px solid rgba(214,168,75,.32);border-radius:9px;padding:3px 10px 3px 6px}
