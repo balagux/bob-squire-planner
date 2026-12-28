@@ -1,0 +1,1081 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOB Squire Planner — งบ 300 Div | Duelist Knight · PoE2 1.0</title>
+<meta name="description" content="แผนจัดของ Duelist Knight สาย Summon Squire (BOB) งบ 300 Divine สำหรับ Path of Exile 2 1.0 — ราคาทุกชิ้น, ลำดับซื้อ, แผนงบแบบโต้ตอบ">
+<link rel="canonical" href="https://balagux.github.io/bob-squire-planner/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BOB Squire Planner — งบ 300 Div | Duelist Knight · PoE2 1.0">
+<meta property="og:description" content="แผนจัดของ BOB Squire งบ 300 div พร้อมราคาทุกชิ้นและแผนงบแบบโต้ตอบ">
+<meta property="og:url" content="https://balagux.github.io/bob-squire-planner/">
+<meta property="og:image" content="https://balagux.github.io/bob-squire-planner/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2317120c'/%3E%3Ctext y='72' x='50' font-size='64' text-anchor='middle' fill='%23f0c36a'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0908;
+    --bg2:#110e0b;
+    --panel:#16120e;
+    --panel2:#1d1812;
+    --panel3:#231c14;
+    --line:#3a3024;
+    --line2:#514331;
+    --gold:#d6a84b;
+    --gold2:#f0c36a;
+    --parchment:#eee5d2;
+    --muted:#a99c86;
+    --muted2:#7f7462;
+    --red:#cf5b42;
+    --orange:#dd8543;
+    --teal:#4fb3a5;
+    --violet:#9c80d8;
+    --green:#7cba58;
+    --shadow:0 18px 50px rgba(0,0,0,.45);
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1100px 520px at 82% -8%, rgba(214,168,75,.14), transparent 62%),
+      radial-gradient(900px 500px at 6% 18%, rgba(160,68,40,.10), transparent 60%),
+      linear-gradient(180deg, var(--bg2), var(--bg) 520px);
+    color:var(--parchment);
+    font-family:'Noto Sans Thai','Leelawadee UI','Tahoma',system-ui,sans-serif;
+    font-size:15px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--gold2);text-decoration:none}
+  h1,h2,h3,.serif{font-family:'Cinzel','Noto Sans Thai',serif}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  .muted{color:var(--muted)}
+  .small{font-size:12.5px}
+
+  /* top bar */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    background:rgba(11,9,8,.82);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar .wrap{display:flex;align-items:center;gap:18px;height:60px}
+  .brand{display:flex;align-items:center;gap:10px;font-family:'Cinzel',serif;font-weight:700;letter-spacing:.06em;color:var(--gold2);white-space:nowrap}
+  .brand .sigil{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:linear-gradient(140deg,#3b2c15,#1b140c);border:1px solid var(--line2);color:var(--gold2);font-size:15px}
+  .nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{color:var(--muted);padding:7px 10px;border-radius:8px;font-size:13.5px;white-space:nowrap}
+  .nav a:hover{color:var(--gold2);background:rgba(214,168,75,.08)}
+
+  /* hero */
+  .hero{padding:54px 0 28px;position:relative;overflow:hidden}
+  .hero:before{
+    content:"✦";position:absolute;right:-30px;top:-40px;font-size:340px;line-height:1;color:rgba(214,168,75,.035);pointer-events:none;
+  }
+  .kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(214,168,75,.35);background:rgba(214,168,75,.07);padding:5px 12px;border-radius:999px}
+  .hero h1{font-size:clamp(30px,4.6vw,56px);line-height:1.12;margin:16px 0 10px;color:#f6eedc;font-weight:800;letter-spacing:.01em}
+  .hero h1 .accent{color:var(--gold2)}
+  .lede{max-width:800px;color:#cfc4ae;font-size:16px;margin:0 0 22px}
+  .pillrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+  .pill{font-size:12.5px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.02);color:#d8cdb7}
+  .pill.gold{border-color:rgba(214,168,75,.45);color:var(--gold2)}
+
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}
+  .stat{border:1px solid var(--line);border-radius:14px;padding:15px 16px;background:linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,0))}
+  .stat .k{font-size:12px;color:var(--muted);letter-spacing:.04em}
+  .stat .v{font-family:'Cinzel',serif;font-weight:700;font-size:27px;color:#f4ead4;margin-top:2px;line-height:1.2}
+  .stat .v small{font-family:'Noto Sans Thai',sans-serif;font-weight:500;font-size:12.5px;color:var(--muted)}
+  .stat.good .v{color:var(--green)}
+  .stat.warn .v{color:var(--red)}
+
+  /* sections */
+  section{scroll-margin-top:80px;padding:28px 0 8px}
+  .sec-head{display:flex;align-items:flex-end;gap:14px;margin-bottom:14px;flex-wrap:wrap}
+  .sec-num{font-family:'Cinzel',serif;color:var(--gold);font-size:13px;letter-spacing:.18em;border:1px solid rgba(214,168,75,.35);border-radius:8px;padding:3px 8px}
+  .sec-head h2{margin:0;font-size:clamp(21px,2.6vw,30px);color:#f4ead6;letter-spacing:.02em}
+  .sec-head p{margin:0;color:var(--muted);font-size:13.5px;flex-basis:100%}
+
+  .panel{background:linear-gradient(180deg, rgba(255,255,255,.022), rgba(255,255,255,0) 120px), var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+  /* planner */
+  .planner{padding:18px}
+  .planner-top{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between;margin-bottom:14px}
+  .budget-box{display:flex;align-items:center;gap:10px}
+  .budget-box label{font-size:12.5px;color:var(--muted)}
+  .budget-box input{width:110px;background:#0d0a08;border:1px solid var(--line2);color:var(--gold2);border-radius:10px;padding:9px 12px;font-size:18px;font-weight:700;font-family:'Cinzel',serif;text-align:right;outline:none}
+  .budget-box input:focus{border-color:var(--gold)}
+  .presets{display:flex;flex-wrap:wrap;gap:8px}
+  .btn{cursor:pointer;border:1px solid var(--line2);background:#14100c;color:#d9cdb6;border-radius:10px;padding:8px 12px;font-size:13px;font-family:inherit;transition:.15s}
+  .btn:hover{border-color:var(--gold);color:var(--gold2)}
+  .btn.active{background:linear-gradient(180deg,#33270f,#1e170b);border-color:var(--gold);color:var(--gold2);box-shadow:0 0 0 1px rgba(214,168,75,.25) inset}
+  .btn.ghost{background:transparent}
+
+  .alloc-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:16px;align-items:stretch;margin:6px 0 14px}
+  .alloc{border:1px solid var(--line);border-radius:14px;padding:14px 15px;background:rgba(0,0,0,.16)}
+  .alloc h3{margin:0 0 10px;font-size:14px;letter-spacing:.06em;color:#e9dcc0;font-weight:700;font-family:'Noto Sans Thai',sans-serif}
+  .bar{display:flex;height:16px;border-radius:999px;overflow:hidden;background:#0d0b09;border:1px solid #2a231b}
+  .bar span{height:100%;transition:width .25s ease;min-width:0}
+  .seg-core{background:linear-gradient(180deg,#f0c36a,#c8943a)}
+  .seg-upgrade{background:linear-gradient(180deg,#e58d4c,#b85f2a)}
+  .seg-rare{background:linear-gradient(180deg,#5cc3b4,#2f8579)}
+  .seg-option{background:linear-gradient(180deg,#a98de2,#7257af)}
+  .seg-reserve{background:#3a3328}
+  .legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:12.5px;color:var(--muted)}
+  .legend b{color:#f0e5cf;font-weight:600}
+  .dot{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:6px;vertical-align:middle}
+  .status{margin-top:11px;font-size:13px;padding:8px 11px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.02)}
+  .status.ok{border-color:rgba(124,186,88,.4);background:rgba(124,186,88,.08);color:#cfe8bd}
+  .status.over{border-color:rgba(207,91,66,.55);background:rgba(207,91,66,.1);color:#f3c2b6}
+  .status.warn{border-color:rgba(214,168,75,.45);background:rgba(214,168,75,.08);color:#f0dcb2}
+
+  .donut-wrap{display:flex;align-items:center;gap:16px}
+  .donut{width:142px;height:142px;border-radius:50%;flex:0 0 auto;position:relative;transition:background .25s ease;background:conic-gradient(#3a3328 0 100%)}
+  .donut:after{content:"";position:absolute;inset:14px;border-radius:50%;background:#120e0b;border:1px solid #2b231a}
+  .donut .center{position:absolute;inset:0;display:grid;place-items:center;text-align:center;z-index:1}
+  .donut .center b{display:block;font-family:'Cinzel',serif;font-size:23px;color:#f4e8cf;line-height:1.1}
+  .donut .center span{font-size:11px;color:var(--muted)}
+  .dlist{font-size:12.5px;color:var(--muted);display:grid;gap:4px;flex:1}
+  .dlist div{display:flex;justify-content:space-between;gap:10px}
+  .dlist b{color:#eee2cb;font-weight:600}
+
+  /* table */
+  .tbl-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin:6px 0 10px}
+  .filters{display:flex;flex-wrap:wrap;gap:6px}
+  .filter{cursor:pointer;font-size:12.5px;color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-family:inherit}
+  .filter.active{color:var(--gold2);border-color:var(--gold);background:rgba(214,168,75,.08)}
+  .tbl-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+  table{width:100%;border-collapse:collapse;min-width:760px}
+  thead th{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;font-weight:600;padding:11px 12px;background:#120f0c;border-bottom:1px solid var(--line);position:sticky;top:0}
+  tbody td{padding:10px 12px;border-bottom:1px solid rgba(58,48,36,.55);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  tbody tr{transition:background .15s}
+  tbody tr:hover{background:rgba(255,255,255,.022)}
+  tbody tr.on{background:rgba(214,168,75,.055)}
+  tbody tr.off .iname{color:#b4a892}
+  tbody tr.hide{display:none}
+  .chk{width:42px}
+  input[type=checkbox].pick{
+    appearance:none;-webkit-appearance:none;width:20px;height:20px;border-radius:6px;border:1px solid var(--line2);background:#0d0a08;cursor:pointer;display:inline-block;vertical-align:middle;position:relative;transition:.15s;margin:2px 0 0
+  }
+  input[type=checkbox].pick:hover{border-color:var(--gold)}
+  input[type=checkbox].pick:checked{background:linear-gradient(180deg,#f0c36a,#c8943a);border-color:var(--gold2)}
+  input[type=checkbox].pick:checked:after{content:"✓";position:absolute;left:2px;top:-2px;font-size:15px;font-weight:800;color:#211607}
+  .item-cell label{display:block;cursor:pointer}
+  .iname{display:block;font-weight:600;color:#f1e6d0}
+  .inote{display:block;font-size:12.3px;color:var(--muted);margin-top:2px}
+  .slot-cell{font-size:12.5px;color:#cdbfa7;white-space:nowrap}
+  td.num{text-align:right;white-space:nowrap;font-family:'Cinzel',serif;font-weight:700;color:var(--gold2);font-size:15px}
+  td.num small{font-family:'Noto Sans Thai',sans-serif;color:var(--muted);font-weight:400;font-size:11px;margin-left:2px}
+  .badge{display:inline-block;font-size:11px;padding:3px 8px;border-radius:999px;border:1px solid;white-space:nowrap;font-weight:600;letter-spacing:.02em}
+  .badge.core{color:#f0c36a;border-color:rgba(240,195,106,.45);background:rgba(240,195,106,.08)}
+  .badge.upgrade{color:#ee9a5e;border-color:rgba(238,154,94,.45);background:rgba(238,154,94,.08)}
+  .badge.rare{color:#6bcabb;border-color:rgba(107,202,187,.45);background:rgba(107,202,187,.08)}
+  .badge.option{color:#b49ce8;border-color:rgba(180,156,232,.45);background:rgba(180,156,232,.08)}
+  tfoot td{padding:12px 12px;background:#120f0c;border-top:1px solid var(--line);font-weight:600}
+  tfoot .num{font-size:17px}
+  .foot-note{font-size:12px;color:var(--muted2);margin-top:9px}
+
+  /* flow / mechanics */
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .flow .step{border:1px solid var(--line);border-radius:14px;padding:15px;background:rgba(255,255,255,.018);position:relative}
+  .flow .step .n{font-family:'Cinzel',serif;font-size:12px;color:var(--gold);letter-spacing:.12em}
+  .flow .step h4{margin:6px 0 6px;font-size:15px;color:#f2e6cf;font-family:'Noto Sans Thai',sans-serif;font-weight:700}
+  .flow .step p{margin:0;font-size:13px;color:var(--muted)}
+  .goals{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .goal{font-size:12.5px;border:1px solid var(--line);border-radius:10px;padding:6px 10px;background:rgba(0,0,0,.15);color:#dfd3bb}
+  .goal b{color:var(--gold2);font-weight:600}
+
+  /* gear cards */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .card{border:1px solid var(--line);border-radius:14px;padding:15px 15px 13px;background:linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,0) 90px), var(--panel);display:flex;flex-direction:column;gap:8px;position:relative;transition:.18s}
+  .card:hover{border-color:var(--line2);transform:translateY(-2px)}
+  .card .ctop{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .card .slot{font-size:11.5px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+  .price{font-family:'Cinzel',serif;font-weight:700;color:var(--gold2);font-size:14px;border:1px solid rgba(214,168,75,.35);background:rgba(214,168,75,.07);border-radius:999px;padding:2px 9px;white-space:nowrap}
+  .card h3{margin:0;font-size:16.5px;color:#f4ead6;line-height:1.3;letter-spacing:.01em}
+  .card h3 small{display:block;font-family:'Noto Sans Thai',sans-serif;font-weight:500;font-size:11.5px;color:var(--muted);margin-top:1px;letter-spacing:0}
+  .card p{margin:0;font-size:13px;color:#c9bda6}
+  .card .why{color:#d8ccb5}
+  .card .why b{color:var(--gold2);font-weight:600}
+  .card .note{font-size:12.3px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px;margin-top:auto}
+  .card.core{border-color:rgba(214,168,75,.34)}
+  .card.core:before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;background:linear-gradient(180deg,var(--gold2),#8f6a25)}
+  .card.lux:before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;background:linear-gradient(180deg,var(--violet),#5e4792)}
+
+  /* two column blocks */
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .box{border:1px solid var(--line);border-radius:14px;padding:16px 17px;background:rgba(255,255,255,.018)}
+  .box h3{margin:0 0 10px;font-size:16px;color:#f2e7d1;letter-spacing:.02em}
+  .box ul{margin:0;padding-left:18px;color:#cfc3ac;font-size:13.5px;display:grid;gap:6px}
+  .box ol{margin:0;padding-left:20px;color:#cfc3ac;font-size:13.5px;display:grid;gap:7px}
+  .box b{color:#f0e3c9;font-weight:600}
+  .box .gold{color:var(--gold2)}
+  .box.avoid{border-color:rgba(207,91,66,.35);background:rgba(207,91,66,.045)}
+  .box.avoid h3{color:#f0b6a7}
+
+  /* checklist */
+  .checklist{display:grid;gap:10px}
+  .phase{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:rgba(255,255,255,.018)}
+  .phase .ph-top{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+  .phase h4{margin:0;font-size:15px;color:#f3e7d0;font-family:'Noto Sans Thai',sans-serif;font-weight:700}
+  .phase .cost{font-family:'Cinzel',serif;color:var(--gold2);font-weight:700;white-space:nowrap}
+  .phase ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .phase li{display:flex;gap:10px;align-items:flex-start;font-size:13.3px;color:#cfc3ac}
+  .phase li input{flex:0 0 auto;margin-top:3px}
+  .phase li.done span{color:var(--muted2);text-decoration:line-through}
+
+  /* notes */
+  .pricelist{display:grid;grid-template-columns:repeat(3,1fr);gap:6px 18px;font-size:13px;color:#cfc3ac}
+  .pricelist div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed rgba(58,48,36,.7);padding:5px 0}
+  .pricelist b{color:var(--gold2);font-weight:600;white-space:nowrap}
+  .refs{font-size:12.5px;color:var(--muted);margin-top:12px;display:grid;gap:4px}
+  .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#231b10;border:1px solid var(--gold);color:var(--gold2);padding:9px 16px;border-radius:999px;font-size:13px;opacity:0;pointer-events:none;transition:.25s;z-index:99;box-shadow:var(--shadow)}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  footer{margin-top:38px;border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted2);font-size:12.5px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+
+  @media (max-width:1000px){
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .flow{grid-template-columns:repeat(2,1fr)}
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .alloc-grid{grid-template-columns:1fr}
+    .pricelist{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:780px){
+    table{min-width:0}
+    thead th:nth-child(3), tbody td:nth-child(3){display:none}
+    thead th,tbody td{padding:9px 8px}
+    td.num{font-size:14px}
+    .badge{font-size:10px;padding:2px 6px}
+    .iname{font-size:14px}
+    .inote{font-size:11.5px}
+  }
+  @media (max-width:680px){
+    .cards{grid-template-columns:1fr}
+    .cols{grid-template-columns:1fr}
+    .flow{grid-template-columns:1fr}
+    .pricelist{grid-template-columns:1fr}
+    .nav{display:none}
+    .hero{padding-top:36px}
+    .donut-wrap{flex-direction:column;align-items:flex-start}
+  }
+  @media print{
+    body{background:#fff;color:#111}
+    .topbar,.planner-top,.filters,.tbl-controls .btn,.toast{display:none!important}
+    .panel,.card,.box,.phase,.stat{box-shadow:none;background:#fff;border-color:#bbb;color:#111}
+    .card h3,.stat .v,.sec-head h2{color:#111}
+    .inote,.slot-cell,.card p,.box ul,.phase li{color:#333}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand"><span class="sigil">✦</span> BOB Planner</div>
+    <nav class="nav">
+      <a href="#planner">แผนงบ</a>
+      <a href="#overview">กลไกบิลด์</a>
+      <a href="#player">ของผู้เล่น</a>
+      <a href="#squire">ของ Bob</a>
+      <a href="#gems">สกิล &amp; Jewels</a>
+      <a href="#order">ลำดับซื้อ</a>
+      <a href="#notes">ราคา &amp; หมายเหตุ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="wrap">
+    <span class="kicker">PoE2 1.0 · Conquerors of Wraeclast · 28 ธ.ค. 2026</span>
+    <h1>Duelist <span class="accent">Knight</span> — Squire “BOB”<br><span style="font-size:.62em;color:#d8c9aa">แผนจัดของฉบับละเอียด งบ 300 Divine</span></h1>
+    <p class="lede">สาย <b>Whirling Assault + Tempest Bell</b> (กระบอง/quarterstaff) แบบ 0-button สไตล์ Immortal — คุณเดินดู Bob ตีทุกอย่างแทน งบ 300 div เหลือเฟือสำหรับ “ชิว ๆ จบทุกคอนเทนต์” และยังเหลือเงินสำรองอีกก้อน</p>
+    <div class="pillrow">
+      <span class="pill gold">งบ 300 div</span>
+      <span class="pill">0-button · 200%+ rarity</span>
+      <span class="pill">ES ~6,000 · Armour ~32k→80k</span>
+      <span class="pill">Block 51% · CI</span>
+      <span class="pill">Core unique ~28.5 div</span>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="k">งบทั้งหมด</div><div class="v" id="statBudget">300 <small>div</small></div></div>
+      <div class="stat"><div class="k">แกน unique (Core)</div><div class="v">28.5 <small>div</small></div></div>
+      <div class="stat"><div class="k">แผนที่เลือกอยู่</div><div class="v" id="statTotal">— <small>div</small></div></div>
+      <div class="stat" id="statRemainBox"><div class="k">คงเหลือ / สำรอง</div><div class="v" id="statRemain">— <small>div</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PLANNER ================= -->
+<section id="planner">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <h2>แผนงบแบบโต้ตอบ</h2>
+      <p>ติ๊ก/เอาติ๊กออกได้ทุกชิ้น ราคาและยอดรวมจะอัปเดตให้ทันที — ตัวเลขสีทองคือราคาอ้างอิงจาก poe2mt วันที่ 28 ธ.ค. 2026 ส่วนช่องที่เขียน “~” คือ<b>งบประมาณที่ตั้งไว้</b>สำหรับของ rare/gem ไม่ใช่ราคาตายตัว</p>
+    </div>
+
+    <div class="panel planner">
+      <div class="planner-top">
+        <div class="budget-box">
+          <label for="budget">งบของคุณ (div)</label>
+          <input id="budget" type="number" min="0" step="1" value="300" inputmode="decimal">
+        </div>
+        <div class="presets">
+          <button class="btn preset" data-preset="core" type="button">ขั้นต่ำ (Core ~29)</button>
+          <button class="btn preset" data-preset="value" type="button">ประหยัดสุดคุ้ม (~148)</button>
+          <button class="btn preset active" data-preset="recommended" type="button">แนะนำในงบ 300 (~218)</button>
+          <button class="btn preset" data-preset="max" type="button">MAX (~278)</button>
+        </div>
+      </div>
+
+      <div class="alloc-grid">
+        <div class="alloc">
+          <h3>การจัดสรรงบ</h3>
+          <div class="bar" id="budgetBar">
+            <span class="seg-core" id="segCore"></span>
+            <span class="seg-upgrade" id="segUpgrade"></span>
+            <span class="seg-rare" id="segRare"></span>
+            <span class="seg-option" id="segOption"></span>
+            <span class="seg-reserve" id="segReserve"></span>
+          </div>
+          <div class="legend">
+            <span><i class="dot" style="background:#e0b45c"></i>แกนหลัก <b id="legCore">0</b></span>
+            <span><i class="dot" style="background:#dd8543"></i>อัปเกรดหลัก <b id="legUpgrade">0</b></span>
+            <span><i class="dot" style="background:#4fb3a5"></i>Rare / Gem / Jewel <b id="legRare">0</b></span>
+            <span><i class="dot" style="background:#9c80d8"></i>ออปชัน / หรู <b id="legOption">0</b></span>
+            <span><i class="dot" style="background:#5b5140"></i>สำรอง <b id="legReserve">0</b></span>
+          </div>
+          <div class="status ok" id="statusBox">—</div>
+        </div>
+
+        <div class="alloc">
+          <h3>สัดส่วนเทียบงบ</h3>
+          <div class="donut-wrap">
+            <div class="donut" id="donut">
+              <div class="center"><div><b id="donutPct">0%</b><span>ของงบ</span></div></div>
+            </div>
+            <div class="dlist" id="dlist"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tbl-controls">
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="all" type="button">ทั้งหมด</button>
+          <button class="filter" data-filter="core" type="button">แกนหลัก</button>
+          <button class="filter" data-filter="upgrade" type="button">อัปเกรดหลัก</button>
+          <button class="filter" data-filter="rare" type="button">Rare / Gem / Jewel</button>
+          <button class="filter" data-filter="option" type="button">ออปชัน / หรู</button>
+        </div>
+        <div style="display:flex;gap:8px">
+          <button class="btn ghost" id="copyBtn" type="button">คัดลอกลิสต์</button>
+          <button class="btn ghost" onclick="window.print()" type="button">พิมพ์ / PDF</button>
+        </div>
+      </div>
+
+      <div class="tbl-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th class="chk"></th>
+              <th>ไอเทม / รายละเอียด</th>
+              <th>สล็อต · ใคร</th>
+              <th style="text-align:right">ราคา (div)</th>
+              <th>หมวด</th>
+            </tr>
+          </thead>
+          <tbody id="itemBody"><!-- generated by JS --></tbody>
+          <tfoot>
+            <tr>
+              <td colspan="3">รวมรายการที่เลือก <span class="muted small" id="selCount"></span></td>
+              <td class="num" id="grandTotal">0 <small>div</small></td>
+              <td></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+      <div class="foot-note">* ราคา unique: poe2mt.com (28 ธ.ค. 2026, SC Conquerors, 1 div ≈ 22.8 chaos ≈ 380 ex) · ช่อง rare/gem/jewel เป็นงบประมาณที่ตั้งไว้ ให้ปรับตามราคาจริงใน trade · Preset “แนะนำในงบ 300” เหลือเงินสำรองราว 80 div</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= OVERVIEW ================= -->
+<section id="overview">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <h2>ทำไมบิลด์นี้ถึงแรง — กลไก 4 ขั้น</h2>
+      <p>Bob (Squire) ทำดาเมจเกือบทั้งหมด ส่วนผู้เล่นทำหน้าที่ดูแล link/defense ให้เขาอยู่ในสภาพ “อมตะ” แล้วปล่อยให้เขาปั่น</p>
+    </div>
+    <div class="flow">
+      <div class="step">
+        <div class="n">STEP 01</div>
+        <h4>Strength ของคุณ → ของ Bob</h4>
+        <p>พาสซีฟ <b style="color:#f0c36a">Sturdy Ally</b> โอน Strength ทั้งหมดของคุณให้ Summon Squire — ยิ่งสแต็ก Str มาก Bob ยิ่งแรงและถึก</p>
+      </div>
+      <div class="step">
+        <div class="n">STEP 02</div>
+        <h4>Strength → Attack Damage</h4>
+        <p><b style="color:#f0c36a">Irongrasp</b> (Iron Will: 2 Str = 1 Spell Damage) → <b style="color:#f0c36a">Crown of Eyes</b> เปลี่ยน Spell Damage เป็น Attack Damage ให้ Bob</p>
+      </div>
+      <div class="step">
+        <div class="n">STEP 03</div>
+        <h4>Rare mods + Holyflame Link</h4>
+        <p><b style="color:#f0c36a">The Hallowed Monarch</b> ให้ Holyflame Link (เพิ่มไฟ = 2% ของ max life คุณ) และเมื่อคุณฆ่า rare-linked minion จะได้ mod ของ rare นั้น 60 วิ (Headhunter ที่บ้าน)</p>
+      </div>
+      <div class="step">
+        <div class="n">STEP 04</div>
+        <h4>Banners + ES/Armour Engine</h4>
+        <p><b style="color:#f0c36a">The Fallen Formation</b> + Enduring Legacy = 3 banner ถาวร (ดาเมจ/AS, armour/MS, max res) · <b style="color:#f0c36a">Aegis Aurora</b> ฟื้น ES 2% ของ armour ทุกครั้งที่ block · Heroic Tragedy (Vorana) + CI = Str → ES + กัน chaos</p>
+      </div>
+    </div>
+    <div class="goals">
+      <span class="goal"><b>ES</b> ~6,000+</span>
+      <span class="goal"><b>Armour</b> ~32k (ในแมพ ~80k)</span>
+      <span class="goal"><b>Block</b> ~51%</span>
+      <span class="goal"><b>Rarity</b> 200%+</span>
+      <span class="goal"><b>MS</b> 75%+</span>
+      <span class="goal"><b>Res</b> capped ด้วย banners + Inspiring Leader</span>
+      <span class="goal"><b>Chaos</b> immune (CI) · chill/ignite immune</span>
+      <span class="goal"><b>Deaths</b> ~1 ครั้ง / 10 ชม. ใน juiced content</span>
+      <span class="goal"><b>ปุ่มที่ต้องกด</b> เกือบ 0 (เดินอย่างเดียว)</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PLAYER ================= -->
+<section id="player">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
+      <h2>ของของผู้เล่น (คุณ)</h2>
+      <p>หน้าที่ของคุณคือสร้าง Strength, ถือ Holyflame Link ตลอดเวลา, เปิด banners และถือโล่กันตาย — ไอเทมหลัก 3 ชิ้นคือหมวก/เสื้อ/โล่</p>
+    </div>
+    <div class="cards">
+
+      <article class="card core">
+        <div class="ctop"><span class="slot">หมวก · ผู้เล่น</span><span class="price">~1.4 div</span></div>
+        <h3>The Hallowed Monarch <small>Lavish Crown · ราคา 1.2–1.4 div</small></h3>
+        <p class="why"><b>หัวใจของบิลด์:</b> ให้สกิล Holyflame Link + เมื่อฆ่า rare linked minion (Bob) รับ mod ของ rare นั้น 60 วิ</p>
+        <p class="note">Anoint (เช่น Gigantic Following) <b>ก่อน</b> corrupt เป็น 2 sockets — corrupt แล้ว anoint ไม่ได้ · ราคา 7 วัน +78%</p>
+      </article>
+
+      <article class="card core">
+        <div class="ctop"><span class="slot">เสื้อ · ผู้เล่น</span><span class="price">~26 div</span></div>
+        <h3>The Fallen Formation <small>Lamellar Mail · ราคา 26 div</small></h3>
+        <p class="why"><b>เปิดระบบ 3 banner:</b> War / Defiance / Dread ผ่าน Enduring Legacy — คุณใส่เพื่อเอา Spirit + ทำให้ banner อยู่ถาวรโดยไม่ต้องลงเอง</p>
+        <p class="note">ราคาพุ่ง +426% ใน 7 วันเพราะบิลด์เมต้า — ใช้ buy order / รอจังหวะย่อได้ · เป็นชิ้นที่แพงสุดของ Core</p>
+      </article>
+
+      <article class="card core">
+        <div class="ctop"><span class="slot">โล่ · ผู้เล่น</span><span class="price">~0.06–0.1 div</span></div>
+        <h3>Aegis Aurora <small>Deified Crest Shield</small></h3>
+        <p class="why"><b>เครื่องยนต์การอยู่รอด:</b> ทุกครั้งที่ block ฟื้น ES 2% ของ armour ใน 4 วิ — ยิ่ง armour สูงยิ่งไม่ตาย</p>
+        <p class="note">ถูกมาก (~0.06 div) · ใส่ soul core/รูน 50% reduced critical damage bonus · ใช้คู่ block ~51% + Resonating Shield</p>
+      </article>
+
+      <article class="card">
+        <div class="ctop"><span class="slot">อาวุธ · ผู้เล่น</span><span class="price">~4 div</span></div>
+        <h3>Rare Sceptre <small>130+ Spirit</small></h3>
+        <p class="why">ซัพพอร์ต Spirit ให้พอจ่าย aura/banner ทั้งหมด: <b>minion ally damage, ally attack speed, aura magnitude, Strength</b></p>
+        <p class="note">เป้า 130+ Spirit (รวม +spirit จาก amulet) · มีช่อง rune ใส่ Warlord Leader synergy</p>
+      </article>
+
+      <article class="card">
+        <div class="ctop"><span class="slot">ถุงมือ · ผู้เล่น</span><span class="price">~3 div</span></div>
+        <h3>Rare Gloves <small>pure armour base</small></h3>
+        <p class="why">Armour / ES / Life / Res / Str / Rarity — <b>Leather Bound Gauntlets</b> + Iron Reflexes ทำให้ armour นับสองรอบ</p>
+        <p class="note">ไม่ต้องมี unique · เน้น armour เป็นหลัก</p>
+      </article>
+
+      <article class="card">
+        <div class="ctop"><span class="slot">รองเท้า · ผู้เล่น</span><span class="price">~4 div</span></div>
+        <h3>Rare Boots <small>30%+ Movement Speed</small></h3>
+        <p class="why">Movement Speed + <b>chill immunity</b> + ES/Life/Res — กันโดน slow ใน Expedition</p>
+        <p class="note">Iron Slippers (2 armour ต่อ 1 ES) เป็น base ที่ดีมาก</p>
+      </article>
+
+      <article class="card">
+        <div class="ctop"><span class="slot">แหวน ×2 · ผู้เล่น</span><span class="price">~8 div (คู่)</span></div>
+        <h3>Rare Rings ×2 <small>Strength / Rarity / minion stats</small></h3>
+        <p class="why">Strength, rarity, all attributes, <b>minion attack speed / minion crit / crit damage</b></p>
+        <p class="note">Evasion เป็น prefix ที่ดีเพราะ Iron Reflexes เปลี่ยนเป็น armour</p>
+      </article>
+
+      <article class="card">
+        <div class="ctop"><span class="slot">amulet · ผู้เล่น</span><span class="price">~1 div</span></div>
+        <h3>Astramentis <small>Stellar Amulet · ทางเลือก: rare</small></h3>
+        <p class="why">+all attributes ก้อนใหญ่ในราคา ~1 div — ถูกกว่า Aldur’s Legacy (~193 div) มหาศาล</p>
+        <p class="note">Anoint Warlord Leader (presence area) หรือ Gigantic Following · ถ้าใช้ rare amulet: flat ES + all attr + Str + rarity</p>
+      </article>
+
+      <article class="card">
+        <div class="ctop"><span class="slot">เข็มขัด · ผู้เล่น</span><span class="price">~2 div</span></div>
+        <h3>Rare Belt <small>Str / Life / triple res</small></h3>
+        <p class="why">สายคาดเอว triple-res + Str/Life — <b>ไม่ต้องใช้ Mageblood</b> (465 div) ในงบนี้</p>
+        <p class="note">ทางเลือก: Darkness Enthroned + รูนดี ๆ · res หลักมาจาก banners + Inspiring Leader อยู่แล้ว</p>
+      </article>
+
+      <article class="card">
+        <div class="ctop"><span class="slot">flask &amp; charm</span><span class="price">~2 div</span></div>
+        <h3>Flasks &amp; Charms <small>Rite of Passage + Spirit of the Ox</small></h3>
+        <p class="why">Life flask กู้ชีพ + <b>Rite of Passage + Spirit of the Ox</b> (60% armour, 8% reduced damage taken) + charm กัน ailment</p>
+        <p class="note">Lavianga’s Spirits (auto mana flask) ใส่ถ้าต้องการ · charm ทำงานอัตโนมัติ</p>
+      </article>
+
+      <article class="card">
+        <div class="ctop"><span class="slot">jewels · ผู้เล่น</span><span class="price">~12 div (6 ดวง)</span></div>
+        <h3>Rare Jewels ×6 <small>~2 div ต่อดวง</small></h3>
+        <p class="why">Minion crit chance / crit damage / attack speed / minion damage + Strength</p>
+        <p class="note">ออปชัน: Against the Darkness (~3.7 div), Megalomaniac (~1 div) — ใส่เพิ่มในพรีเซ็ต “แนะนำ/MAX”</p>
+      </article>
+
+      <article class="card lux">
+        <div class="ctop"><span class="slot">ของหรู (ไม่จำเป็น)</span><span class="price">~4–5 div</span></div>
+        <h3>Against the Darkness + Megalomaniac <small>Time-Lost Diamond / Diamond</small></h3>
+        <p class="why">จิวเวล unique เสริม damage/defense — ใส่ตอนที่ core + rare ครบแล้วเท่านั้น</p>
+        <p class="note">ถ้างบตึง ข้ามได้ · อย่าไปสู้ราคา corrupt roll แพง ๆ</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= SQUIRE ================= -->
+<section id="squire">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">04</span>
+      <h2>ของ Bob (Summon Squire)</h2>
+      <p>Bob คือตัวทำดาเมจทั้งหมด: อาวุธ + หมวก + เกราะ + ถุงมือ + รองเท้า + รูน Strength — งบส่วนใหญ่อยู่ที่อาวุธและ Master’s Reach</p>
+    </div>
+    <div class="cards">
+
+      <article class="card core">
+        <div class="ctop"><span class="slot">อาวุธ · Bob</span><span class="price">~10–20 div</span></div>
+        <h3>Duality <small>runeforged quarterstaff · ~900 pDPS</small></h3>
+        <p class="why"><b>ตัวคูณดาเมจหลัก:</b> Whirling Assault ปั่นกวาดทั้งจอ + Tempest Bell ตีบอส · ~900 pDPS ในราคา ~20 div “ก็พอแล้ว” ตามไกด์ BigWingz</p>
+        <p class="note">ถูกกว่าได้ ~10 div ถ้า pDPS ต่ำลง · อัปเกรดตัวท็อป (+35 div) ในพรีเซ็ตแนะนำ/MAX</p>
+      </article>
+
+      <article class="card core">
+        <div class="ctop"><span class="slot">หมวก · Bob</span><span class="price">~0.2 div</span></div>
+        <h3>Crown of Eyes <small>Vermeil Circlet</small></h3>
+        <p class="why">เปลี่ยน <b>Spell Damage → Attack Damage</b> — ทำให้ Iron Will ของ Irongrasp กลายเป็นดาเมจโจมตีของ Bob</p>
+        <p class="note">ราคาถูกมาก ~0.2 div · ห้ามลืมเด็ดขาด คู่กับ Irongrasp</p>
+      </article>
+
+      <article class="card core">
+        <div class="ctop"><span class="slot">เกราะ · Bob</span><span class="price">~0.4 div</span></div>
+        <h3>Irongrasp <small>Knight Armour</small></h3>
+        <p class="why"><b>+100 Strength + Iron Will</b> (2 Str = 1 Spell Damage) — หัวใจของสูตร Strength → Damage</p>
+        <p class="note">ยัด <b>Strength Runes</b> ให้เต็มช่อง · ระวังเรื่อง HP pool ของ Bob (แต่ในบิลด์นี้เขาไม่ตาย)</p>
+      </article>
+
+      <article class="card lux">
+        <div class="ctop"><span class="slot">ถุงมือ · Bob</span><span class="price">~38.3 div</span></div>
+        <h3>The Master’s Reach <small>Tethering Bands</small></h3>
+        <p class="why"><b>ตัวเร่งความแรง:</b> กิน soul เมื่อตีจุดอ่อน rare/unique → เพิ่ม skill speed + Boar Idol rune ให้ Rage ทุกครั้งที่ตี</p>
+        <p class="note">แพงเป็นรายชิ้นอันดับ 1 (+117% ใน 7 วัน) — ประหยัดได้ด้วย rare gloves ถ้างบไม่พอ · แต่ในงบ 300 คุ้มที่จะซื้อ</p>
+      </article>
+
+      <article class="card">
+        <div class="ctop"><span class="slot">รองเท้า · Bob</span><span class="price">~0.01 div</span></div>
+        <h3>Kaom’s Roots <small>Monument Greaves · หรือ rare chill immunity</small></h3>
+        <p class="why"><b>กัน slow:</b> ถ้า Bob โดน slow เขาจะไม่ปั่น = ดาเมจหาย — จำเป็นมากโดยเฉพาะ Expedition</p>
+        <p class="note">แทบฟรี (~0.01 div) · ทางเลือก: rare boots ที่มี chill immunity</p>
+      </article>
+
+      <article class="card">
+        <div class="ctop"><span class="slot">รูน · Bob</span><span class="price">~2 div</span></div>
+        <h3>Strength Runes <small>ยัดในช่องของเกราะ/ไอเทม Bob</small></h3>
+        <p class="why">Strength ทุก điểmกลายเป็นดาเมจผ่าน Sturdy Ally + Irongrasp — ใส่ให้เต็มทุกช่องที่ทำได้</p>
+        <p class="note">เช็กราคารูนใน trade · ของถูกและคุ้มมาก</p>
+      </article>
+
+      <article class="card">
+        <div class="ctop"><span class="slot">สกิล · Bob</span><span class="price">~8 div (gem pool)</span></div>
+        <h3>Whirling Assault + Tempest Bell <small> Supports: Ancestral Call II, Magnified Area II, Feeding Frenzy II, Elemental Armament II, Vorana’s Siege</small></h3>
+        <p class="why">Whirling Assault = เคลียร์ทั้งจอ · <b>Tempest Bell</b> = ดาเมจบอสหลัก · Ancestral Call II ทำให้ตีระฆังได้ <b>3 ใบพร้อมกัน</b> และปั่นโดนครบทุกใบ</p>
+        <p class="note">Vorana’s Siege = เพิ่ม area + ดาเมจกับเป้าเดี่ยว · อัปเป็น 20/20 ในพรีเซ็ตแนะนำ</p>
+      </article>
+
+      <article class="card">
+        <div class="ctop"><span class="slot">สกิล · ผู้เล่น</span><span class="price">รวมใน gem pool</span></div>
+        <h3>Summon Squire + Holyflame Link <small>Enduring Legacy · War / Defiance / Dread Banner</small></h3>
+        <p class="why">เปิด Holyflame Link ค้างไว้ <b>ตลอดเวลา</b> เพื่อให้ Bob ได้ทั้ง HH buffs และ flat fire จาก life ของคุณ · Enduring Legacy ทำให้ 3 banner อยู่ถาวร</p>
+        <p class="note">Resonating Shield (ปุ่มฉุกเฉิน), Magma Barrier, Barkskin, Blasphemy + Elemental Weakness, Charge Regulation</p>
+      </article>
+
+      <article class="card">
+        <div class="ctop"><span class="slot">พาสซีฟ / Keystone</span><span class="price">—</span></div>
+        <h3>Sturdy Ally · Chaos Inoculation · Heroic Tragedy (Vorana)</h3>
+        <p class="why">Sturdy Ally โอน Str ให้ Bob · Heroic Tragedy (Vorana) เปลี่ยน Str เป็น ES ให้คุณ · CI กัน chaos 100% · Iron Reflexes เปลี่ยน evasion เป็น armour</p>
+        <p class="note">เก็บโหนด aura effect / companion / minion crit ตามไกด์ Ruetoo + BigWingz</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= GEMS / HOW ================= -->
+<section id="gems">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">05</span>
+      <h2>ชุดสกิล &amp; การเล่น</h2>
+      <p>ก๊อปจาก BigWingz (The Immortal Squire Knight) + Ruetoo (Whirling Assault Squire) — โฟกัส 0-button</p>
+    </div>
+    <div class="cols">
+      <div class="box">
+        <h3>สกิลของ Bob (Squire)</h3>
+        <ul>
+          <li><b>Summon Squire</b> (Lv 20) — ตัวหลัก</li>
+          <li><b>Whirling Assault</b> — เคลียร์ทั้งจอ: Ancestral Call II · Magnified Area II · Feeding Frenzy II · Elemental Armament II · Vorana’s Siege</li>
+          <li><b>Tempest Bell</b> — บอส: Ancestral Call II ทำให้ตี 3 ใบพร้อมกัน</li>
+          <li>โน้ต: Bob ได้ +20% ดาเมจต่อสกิลที่ใช้ต่างกันใน 8 วิ → ใช้ทั้ง Whirling Assault และ Tempest Bell คุ้มฟรี ๆ</li>
+          <li>โน้ต: Bob กิน soul จาก rare/unique ที่ตีจุดอ่อน → skill speed (โดยเฉพาะถ้ามี Master’s Reach)</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>สกิลของผู้เล่น</h3>
+        <ul>
+          <li><b>Holyflame Link</b> (Lv 18+) — เปิดค้างไว้ตลอด อย่าให้หลุด</li>
+          <li><b>Enduring Legacy</b> (Lv 18+) — War Banner + Defiance Banner + Dread Banner (ถาวร)</li>
+          <li><b>Resonating Shield</b> — ปุ่มฉุกเฉิน: ยกโล่ block ทุก hit + สร้าง endurance charge (ใส่ Efficiency II)</li>
+          <li><b>Magma Barrier</b> — +block chance + endurance charge</li>
+          <li><b>Barkskin</b> — เพิ่ม flat armour ทุกครั้งที่โดนตี</li>
+          <li><b>Blasphemy + Elemental Weakness</b> — ลด res ศัตรู</li>
+          <li><b>Charge Regulation</b> — +20% armour/ES ขณะมี endurance charge</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cols" style="margin-top:14px">
+      <div class="box">
+        <h3>วิธีเล่น (0-button)</h3>
+        <ol>
+          <li>เข้าแมพ → เปิด <b>Holyflame Link</b> ให้ติด Bob (ถ้าหลุดให้กดใหม่)</li>
+          <li>เดินผ่าน rare → ฆ่าเพื่อให้ Bob รับ mod (Headhunter effect) → Bob แรงขึ้นเรื่อย ๆ</li>
+          <li>3 banner ทำงานอัตโนมัติจาก Enduring Legacy (ไม่ต้องลงเอง)</li>
+          <li>เจอบอส: ถ้าจะรีดดาเมจเพิ่ม ใช้ <b>Engage</b> + สลับอาวุธไป Greentusk เพื่อ Apply Parried (105% more damage) — ไม่ทำก็ได้</li>
+          <li>เวลาฉุกเฉียด กด <b>Resonating Shield</b> ค้างไว้Block ทุก hit + ฟื้น ES จาก Aegis</li>
+        </ol>
+      </div>
+      <div class="box">
+        <h3>Order ของสเตตัสที่ต้องดู</h3>
+        <ul>
+          <li><b>Strength</b> → ดาเมจ Bob + ES (Heroic Tragedy) — สแต็กสูงสุดเท่าที่ทำได้</li>
+          <li><b>Energy Shield</b> → เป้า ~6,000+ (CI)</li>
+          <li><b>Armour</b> → เป้า ~32k บน sheet / ~80k ในแมพ (armour ใช้กับธาตุด้วย)</li>
+          <li><b>Block</b> → ~51% (มี Magma Barrier + Resonating Shield ช่วย)</li>
+          <li><b>Res</b> → cap ด้วย 3 banner + Inspiring Leader (ไม่ต้องพึ่ง rare)</li>
+          <li><b>Rarity</b> → ~200%+ · Movement Speed 75%+</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ORDER ================= -->
+<section id="order">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">06</span>
+      <h2>ลำดับการซื้อ &amp; Checklist</h2>
+      <p>ทำตามลำดับนี้ — อย่าซื้อของหรูก่อนแกนหลักครบ (ติ๊กเช็คลิสต์ได้ในหน้าเว็บ)</p>
+    </div>
+    <div class="panel" style="padding:16px">
+      <div class="checklist">
+
+        <div class="phase">
+          <div class="ph-top"><h4>Phase 0 — เตรียมตัวก่อนเปลี่ยน</h4><span class="cost">gold + เวลา</span></div>
+          <ul>
+            <li><input type="checkbox" class="pick"><span>ขาย Headhunter (~297 div) + เก็บ 28 div เดิม → งบจริง ~325 div (มากกว่าเป้า 300)</span></li>
+            <li><input type="checkbox" class="pick"><span>ขายของ MAA ที่ไม่ใช้ต่อ: Morior Invictus (เช็กราคา: roll 312% + 4 socket ดีมาก), Constricting Command, Greentusk, Greatsword, rare ต่าง ๆ</span></li>
+            <li><input type="checkbox" class="pick"><span>รีสเปก Ascendancy MAA → Knight (gold + ลง trial) — รี Weapon Set 3 points ก่อน; รีสเปกพาสซีฟทั้งต้น</span></li>
+            <li><input type="checkbox" class="pick"><span>เก็บของที่ใช้ต่อได้: flask/charm บางชิ้น, rare ที่มี Str/Res ถ้าช่วยได้</span></li>
+          </ul>
+        </div>
+
+        <div class="phase">
+          <div class="ph-top"><h4>Phase 1 — Core unique (เปิดบิลด์)</h4><span class="cost">~28.5 div</span></div>
+          <ul>
+            <li><input type="checkbox" class="pick"><span>The Fallen Formation ~26 div — ใช้ buy order ถ้าราคาเว่อร์ (กำลัง +426% ใน 7 วัน)</span></li>
+            <li><input type="checkbox" class="pick"><span>The Hallowed Monarch ~1.4 div · Aegis Aurora ~0.1 · Crown of Eyes ~0.2 · Irongrasp ~0.4 · Heroic Tragedy (Vorana) ~0.4</span></li>
+            <li><input type="checkbox" class="pick"><span>เช็คให้ครบ: Heroic Tragedy ต้องเป็น seed/Vorana ที่ถูกต้อง</span></li>
+          </ul>
+        </div>
+
+        <div class="phase">
+          <div class="ph-top"><h4>Phase 2 — เครื่องยนต์ดาเมจ</h4><span class="cost">~59.3 div</span></div>
+          <ul>
+            <li><input type="checkbox" class="pick"><span>Duality quarterstaff runeforged (~900 pDPS) ~20 div</span></li>
+            <li><input type="checkbox" class="pick"><span>The Master’s Reach ~38.3 div — ถ้าราคายังพุ่งอยู่ ข้ามไปใช้ rare gloves ก่อนได้</span></li>
+            <li><input type="checkbox" class="pick"><span>Astramentis ~1 div + anoint (Gigantic Following / Warlord Leader) ~5 div</span></li>
+          </ul>
+        </div>
+
+        <div class="phase">
+          <div class="ph-top"><h4>Phase 3 — Rare / Jewel / Gem</h4><span class="cost">~45.2 div</span></div>
+          <ul>
+            <li><input type="checkbox" class="pick"><span>Rare: sceptre (4) · gloves (3) · boots (4) · rings ×2 (8) · belt (2) · jewels ×6 (12) · charms/flasks (2)</span></li>
+            <li><input type="checkbox" class="pick"><span>Kaom’s Roots ~0.01 · Strength runes ~2 · gems &amp; quality ~8</span></li>
+            <li><input type="checkbox" class="pick"><span>เช็ค stat: ES → ~6k, armour → ~32k, block → ~51%, res cap, rarity ~200%</span></li>
+          </ul>
+        </div>
+
+        <div class="phase">
+          <div class="ph-top"><h4>Phase 4 — Corrupt / Anoint / ออปชัน</h4><span class="cost">~14–19 div</span></div>
+          <ul>
+            <li><input type="checkbox" class="pick"><span>Corrupt The Hallowed Monarch เป็น 2 sockets ~5 div (Anoint ก่อน corrupt เสมอ!)</span></li>
+            <li><input type="checkbox" class="pick"><span>Against the Darkness ~3.7 div · Megalomaniac ~1 div (ถ้างบเหลือ)</span></li>
+          </ul>
+        </div>
+
+        <div class="phase">
+          <div class="ph-top"><h4>Phase 5 — อัปเกรดพรีเมียม (ตามงบ)</h4><span class="cost">+35 / +25 / +10 / +40 / +20 div</span></div>
+          <ul>
+            <li><input type="checkbox" class="pick"><span>Quarterstaff ตัวท็อป (+35) → rare/jewel พรีเมียม (+25) → corrupt/roll เพิ่ม (+10)</span></li>
+            <li><input type="checkbox" class="pick"><span>ถ้ายังเหลือ: อัป rare ชุดใหญ่ (+40) และเงินสำรองของ corrupt/reroll (+20)</span></li>
+            <li><input type="checkbox" class="pick"><span>เป้าหมาย: ใช้ราว 220–280 div และเหลือเงินสำรอง 20–80 div</span></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NOTES ================= -->
+<section id="notes">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">07</span>
+      <h2>ราคาอ้างอิง, ทางเลือกประหยัด &amp; ข้อควรระวัง</h2>
+      <p>ราคา ณ 28 ธ.ค. 2026 (SC Conquerors of Wraeclast, 1.0) — ตลาดผันผวนเร็วมาก ควรเช็ค trade/poe.ninja ก่อนซื้อทุกครั้ง</p>
+    </div>
+
+    <div class="cols">
+      <div class="box">
+        <h3>สแนปช็อตราคา (poe2mt · 28 ธ.ค. 2026)</h3>
+        <div class="pricelist" style="grid-template-columns:1fr 1fr">
+          <div><span>The Fallen Formation</span><b>26 div</b></div>
+          <div><span>The Master’s Reach</span><b>38.3 div</b></div>
+          <div><span>The Hallowed Monarch</span><b>1.4 div</b></div>
+          <div><span>Crown of Eyes</span><b>0.2 div</b></div>
+          <div><span>Irongrasp</span><b>0.4 div</b></div>
+          <div><span>Aegis Aurora</span><b>0.06–0.1 div</b></div>
+          <div><span>Heroic Tragedy</span><b>0.4 div</b></div>
+          <div><span>Astramentis</span><b>1 div</b></div>
+          <div><span>Against the Darkness</span><b>3.7 div</b></div>
+          <div><span>Megalomaniac</span><b>1 div</b></div>
+          <div><span>Kaom’s Roots</span><b>~0.01 div</b></div>
+          <div><span>Brutus’ Lead Sprinkler</span><b>0.3 div</b></div>
+          <div><span>Duality (runeforged)</span><b>~10–20 div</b></div>
+          <div><span>Headhunter</span><b>297 div</b></div>
+          <div><span>Mageblood</span><b>465 div</b></div>
+          <div><span>Aldur’s Legacy</span><b>~193 div</b></div>
+        </div>
+        <div class="refs">
+          <span>• 1 div ≈ 22.8 chaos ≈ 380 exalted (poe2mt, 28 ธ.ค. 2026)</span>
+          <span>• แหล่งอ้างอิง: poe2mt.com · poe.ninja · Mobalytics (BigWingz — The Immortal Squire Knight; Ruetoo — Whirling Assault Squire) · Reddit r/pathofexile2builds</span>
+        </div>
+      </div>
+
+      <div class="box avoid">
+        <h3>ของที่ “ไม่ควรซื้อ” ในงบนี้</h3>
+        <ul>
+          <li><b>Mageblood (~465 div)</b> — กินงบทั้งก้อน; rare belt triple-res ใช้ได้ และ res มาจาก banners อยู่แล้ว</li>
+          <li><b>Aldur’s Legacy (~193 div)</b> — Astramentis 1 div แทนได้</li>
+          <li><b>Headhunter (~297 div)</b> — บิลด์ได้ HH effect ให้ Bob ฟรีจาก The Hallowed Monarch + Holyflame Link</li>
+          <li><b>Corrupt/roll แพง ๆ ก่อน core ครบ</b> — เช่น หมวก 2 socket ต้อง anoint ก่อน corrupt เท่านั้น</li>
+          <li><b>ซื้อของตอนราคากำลังพุ่ง</b> — The Fallen Formation +426% / Master’s Reach +117% ใน 7 วัน; ใช้ buy order หรือรอจังหวะ</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cols" style="margin-top:14px">
+      <div class="box">
+        <h3>ทางเลือกประหยัด (ถ้าอยากเก็บงบ)</h3>
+        <ul>
+          <li><b>ข้าม The Master’s Reach</b> (~38 div) → ใช้ rare gloves; ประหยัดได้เกือบ 40 div</li>
+          <li><b>Duality ถูก ๆ ~10 div</b> แทน 20 div — เริ่มฟาร์มได้ก่อน</li>
+          <li><b>Brutus’ Lead Sprinkler ×2 (~0.6 div) + Sunder</b> — สายเริ่มต้นถูกสุดของ Squire</li>
+          <li><b>Life-based budget version</b> (ไม่ CI): เพิ่ม chaos res + Str stack + Duality/Brutus</li>
+          <li><b>ไม่ต้องมี Against the Darkness / Megalomaniac</b> — เป็นของแต่ง</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>ข้อควรระวังของบิลด์</h3>
+        <ul>
+          <li><b>Bob AI บางครั้งงี่เง่า</b> และถ้า Bob ตาย = ดาเมจหายเกือบหมด</li>
+          <li><b>Holyflame Link ต้องติดตลอด</b> — ถ้าหลุด Bob จะไม่ได้ HH buffs</li>
+          <li><b>Chill immunity ของ Bob</b> สำคัญมากใน Expedition (Kaom’s Roots)</li>
+          <li>มีรายงาน <b>Ancestral Call ทำให้เพื่อนในปาร์ตี้ crash</b> — ระวังถ้าเล่นปาร์ตี้</li>
+          <li>ตัวเลข rare/gem/jewel เป็น <b>งบประมาณ</b> ไม่ใช่ราคาตายตัว — ปรับตามตลาดจริง</li>
+          <li>ราคา unique อาจเปลี่ยนทุกวัน — ตัวเลขในหน้านี้คือ snap shot 28 ธ.ค. 2026</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>BOB Squire Planner — Duelist Knight · PoE2 1.0 Conquerors of Wraeclast · งบ 300 div</span>
+    <span><a href="https://github.com/balagux/bob-squire-planner" target="_blank" rel="noopener">GitHub</a> · <a href="https://balagux.github.io/bob-squire-planner/" target="_blank" rel="noopener">Live site</a> · ราคาอ้างอิง 28 ธ.ค. 2026 · ไม่ affiliated กับ Grinding Gear Games</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast">คัดลอกลิสต์แล้ว ✓</div>
+
+<script>
+(function(){
+  "use strict";
+  var ITEMS = [
+    {id:'c1', name:'The Fallen Formation', slot:'เสื้อ · ผู้เล่น', price:26, cat:'core', note:'เปิด 3 banner + Enduring Legacy — ราคากำลังพุ่ง +426% ใน 7 วัน ใช้ buy order'},
+    {id:'c2', name:'The Hallowed Monarch', slot:'หมวก · ผู้เล่น', price:1.4, cat:'core', note:'Holyflame Link + Bob รับ rare mod 60 วิ — anoint ก่อน corrupt'},
+    {id:'c3', name:'Aegis Aurora', slot:'โล่ · ผู้เล่น', price:0.1, cat:'core', note:'block ฟื้น ES 2% ของ armour ใน 4 วิ — เครื่องยนต์อยู่รอด'},
+    {id:'c4', name:'Crown of Eyes', slot:'หมวก · Bob', price:0.2, cat:'core', note:'Spell Damage → Attack Damage'},
+    {id:'c5', name:'Irongrasp', slot:'เกราะ · Bob', price:0.4, cat:'core', note:'Iron Will: 2 Str = 1 Spell Damage (+100 Str) — ใส่ Strength runes ให้เต็ม'},
+    {id:'c6', name:'Heroic Tragedy (Vorana)', slot:'Jewel · ผู้เล่น', price:0.4, cat:'core', note:'Strength → Energy Shield + เปิดทาง Chaos Inoculation'},
+
+    {id:'u1', name:'The Master’s Reach', slot:'ถุงมือ · Bob', price:38.3, cat:'upgrade', note:'กิน soul จาก rare/unique → skill speed + Boar Idol Rage — แพงสุดรายชิ้น (+117% 7 วัน); ข้ามได้'},
+    {id:'u2', name:'Duality (runeforged quarterstaff ~900 pDPS)', slot:'อาวุธ · Bob', price:20, cat:'upgrade', note:'อาวุธหลักของ Bob — ราคา ~10–20 div ตาม pDPS/roll'},
+    {id:'u3', name:'Astramentis', slot:'amulet · ผู้เล่น', price:1, cat:'upgrade', note:'+all attributes ก้อนใหญ่ในราคา ~1 div'},
+    {id:'u4', name:'Anoint: Gigantic Following / Warlord Leader', slot:'หมวก / amulet', price:5, cat:'upgrade', note:'ค่า oils โดยประมาณ — anoint ก่อน corrupt หมวกเสมอ'},
+    {id:'u5', name:'Corrupt The Hallowed Monarch (2 sockets) + เตรียมของ', slot:'หมวก · ผู้เล่น', price:5, cat:'upgrade', note:'Anoint ก่อน corrupt — corrupt แล้ว anoint ไม่ได้'},
+
+    {id:'r1', name:'Rare Sceptre (130+ Spirit)', slot:'อาวุธ · ผู้เล่น', price:4, cat:'rare', note:'minion ally dmg / ally attack speed / aura magnitude / Strength — งบประมาณ'},
+    {id:'r2', name:'Rare Gloves (pure armour)', slot:'ถุงมือ · ผู้เล่น', price:3, cat:'rare', note:'armour / ES / Life / Res / Str / rarity — Leather Bound Gauntlets ดีสุด — งบประมาณ'},
+    {id:'r3', name:'Rare Boots (30%+ MS, chill immunity)', slot:'รองเท้า · ผู้เล่น', price:4, cat:'rare', note:'ES / Life / Res — Iron Slippers เป็น base ที่ดี — งบประมาณ'},
+    {id:'r4', name:'Rare Rings ×2', slot:'แหวน · ผู้เล่น', price:8, cat:'rare', note:'Str / rarity / all attr / minion AS / minion crit — งบประมาณคู่'},
+    {id:'r5', name:'Rare Belt (Str / Life / triple res)', slot:'เข็มขัด · ผู้เล่น', price:2, cat:'rare', note:'ไม่ต้องใช้ Mageblood — งบประมาณ'},
+    {id:'r6', name:'Rare Jewels ×6', slot:'jewel · ผู้เล่น', price:12, cat:'rare', note:'minion crit / crit dmg / attack speed / minion dmg / Str — ~2 div ต่อดวง'},
+    {id:'r7', name:'Charms & Flasks', slot:'charm / flask', price:2, cat:'rare', note:'Rite of Passage + Spirit of the Ox, life flask, charm กัน ailment — งบประมาณ'},
+    {id:'r8', name:'Kaom’s Roots (Squire boots)', slot:'รองเท้า · Bob', price:0.1, cat:'rare', note:'กัน slow — จำเป็นใน Expedition (ราคาจริง ~0.01 div)'},
+    {id:'r9', name:'Strength Runes', slot:'รูน · Bob', price:2, cat:'rare', note:'Strength ทุกแต้ม = ดาเมจผ่าน Sturdy Ally + Irongrasp — งบประมาณ'},
+    {id:'r10', name:'Skill Gems & Quality (20/20 + supports)', slot:'gem · ทั้งคู่', price:8, cat:'rare', note:'Whirling Assault, Tempest Bell, supports, Holyflame Link, Enduring Legacy ฯลฯ — งบประมาณ'},
+
+    {id:'o1', name:'Against the Darkness', slot:'jewel · ผู้เล่น', price:3.7, cat:'option', note:'Time-Lost Diamond — เสริมดาเมจ/ดีเฟนส์ (ออปชัน)'},
+    {id:'o2', name:'Megalomaniac', slot:'jewel · ผู้เล่น', price:1, cat:'option', note:'Diamond — notables เพิ่ม (ออปชัน)'},
+    {id:'o3', name:'Brutus’ Lead Sprinkler ×2 (starter alt)', slot:'อาวุธ · Bob', price:0.6, cat:'option', note:'ทางเลือกเริ่มต้นถูกสุด (Sunder) — ไม่ใช้ร่วมกับ Duality'},
+    {id:'o4', name:'อัปเกรด Quarterstaff ตัวท็อป (+35)', slot:'อาวุธ · Bob', price:35, cat:'option', note:'เปลี่ยนจาก Duality 20 div → ตัวท็อประดับ ~55–60 div'},
+    {id:'o5', name:'อัปเกรด rare / jewel พรีเมียม (+25)', slot:'ทั้งคู่', price:25, cat:'option', note:'roll ดีขึ้น / rarity สูงขึ้น / minion stats สูงขึ้น'},
+    {id:'o6', name:'เพิ่ม corrupt / roll ดีสุด (+10)', slot:'ทั้งคู่', price:10, cat:'option', note:'ค่า corrupt/reroll เพิ่มเติม'},
+    {id:'o7', name:'อัปเกรด rare ชุดใหญ่ near-perfect (+40)', slot:'ทั้งคู่', price:40, cat:'option', note:'ของสุดทางสำหรับคนอยากใช้เต็มงบ'},
+    {id:'o8', name:'เงินสำรองสำหรับ corrupt / reroll เพิ่ม (+20)', slot:'สำรอง', price:20, cat:'option', note:'เผื่อของพัง/ราคาผันผวน'}
+  ];
+
+  var PRESETS = {
+    core: ['c1','c2','c3','c4','c5','c6','o3'],
+    value: ['c1','c2','c3','c4','c5','c6','u1','u2','u3','u4','u5','r1','r2','r3','r4','r5','r6','r7','r8','r9','r10','o1','o2'],
+    recommended: ['c1','c2','c3','c4','c5','c6','u1','u2','u3','u4','u5','r1','r2','r3','r4','r5','r6','r7','r8','r9','r10','o1','o2','o4','o5','o6'],
+    max: ['c1','c2','c3','c4','c5','c6','u1','u2','u3','u4','u5','r1','r2','r3','r4','r5','r6','r7','r8','r9','r10','o1','o2','o4','o5','o6','o7','o8']
+  };
+
+  var CAT_LABEL = {core:'แกนหลัก', upgrade:'อัปเกรดหลัก', rare:'Rare / Gem / Jewel', option:'ออปชัน / หรู'};
+  var CAT_ORDER = ['core','upgrade','rare','option'];
+  var COLORS = {core:'#e0b45c', upgrade:'#dd8543', rare:'#4fb3a5', option:'#9c80d8', reserve:'#3a3328'};
+
+  var byId = {};
+  ITEMS.forEach(function(it){ byId[it.id] = it; });
+
+  function fmt(n){
+    if (!isFinite(n)) n = 0;
+    var r = Math.round(n * 10) / 10;
+    return r.toLocaleString('en-US', {maximumFractionDigits: 1});
+  }
+
+  var tbody = document.getElementById('itemBody');
+  var html = '';
+  ITEMS.forEach(function(it){
+    html += '<tr data-id="' + it.id + '" data-cat="' + it.cat + '" class="off">' +
+      '<td class="chk"><input class="pick" type="checkbox" id="chk-' + it.id + '" data-id="' + it.id + '"></td>' +
+      '<td class="item-cell"><label for="chk-' + it.id + '"><span class="iname">' + it.name + '</span><span class="inote">' + it.note + '</span></label></td>' +
+      '<td class="slot-cell">' + it.slot + '</td>' +
+      '<td class="num">' + fmt(it.price) + ' <small>div</small></td>' +
+      '<td><span class="badge ' + it.cat + '">' + CAT_LABEL[it.cat] + '</span></td>' +
+      '</tr>';
+  });
+  tbody.innerHTML = html;
+
+  var budgetInput = document.getElementById('budget');
+  var checks = function(){ return Array.prototype.slice.call(tbody.querySelectorAll('input.pick')); };
+
+  function applyPreset(key){
+    var set = {};
+    (PRESETS[key] || []).forEach(function(id){ set[id] = true; });
+    checks().forEach(function(cb){ cb.checked = !!set[cb.dataset.id]; });
+    document.querySelectorAll('.preset').forEach(function(b){
+      b.classList.toggle('active', b.dataset.preset === key);
+    });
+    update();
+  }
+
+  function update(){
+    var budget = parseFloat(budgetInput.value);
+    if (!isFinite(budget) || budget < 0) budget = 0;
+    var total = 0, selected = 0;
+    var byCat = {core:0, upgrade:0, rare:0, option:0};
+    checks().forEach(function(cb){
+      var it = byId[cb.dataset.id];
+      var row = cb.closest('tr');
+      row.classList.toggle('on', cb.checked);
+      row.classList.toggle('off', !cb.checked);
+      if (cb.checked){ total += it.price; byCat[it.cat] += it.price; selected++; }
+    });
+    var remaining = budget - total;
+    var denom = Math.max(budget, total, 0.0001);
+
+    // stat cards
+    document.getElementById('statBudget').innerHTML = fmt(budget) + ' <small>div</small>';
+    document.getElementById('statTotal').innerHTML = fmt(total) + ' <small>div</small>';
+    document.getElementById('statRemain').innerHTML = fmt(remaining) + ' <small>div</small>';
+    var rb = document.getElementById('statRemainBox');
+    rb.classList.remove('good','warn');
+    rb.classList.add(remaining < 0 ? 'warn' : 'good');
+
+    // segment widths
+    document.getElementById('segCore').style.width = (byCat.core / denom * 100) + '%';
+    document.getElementById('segUpgrade').style.width = (byCat.upgrade / denom * 100) + '%';
+    document.getElementById('segRare').style.width = (byCat.rare / denom * 100) + '%';
+    document.getElementById('segOption').style.width = (byCat.option / denom * 100) + '%';
+    document.getElementById('segReserve').style.width = (remaining > 0 ? remaining / denom * 100 : 0) + '%';
+
+    // legend
+    document.getElementById('legCore').textContent = fmt(byCat.core);
+    document.getElementById('legUpgrade').textContent = fmt(byCat.upgrade);
+    document.getElementById('legRare').textContent = fmt(byCat.rare);
+    document.getElementById('legOption').textContent = fmt(byCat.option);
+    document.getElementById('legReserve').textContent = fmt(remaining > 0 ? remaining : 0);
+
+    // status
+    var sb = document.getElementById('statusBox');
+    sb.classList.remove('ok','over','warn');
+    var msg;
+    if (remaining < 0){
+      sb.classList.add('over');
+      msg = '⚠ เกินงบ ' + fmt(-remaining) + ' div — ปิดรายการออปชัน/ลดงบ rare หรือเพิ่มงบ';
+    } else if (budget > 0 && remaining / budget < 0.08){
+      sb.classList.add('warn');
+      msg = 'งบแน่นมาก — เหลือ buffer แค่ ' + fmt(remaining) + ' div (' + Math.round(remaining / budget * 100) + '%)';
+    } else if (budget > 0 && remaining / budget > 0.35){
+      sb.classList.add('ok');
+      msg = '✓ เหลือเยอะ (' + fmt(remaining) + ' div) — เก็บเป็นเงินสำรอง หรืออัปเกรดเพิ่มได้';
+    } else {
+      sb.classList.add('ok');
+      msg = '✓ เหมาะสม — เหลือ buffer ' + fmt(remaining) + ' div (' + Math.round(remaining / budget * 100) + '%) สำหรับราคาที่ผันผวน';
+    }
+    sb.textContent = msg;
+
+    // donut
+    var shares = [];
+    CAT_ORDER.forEach(function(c){ if (byCat[c] > 0) shares.push({label: CAT_LABEL[c], val: byCat[c], color: COLORS[c]}); });
+    if (remaining > 0) shares.push({label:'สำรอง', val: remaining, color: COLORS.reserve});
+    var sum = shares.reduce(function(a,b){ return a + b.val; }, 0) || 1;
+    var acc = 0, stops = [];
+    shares.forEach(function(s){
+      var start = acc / sum * 100;
+      acc += s.val;
+      var end = acc / sum * 100;
+      stops.push(s.color + ' ' + start.toFixed(2) + '% ' + end.toFixed(2) + '%');
+    });
+    var donut = document.getElementById('donut');
+    donut.style.background = 'conic-gradient(' + stops.join(',') + ')';
+    var pctUsed = budget > 0 ? Math.min(100, total / budget * 100) : 100;
+    document.getElementById('donutPct').textContent = Math.round(pctUsed) + '%';
+    var dl = '';
+    shares.forEach(function(s){
+      dl += '<div><span><i class="dot" style="background:' + s.color + '"></i>' + s.label + '</span><b>' + fmt(s.val) + '</b></div>';
+    });
+    document.getElementById('dlist').innerHTML = dl;
+
+    // footer total
+    document.getElementById('grandTotal').innerHTML = fmt(total) + ' <small>div</small>';
+    document.getElementById('selCount').textContent = '(' + selected + ' รายการ)';
+  }
+
+  tbody.addEventListener('change', function(e){
+    if (e.target && e.target.matches && e.target.matches('input.pick')){
+      document.querySelectorAll('.preset').forEach(function(b){ b.classList.remove('active'); });
+      update();
+    }
+  });
+
+  budgetInput.addEventListener('input', update);
+
+  document.querySelectorAll('.preset').forEach(function(btn){
+    btn.addEventListener('click', function(){ applyPreset(btn.dataset.preset); });
+  });
+
+  // filters
+  document.querySelectorAll('.filter').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.filter').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.dataset.filter;
+      checks().forEach(function(cb){
+        var row = cb.closest('tr');
+        row.classList.toggle('hide', !(f === 'all' || row.dataset.cat === f));
+      });
+    });
+  });
+
+  // copy list
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(function(){ t.classList.remove('show'); }, 1800);
+  }
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var lines = ['BOB Squire — งบ ' + fmt(parseFloat(budgetInput.value) || 0) + ' div (28 ธ.ค. 2026)'];
+    var total = 0;
+    checks().forEach(function(cb){
+      if (!cb.checked) return;
+      var it = byId[cb.dataset.id];
+      total += it.price;
+      lines.push('• ' + it.name + ' [' + it.slot + '] — ' + fmt(it.price) + ' div');
+    });
+    lines.push('รวม: ' + fmt(total) + ' div');
+    var text = lines.join('\n');
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast('คัดลอกลิสต์แล้ว ✓'); }
+      catch(err){ toast('คัดลอกไม่สำเร็จ — ลากเลือกเองได้'); }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast('คัดลอกลิสต์แล้ว ✓'); }, fallback);
+    } else { fallback(); }
+  });
+
+  // checklist strike-through
+  document.querySelectorAll('.checklist input[type=checkbox].pick').forEach(function(cb){
+    cb.addEventListener('change', function(){
+      var li = cb.closest('li');
+      if (li) li.classList.toggle('done', cb.checked);
+    });
+  });
+
+  // init
+  applyPreset('recommended');
+})();
+</script>
+</body>
+</html>
